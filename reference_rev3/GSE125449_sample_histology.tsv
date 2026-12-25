@@ -1,0 +1,20 @@
+sample	GSM	platform	description	cancer_type	histology	geo_cell_number
+S16_P10_LCP18	GSM4050085	GPL18573	Set 1 (Illumina NextSeq 500)	Hepatocellular carcinoma	HCC	124
+S02_P01_LCP21	GSM4050086	GPL18573	Set 1 (Illumina NextSeq 500)	Hepatocellular carcinoma	HCC	704
+S10_P05_LCP23	GSM4050087	GPL18573	Set 1 (Illumina NextSeq 500)	Hepatocellular carcinoma	HCC	151
+S09_P04_LCP25	GSM4050088	GPL18573	Set 1 (Illumina NextSeq 500)	Intrahepatic cholangiocarcinoma	iCCA	207
+S08_P03_LCP26	GSM4050089	GPL18573	Set 1 (Illumina NextSeq 500)	Intrahepatic cholangiocarcinoma	iCCA	299
+S07_P02_LCP28	GSM4050090	GPL18573	Set 1 (Illumina NextSeq 500)	Hepatocellular carcinoma	HCC	124
+S11_P06_LCP29	GSM4050091	GPL18573	Set 1 (Illumina NextSeq 500)	Intrahepatic cholangiocarcinoma	iCCA	939
+S12_P07_LCP30	GSM4050092	GPL18573	Set 1 (Illumina NextSeq 500)	Hepatocellular carcinoma	HCC	805
+S20_P12_LCP35	GSM4050093	GPL18573	Set 1 (Illumina NextSeq 500)	Intrahepatic cholangiocarcinoma	iCCA	139
+S21_P13_LCP37	GSM4050094	GPL18573	Set 1 (Illumina NextSeq 500)	Hepatocellular carcinoma	HCC	132
+S15_P09_LCP38	GSM4050095	GPL18573	Set 1 (Illumina NextSeq 500)	Hepatocellular carcinoma	HCC	1046
+S19_P11_LCP39	GSM4050096	GPL18573	Set 1 (Illumina NextSeq 500)	Intrahepatic cholangiocarcinoma	iCCA	445
+S351_P10_LCP34	GSM4050098	GPL20301	Set 2 (Illumina HiSeq 4000)	Hepatocellular carcinoma	HCC	238
+S355_P13_LCP42	GSM4050100	GPL20301	Set 2 (Illumina HiSeq 4000)	Intrahepatic cholangiocarcinoma	iCCA	508
+S358_P16_LCP46	GSM4050102	GPL20301	Set 2 (Illumina HiSeq 4000)	Intrahepatic cholangiocarcinoma	iCCA	585
+S305_P06_LCP56	GSM4050104	GPL20301	Set 2 (Illumina HiSeq 4000)	Intrahepatic cholangiocarcinoma	iCCA	137
+S300_P02_LCP60	GSM4050106	GPL20301	Set 2 (Illumina HiSeq 4000)	Intrahepatic cholangiocarcinoma	iCCA	1418
+S364_P21_LCP65	GSM4050108	GPL20301	Set 2 (Illumina HiSeq 4000)	Hepatocellular carcinoma	HCC	589
+S365_P22_LCP66	GSM4050110	GPL20301	Set 2 (Illumina HiSeq 4000)	Intrahepatic cholangiocarcinoma	iCCA	1356

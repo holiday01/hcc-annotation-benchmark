@@ -22,6 +22,8 @@ Random seed is fixed at 42.
 """
 
 from __future__ import annotations
+import os as _hcc_os  # machine-specific roots; override with environment variables
+HCCBENCH_WORK = _hcc_os.environ.get("HCCBENCH_WORK_ROOT", "/mnt/10t/holiday")
 import argparse, os, sys, importlib.util, warnings
 import numpy as np
 import pandas as pd
@@ -45,7 +47,7 @@ _spec = importlib.util.spec_from_file_location(
 EM = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(EM)
 
-OUT_DIR = "/mnt/10t/holiday/hcc_paper/release/expected_results"
+OUT_DIR = (HCCBENCH_WORK + "/hcc_paper/release/expected_results")
 os.makedirs(OUT_DIR, exist_ok=True)
 
 

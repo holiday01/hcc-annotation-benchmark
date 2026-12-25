@@ -5,6 +5,9 @@ CyteType is cluster-based: cluster → DE → API call → per-cluster label →
 Usage:
     python 04_run_CyteType_on_benchmark.py
 """
+import os as _hcc_os  # machine-specific roots; override with environment variables
+HCCBENCH_DATA = _hcc_os.environ.get("HCCBENCH_DATA_ROOT", "/mnt/10t/assi_result")
+HCCBENCH_WORK = _hcc_os.environ.get("HCCBENCH_WORK_ROOT", "/mnt/10t/holiday")
 
 import anndata as ad
 import scanpy as sc
@@ -12,8 +15,8 @@ import pandas as pd
 import numpy as np
 import os, random, json
 
-OUT_DIR = "/mnt/10t/assi_result/HCC/benchmark_datasets/annotation_results"
-RESP_DIR = "/mnt/10t/holiday/hcc_paper/release/cytetype_responses"
+OUT_DIR = (HCCBENCH_DATA + "/HCC/benchmark_datasets/annotation_results")
+RESP_DIR = (HCCBENCH_WORK + "/hcc_paper/release/cytetype_responses")
 os.makedirs(OUT_DIR, exist_ok=True)
 os.makedirs(RESP_DIR, exist_ok=True)
 
@@ -92,7 +95,7 @@ def run_cytetype(h5ad_path, dataset_name):
 
 
 if __name__ == "__main__":
-    BASE = "/mnt/10t/assi_result/HCC/benchmark_datasets"
+    BASE = (HCCBENCH_DATA + "/HCC/benchmark_datasets")
     run_cytetype(f"{BASE}/GSE125449_benchmark.h5ad", "GSE125449")
     run_cytetype(f"{BASE}/GSE149614_benchmark.h5ad", "GSE149614")
     print("\nAll done.")

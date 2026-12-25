@@ -5,13 +5,15 @@ Uses literature-based marker genes for each cell type.
 This mirrors real-world usage: users provide marker genes from literature,
 not from the dataset itself (which would be data leakage).
 """
+import os as _hcc_os  # machine-specific roots; override with environment variables
+HCCBENCH_DATA = _hcc_os.environ.get("HCCBENCH_DATA_ROOT", "/mnt/10t/assi_result")
 
 import anndata, scanpy as sc, pandas as pd, numpy as np, warnings, os
 warnings.filterwarnings('ignore')
 import scvi
 from scvi.external import CellAssign
 
-OUT_DIR = "/mnt/10t/assi_result/HCC/benchmark_datasets/annotation_results"
+OUT_DIR = (HCCBENCH_DATA + "/HCC/benchmark_datasets/annotation_results")
 os.makedirs(OUT_DIR, exist_ok=True)
 
 # ─────────────────────────────────────────────
@@ -70,7 +72,7 @@ def run_cellassign(h5ad_path, dataset_name, marker_dict, use_gpu=False):
     # Our h5ad has log-normalized data; reload from count matrix
     if dataset_name == "GSE125449":
         import scipy.io
-        SUPPL = "/mnt/10t/assi_result/GEO_DATA/GSE125449/suppl"
+        SUPPL = (HCCBENCH_DATA + "/GEO_DATA/GSE125449/suppl")
         adatas = []
         for s in ["Set1", "Set2"]:
             b = pd.read_csv(f"{SUPPL}/GSE125449_{s}_barcodes.tsv", header=None)[0].tolist()
@@ -92,7 +94,7 @@ def run_cellassign(h5ad_path, dataset_name, marker_dict, use_gpu=False):
         adata_raw = raw[adata.obs_names].copy()
         adata_raw.obs = adata.obs.copy()
     elif dataset_name == "GSE149614":
-        SUPPL = "/mnt/10t/assi_result/GEO_DATA/GSE149614/suppl"
+        SUPPL = (HCCBENCH_DATA + "/GEO_DATA/GSE149614/suppl")
         import pandas as pd_
         print("  Loading count matrix for CellAssign (raw counts needed)...")
         df = pd_.read_csv(f"{SUPPL}/GSE149614_HCC.scRNAseq.S71915.count.txt",
@@ -150,10 +152,10 @@ def run_cellassign(h5ad_path, dataset_name, marker_dict, use_gpu=False):
 
 if __name__ == "__main__":
     run_cellassign(
-        "/mnt/10t/assi_result/HCC/benchmark_datasets/GSE125449_benchmark.h5ad",
+        (HCCBENCH_DATA + "/HCC/benchmark_datasets/GSE125449_benchmark.h5ad"),
         "GSE125449", MARKERS_125449
     )
     run_cellassign(
-        "/mnt/10t/assi_result/HCC/benchmark_datasets/GSE149614_benchmark.h5ad",
+        (HCCBENCH_DATA + "/HCC/benchmark_datasets/GSE149614_benchmark.h5ad"),
         "GSE149614", MARKERS_BROAD
     )

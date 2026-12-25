@@ -12,6 +12,9 @@ Outputs:
 """
 
 from __future__ import annotations
+import os as _hcc_os  # machine-specific roots; override with environment variables
+HCCBENCH_DATA = _hcc_os.environ.get("HCCBENCH_DATA_ROOT", "/mnt/10t/assi_result")
+HCCBENCH_WORK = _hcc_os.environ.get("HCCBENCH_WORK_ROOT", "/mnt/10t/holiday")
 
 from pathlib import Path
 
@@ -19,12 +22,12 @@ import pandas as pd
 from sklearn.metrics import accuracy_score, cohen_kappa_score, f1_score
 
 
-REPO_DIR = Path("/mnt/10t/holiday/hcc-annotation-benchmark")
+REPO_DIR = Path((HCCBENCH_WORK + "/hcc-annotation-benchmark"))
 RESULT_DIR = REPO_DIR / "results"
 GT_DIR = REPO_DIR / "ground_truth"
 SCATOMIC_PATH = Path(
-    "/mnt/10t/assi_result/HCC/experimental_scripts/model/scATOMIC/"
-    "results_scATOMIC_summary.csv"
+    (HCCBENCH_DATA + "/HCC/experimental_scripts/model/scATOMIC/"
+    "results_scATOMIC_summary.csv")
 )
 
 BROAD_6 = ["T/NK", "Myeloid", "Hepatocyte", "B", "Endothelial", "Fibroblast"]

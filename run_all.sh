@@ -27,6 +27,8 @@
 #     figures      — 07, 15 (figures)
 #     scgpt_sweep  — 28 (KNN k sensitivity on cached scGPT embeddings; needs scgpt env)
 #     scgpt_ft     — 30 (scGPT fine-tune skeleton; needs scgpt + GPU env)
+#     rev3         — 31, 51, 46, 52–58, 55, 60 (revised analysis of the current manuscript)
+#     verify       — 58 (Table 4 from the frozen release files; no raw data needed)
 
 set -euo pipefail
 
@@ -123,6 +125,31 @@ stage_figures() {
     run_py 15_generate_robustness_figures.py
 }
 
+
+stage_rev3() {
+    # Revised analysis of the current manuscript (README, "Revised analysis").
+    local O="${HCCBENCH_RESULTS:-$(dirname "${SCRIPTS}")/expected_results_rev3/primary_HCC}"
+    HCCBENCH_GSE125449_SUBSET=HCC HCCBENCH_FLOAT_FORMAT=%.6f \
+        "${PYTHON}" "${SCRIPTS}/31_rescore_common_cells.py" --out "${O}"
+    "${PYTHON}" "${SCRIPTS}/51_sensitivity_lopo_cnv.py" --out "${O}" --main-scores "${O}/rev2_scores.csv"
+    HCCBENCH_RESULTS="${O}" "${PYTHON}" "${SCRIPTS}/46_manuscript_numbers.py"
+    run_py 52_rev3_histology_split.py
+    run_py 53_rev3_friedman_permutation.py
+    run_py 54_rev3_sevenclass_unresolved.py
+    run_py 56_rev3_sorted_ILC_by_sample.py
+    run_py 57_rev3_validate_counts_geo.py
+    "${PYTHON}" "${SCRIPTS}/58_reproduce_table4_frozen.py" --out "${O}" --check "${O}/rev2_scores.csv"
+    mv "${O}/table4_reproduced.csv" "${O}/rev3_table4_unrounded.csv"
+    HCCBENCH_RESULTS="${O}" run_py 55_make_tables_figures_rev3.py
+    HCCBENCH_RESULTS="${O}" run_py 60_make_supplement_rev3.py
+}
+
+stage_verify() {
+    # Table 4 from the frozen release files only (no raw data needed).
+    "${PYTHON}" "${SCRIPTS}/58_reproduce_table4_frozen.py" --out "${TMPDIR:-/tmp}" \
+        --check "$(dirname "${SCRIPTS}")/expected_results_rev3/primary_HCC/rev2_scores.csv"
+}
+
 run_stage() {
     case "$1" in
         preprocess)  stage_preprocess  ;;
@@ -136,6 +163,8 @@ run_stage() {
         figures)     stage_figures     ;;
         scgpt_sweep) stage_scgpt_sweep ;;
         scgpt_ft)    stage_scgpt_ft    ;;
+        rev3)        stage_rev3        ;;
+        verify)      stage_verify      ;;
         all)
             stage_preprocess
             stage_groundtruth
@@ -149,7 +178,7 @@ run_stage() {
             ;;
         *)
             echo "Unknown stage: $1"
-            echo "Valid stages: preprocess groundtruth annotate external cnv simulate evaluate robustness figures scgpt_sweep scgpt_ft all"
+            echo "Valid stages: preprocess groundtruth annotate external cnv simulate evaluate robustness figures scgpt_sweep scgpt_ft rev3 verify all"
             echo "  (scgpt_sweep and scgpt_ft are excluded from 'all' because they require a working scgpt + CUDA env.)"
             exit 1
             ;;

@@ -1,0 +1,3 @@
+Analysis,cohorts,n_cohorts,k_configs,chi2,p_chi2_approx,p_within_cohort_rank_permutation,R,seed,mean_rank
+primary_HCConly,GSE125449_HCC|GSE149614|GSE156625,3,12,28.179487179487182,0.003038537856158183,9.99990000099999e-06,100000,42,ScType:2.00|CyteType:2.67|scGPT:3.00|SingleRdisco:3.00|CellTypist:6.00|scPred:6.33|SeuratLT:6.67|CellAssign:7.00|SingleCellNet:9.33|scmap:9.67|SingleR:10.67|SignacX:11.67
+mixed_GSE125449,GSE125449_all|GSE149614|GSE156625,3,12,24.076923076923066,0.012412769010120494,0.0007299927000729993,100000,42,ScType:2.00|CyteType:2.67|SingleRdisco:3.67|scGPT:4.00|scPred:5.67|CellTypist:5.67|SeuratLT:6.00|CellAssign:8.33|SingleCellNet:9.33|SingleR:9.67|scmap:10.33|SignacX:10.67

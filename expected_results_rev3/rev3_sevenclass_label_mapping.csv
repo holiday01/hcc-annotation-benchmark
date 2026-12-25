@@ -1,0 +1,25 @@
+Tool,Raw_label,Rev2_class,Rev3_class,N_cells
+CellAssign,HPC-like,HPC-like,HPC-like,2050
+CellAssign,Malignant cell,Malignant cell,Malignant cell,1121
+CellTypist,Cholangiocytes,HPC-like,HPC-like,2489
+CellTypist,Hepatocytes,Malignant cell,"Hepatic, unresolved",526
+CyteType,Mucin-secreting cholangiocellular carcinoma,Malignant cell,Malignant cell,885
+CyteType,Secretory cholangiocellular carcinoma,Malignant cell,Malignant cell,503
+CyteType,Hypoxic proliferating HCC,Malignant cell,Malignant cell,489
+CyteType,Metabolically active HCC cell,Malignant cell,Malignant cell,476
+CyteType,EMT-high stem-like HCC,Malignant cell,Malignant cell,276
+CyteType,Inflammatory HCC cell,Malignant cell,Malignant cell,170
+CyteType,Biliary-differentiated HCC,Malignant cell,Malignant cell,153
+CyteType,Fetal-like HCC cell,Malignant cell,Malignant cell,92
+CyteType,Stem-like malignant hepatocyte,Malignant cell,Malignant cell,51
+ScType,Liver::Cholangiocytes,HPC-like,HPC-like,1892
+ScType,Liver::Hepatocytes,Malignant cell,"Hepatic, unresolved",1195
+SeuratLT,Hepatocyte,Malignant cell,"Hepatic, unresolved",3067
+SignacX,Epithelial,Malignant cell,"Hepatic, unresolved",2274
+SingleCellNet,Hepatocyte,Malignant cell,"Hepatic, unresolved",2114
+SingleR,Hepatocytes,Malignant cell,"Hepatic, unresolved",1876
+SingleR,Epithelial_cells,Malignant cell,"Hepatic, unresolved",1155
+SingleRdisco,Hepatocyte,Malignant cell,"Hepatic, unresolved",2443
+scGPT,Hepatocyte,Malignant cell,"Hepatic, unresolved",2721
+scPred,Hepatocyte,Malignant cell,"Hepatic, unresolved",2984
+scmap,Hepatocyte,Malignant cell,"Hepatic, unresolved",1202

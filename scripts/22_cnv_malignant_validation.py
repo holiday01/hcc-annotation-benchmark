@@ -15,6 +15,9 @@ Output:
   /mnt/10t/holiday/hcc-annotation-benchmark/results/cnv_malignant_validation.csv
   /mnt/10t/assi_result/HCC/benchmark_datasets/figures/FigS_cnv_validation.pdf
 """
+import os as _hcc_os  # machine-specific roots; override with environment variables
+HCCBENCH_DATA = _hcc_os.environ.get("HCCBENCH_DATA_ROOT", "/mnt/10t/assi_result")
+HCCBENCH_WORK = _hcc_os.environ.get("HCCBENCH_WORK_ROOT", "/mnt/10t/holiday")
 
 import anndata as ad
 import scanpy as sc
@@ -27,10 +30,10 @@ import matplotlib.pyplot as plt
 import os, warnings
 warnings.filterwarnings("ignore")
 
-BENCHMARK_H5AD = "/mnt/10t/assi_result/HCC/benchmark_datasets/GSE125449_benchmark.h5ad"
-ANNO_DIR       = "/mnt/10t/assi_result/HCC/benchmark_datasets/annotation_results"
-OUT_DIR        = "/mnt/10t/holiday/hcc-annotation-benchmark/results"
-FIG_DIR        = "/mnt/10t/assi_result/HCC/benchmark_datasets/figures"
+BENCHMARK_H5AD = (HCCBENCH_DATA + "/HCC/benchmark_datasets/GSE125449_benchmark.h5ad")
+ANNO_DIR       = (HCCBENCH_DATA + "/HCC/benchmark_datasets/annotation_results")
+OUT_DIR        = (HCCBENCH_WORK + "/hcc-annotation-benchmark/results")
+FIG_DIR        = (HCCBENCH_DATA + "/HCC/benchmark_datasets/figures")
 os.makedirs(OUT_DIR, exist_ok=True)
 os.makedirs(FIG_DIR, exist_ok=True)
 
@@ -70,7 +73,7 @@ def main():
     print(f"  Published GT distribution:\n{adata.obs['ground_truth'].value_counts()}")
 
     # ── infercnvpy requires chromosome positions ──────────────────────────────
-    GTF_PATH = "/mnt/10t/holiday/hnsc_analysis/gencode.v38.annotation.gtf"
+    GTF_PATH = (HCCBENCH_WORK + "/hnsc_analysis/gencode.v38.annotation.gtf")
     print(f"\nAnnotating gene positions from GTF ({GTF_PATH})...")
     cnv.io.genomic_position_from_gtf(
         GTF_PATH,

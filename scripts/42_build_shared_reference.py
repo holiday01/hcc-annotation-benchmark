@@ -14,6 +14,8 @@ effect of the reference.
 Output: benchmark_datasets/rev2_inputs/DISCO_reference/
   counts.h5ad; matrix.mtx, genes.tsv, barcodes.tsv; cells.csv (barcode, label, disco_cell_type, sample)
 """
+import os as _hcc_os  # machine-specific roots; override with environment variables
+HCCBENCH_DATA = _hcc_os.environ.get("HCCBENCH_DATA_ROOT", "/mnt/10t/assi_result")
 import importlib.util
 import os
 
@@ -26,9 +28,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 spec = importlib.util.spec_from_file_location("p33", os.path.join(HERE, "33_prepare_counts_rev2.py"))
 p33 = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(p33)
-DISCO = "/mnt/10t/assi_result/DISCO_DATA/disco_adata_mt5_cell200gen5_no_combat_with_celltype_20240415.h5ad"
-NPZ = "/mnt/10t/assi_result/HCC/benchmark_datasets/annotation_results_rev2/scgpt_embeddings/reference_leave_cohorts_out.npz"
-OUT = "/mnt/10t/assi_result/HCC/benchmark_datasets/rev2_inputs/DISCO_reference"
+DISCO = (HCCBENCH_DATA + "/DISCO_DATA/disco_adata_mt5_cell200gen5_no_combat_with_celltype_20240415.h5ad")
+NPZ = (HCCBENCH_DATA + "/HCC/benchmark_datasets/annotation_results_rev2/scgpt_embeddings/reference_leave_cohorts_out.npz")
+OUT = (HCCBENCH_DATA + "/HCC/benchmark_datasets/rev2_inputs/DISCO_reference")
 
 ref = np.load(NPZ, allow_pickle=True)
 cells = pd.Index(ref["cell"].astype(str))

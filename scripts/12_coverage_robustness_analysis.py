@@ -13,6 +13,8 @@ Outputs:
 """
 
 from __future__ import annotations
+import os as _hcc_os  # machine-specific roots; override with environment variables
+HCCBENCH_WORK = _hcc_os.environ.get("HCCBENCH_WORK_ROOT", "/mnt/10t/holiday")
 
 from pathlib import Path
 
@@ -20,7 +22,7 @@ import pandas as pd
 from sklearn.metrics import accuracy_score, cohen_kappa_score, f1_score
 
 
-REPO_DIR = Path("/mnt/10t/holiday/hcc-annotation-benchmark")
+REPO_DIR = Path((HCCBENCH_WORK + "/hcc-annotation-benchmark"))
 RESULT_DIR = REPO_DIR / "results"
 GT_DIR = REPO_DIR / "ground_truth"
 

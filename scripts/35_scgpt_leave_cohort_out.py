@@ -28,6 +28,8 @@ Output: annotation_results_rev2/<GSE>_scGPT_pred.csv (pred_celltype = k 15),
         annotation_results_rev2/scgpt_reference_exclusion.csv
 """
 from __future__ import annotations
+import os as _hcc_os  # machine-specific roots; override with environment variables
+HCCBENCH_DATA = _hcc_os.environ.get("HCCBENCH_DATA_ROOT", "/mnt/10t/assi_result")
 
 import argparse
 import glob
@@ -65,9 +67,9 @@ _spec = importlib.util.spec_from_file_location("s05", HERE / "05_run_scGPT_annot
 s05 = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(s05)  # reuse DISCO_TO_BROAD6, BROAD6_LABELS, DATASETS, paths
 
-BASE = Path("/mnt/10t/assi_result/HCC")
+BASE = Path((HCCBENCH_DATA + "/HCC"))
 OUT = BASE / "benchmark_datasets" / "annotation_results_rev2"
-GEO = Path("/mnt/10t/assi_result/GEO_DATA")
+GEO = Path((HCCBENCH_DATA + "/GEO_DATA"))
 SERIES = ["GSE125449", "GSE149614", "GSE156625", "GSE162616", "GSE202642", "GSE223204"]
 KS = [5, 10, 15, 20, 30]
 

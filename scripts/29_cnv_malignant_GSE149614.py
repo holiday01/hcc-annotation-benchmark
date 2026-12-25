@@ -19,6 +19,9 @@ Outputs:
 Usage:
   /home/holiday01/miniconda/bin/python 29_cnv_malignant_GSE149614.py
 """
+import os as _hcc_os  # machine-specific roots; override with environment variables
+HCCBENCH_DATA = _hcc_os.environ.get("HCCBENCH_DATA_ROOT", "/mnt/10t/assi_result")
+HCCBENCH_WORK = _hcc_os.environ.get("HCCBENCH_WORK_ROOT", "/mnt/10t/holiday")
 
 import os, warnings
 import anndata as ad
@@ -34,10 +37,10 @@ warnings.filterwarnings("ignore")
 SEED = 42
 np.random.seed(SEED)
 
-BENCHMARK_H5AD = "/mnt/10t/assi_result/HCC/benchmark_datasets/GSE149614_benchmark.h5ad"
-ANNO_DIR       = "/mnt/10t/assi_result/HCC/benchmark_datasets/annotation_results"
-GTF_PATH       = "/mnt/10t/holiday/hnsc_analysis/gencode.v38.annotation.gtf"
-OUT_DIR        = "/mnt/10t/holiday/hcc_paper/release/expected_results"
+BENCHMARK_H5AD = (HCCBENCH_DATA + "/HCC/benchmark_datasets/GSE149614_benchmark.h5ad")
+ANNO_DIR       = (HCCBENCH_DATA + "/HCC/benchmark_datasets/annotation_results")
+GTF_PATH       = (HCCBENCH_WORK + "/hnsc_analysis/gencode.v38.annotation.gtf")
+OUT_DIR        = (HCCBENCH_WORK + "/hcc_paper/release/expected_results")
 FIG_OUT        = f"{OUT_DIR}/FigS_cnv_malignant_GSE149614.pdf"
 os.makedirs(OUT_DIR, exist_ok=True)
 

@@ -6,6 +6,9 @@ Output:
   annotation_results/simulated_CellTypist_pred.csv
   annotation_results/simulated_ScType_pred.csv
 """
+import os as _hcc_os  # machine-specific roots; override with environment variables
+HCCBENCH_DATA = _hcc_os.environ.get("HCCBENCH_DATA_ROOT", "/mnt/10t/assi_result")
+HCCBENCH_WORK = _hcc_os.environ.get("HCCBENCH_WORK_ROOT", "/mnt/10t/holiday")
 
 import anndata as ad
 import scanpy as sc
@@ -14,8 +17,8 @@ import numpy as np
 import os, warnings
 warnings.filterwarnings("ignore")
 
-H5AD = "/mnt/10t/assi_result/HCC/benchmark_datasets/simulated_benchmark.h5ad"
-OUT_DIR = "/mnt/10t/assi_result/HCC/benchmark_datasets/annotation_results"
+H5AD = (HCCBENCH_DATA + "/HCC/benchmark_datasets/simulated_benchmark.h5ad")
+OUT_DIR = (HCCBENCH_DATA + "/HCC/benchmark_datasets/annotation_results")
 os.makedirs(OUT_DIR, exist_ok=True)
 
 # Label map: CellTypist Healthy_Human_Liver labels → Broad-6
@@ -43,7 +46,7 @@ def run_celltypist():
     sc.pp.log1p(adata)
 
     # Try project path first, fall back to CellTypist cache
-    model_path = "/mnt/10t/assi_result/HCC/open_source_model/celltypist/Healthy_Human_Liver.pkl"
+    model_path = (HCCBENCH_DATA + "/HCC/open_source_model/celltypist/Healthy_Human_Liver.pkl")
     cache_path = "/home/holiday01/.celltypist/data/models/Healthy_Human_Liver.pkl"
     if os.path.exists(model_path):
         model = models.Model.load(model=model_path)
@@ -73,7 +76,7 @@ def run_celltypist():
 def run_sctype():
     # ScType uses marker gene scoring; re-use the existing script's approach
     import sys
-    sys.path.insert(0, "/mnt/10t/holiday/hcc-annotation-benchmark/scripts")
+    sys.path.insert(0, (HCCBENCH_WORK + "/hcc-annotation-benchmark/scripts"))
 
     print("\nLoading simulated h5ad for ScType...")
     adata = ad.read_h5ad(H5AD)

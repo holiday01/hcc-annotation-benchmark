@@ -26,6 +26,8 @@ Output: annotation_results_rev2/<GSE>_CellAssign_pred.csv           (broad-6 pan
 Usage: ~/miniconda/envs/drug_sc/bin/python 36_rerun_CellAssign_rev2.py [GSE ...]
 """
 from __future__ import annotations
+import os as _hcc_os  # machine-specific roots; override with environment variables
+HCCBENCH_DATA = _hcc_os.environ.get("HCCBENCH_DATA_ROOT", "/mnt/10t/assi_result")
 
 import importlib.util
 import os
@@ -47,7 +49,7 @@ _spec = importlib.util.spec_from_file_location("s05", HERE / "05_run_CellAssign_
 s05 = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(s05)
 
-BENCH = Path("/mnt/10t/assi_result/HCC/benchmark_datasets")
+BENCH = Path((HCCBENCH_DATA + "/HCC/benchmark_datasets"))
 IN = BENCH / "rev2_inputs"
 OUT = BENCH / "annotation_results_rev2"
 COHORTS = ["GSE125449", "GSE149614", "GSE156625", "GSE162616", "GSE202642", "GSE223204"]

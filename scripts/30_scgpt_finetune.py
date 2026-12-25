@@ -33,6 +33,9 @@ Outputs:
   release/expected_results/scGPT_finetune_GSE125449.csv
   release/expected_results/FigS_scGPT_finetune_vs_zeroshot.pdf
 """
+import os as _hcc_os  # machine-specific roots; override with environment variables
+HCCBENCH_DATA = _hcc_os.environ.get("HCCBENCH_DATA_ROOT", "/mnt/10t/assi_result")
+HCCBENCH_WORK = _hcc_os.environ.get("HCCBENCH_WORK_ROOT", "/mnt/10t/holiday")
 
 import os, random, warnings
 import numpy as np
@@ -54,11 +57,11 @@ if torch.cuda.is_available():
 torch.backends.cudnn.deterministic = True
 torch.backends.cudnn.benchmark = False
 
-BASE        = Path("/mnt/10t/assi_result/HCC")
+BASE        = Path((HCCBENCH_DATA + "/HCC"))
 BENCHMARK   = BASE / "benchmark_datasets"
 MODEL_DIR   = BENCHMARK / "scgpt_model"
-DISCO_H5AD  = Path("/mnt/10t/assi_result/DISCO_DATA/disco_adata_mt5_cell200gen5_no_combat_with_celltype_20240415.h5ad")
-OUT_DIR     = Path("/mnt/10t/holiday/hcc_paper/release/expected_results")
+DISCO_H5AD  = Path((HCCBENCH_DATA + "/DISCO_DATA/disco_adata_mt5_cell200gen5_no_combat_with_celltype_20240415.h5ad"))
+OUT_DIR     = Path((HCCBENCH_WORK + "/hcc_paper/release/expected_results"))
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 QUERIES = {

@@ -12,6 +12,8 @@ Figures:
   Fig 5: Radar chart — average performance on benchmark datasets (enrichR GT)
   FigS1: Heatmap using published GT (GSE125449, GSE149614)
 """
+import os as _hcc_os  # machine-specific roots; override with environment variables
+HCCBENCH_DATA = _hcc_os.environ.get("HCCBENCH_DATA_ROOT", "/mnt/10t/assi_result")
 
 import pandas as pd
 import numpy as np
@@ -25,9 +27,9 @@ import warnings
 warnings.filterwarnings("ignore")
 import os
 
-EVAL_DIR   = "/mnt/10t/assi_result/HCC/benchmark_datasets/evaluation"
-ANNOT_DIR  = "/mnt/10t/assi_result/HCC/benchmark_datasets/annotation_results"
-GT_DIR     = "/mnt/10t/assi_result/HCC/benchmark_datasets/ground_truth"
+EVAL_DIR   = (HCCBENCH_DATA + "/HCC/benchmark_datasets/evaluation")
+ANNOT_DIR  = (HCCBENCH_DATA + "/HCC/benchmark_datasets/annotation_results")
+GT_DIR     = (HCCBENCH_DATA + "/HCC/benchmark_datasets/ground_truth")
 FIG_DIR    = f"{EVAL_DIR}/figures"
 os.makedirs(FIG_DIR, exist_ok=True)
 

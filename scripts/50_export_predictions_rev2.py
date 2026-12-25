@@ -9,6 +9,8 @@ For GSE125449 an extra column CellAssign_7class holds the seven-class CellAssign
 
 Also copies the shared-reference cell list and the reference-exclusion table to reference_rev2/.
 """
+import os as _hcc_os  # machine-specific roots; override with environment variables
+HCCBENCH_DATA = _hcc_os.environ.get("HCCBENCH_DATA_ROOT", "/mnt/10t/assi_result")
 import importlib.util
 import os
 import shutil
@@ -17,7 +19,7 @@ import pandas as pd
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-BASE = os.environ.get("BENCHMARK_DATA_DIR", "/mnt/10t/assi_result/HCC/benchmark_datasets")
+BASE = os.environ.get("BENCHMARK_DATA_DIR", (HCCBENCH_DATA + "/HCC/benchmark_datasets"))
 spec = importlib.util.spec_from_file_location("r31", os.path.join(HERE, "31_rescore_common_cells.py"))
 r31 = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(r31)

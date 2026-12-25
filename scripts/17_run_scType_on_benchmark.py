@@ -19,6 +19,9 @@ Outputs:
 """
 
 from __future__ import annotations
+import os as _hcc_os  # machine-specific roots; override with environment variables
+HCCBENCH_DATA = _hcc_os.environ.get("HCCBENCH_DATA_ROOT", "/mnt/10t/assi_result")
+HCCBENCH_WORK = _hcc_os.environ.get("HCCBENCH_WORK_ROOT", "/mnt/10t/holiday")
 
 from dataclasses import dataclass
 from pathlib import Path
@@ -35,8 +38,8 @@ from scipy import sparse
 warnings.filterwarnings("ignore")
 
 
-PROJECT = Path("/mnt/10t/holiday/hcc-annotation-benchmark")
-DATA_ROOT = Path("/mnt/10t/assi_result/HCC")
+PROJECT = Path((HCCBENCH_WORK + "/hcc-annotation-benchmark"))
+DATA_ROOT = Path((HCCBENCH_DATA + "/HCC"))
 BENCH_ROOT = DATA_ROOT / "benchmark_datasets"
 ANNOT_DIR = BENCH_ROOT / "annotation_results"
 RESULT_DIR = PROJECT / "results"

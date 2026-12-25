@@ -158,6 +158,85 @@ numbers — see `expected_results/README.md` for tolerance guidance.
 
 ---
 
+## Revised analysis (current manuscript)
+
+The manuscript reports the revised evaluation (`scripts/31`–`60`). The primary analysis scores
+twelve tool configurations against investigator-curated labels on three cohorts; GSE125449 is
+represented by its nine hepatocellular carcinoma samples (GEO sample characteristic "cancer type";
+`reference_rev3/GSE125449_sample_histology.tsv`), and its ten intrahepatic cholangiocarcinoma
+samples are analysed separately.
+
+### Check the main table without raw data (minutes, numpy + pandas only)
+
+```bash
+python scripts/58_reproduce_table4_frozen.py --check expected_results_rev3/primary_HCC/rev2_scores.csv
+python scripts/58_reproduce_table4_frozen.py --gse125449 all \
+    --check expected_results_rev2/rev2_scores.csv            # all 19 GSE125449 samples
+```
+
+Inputs are only files shipped here: `predictions_rev2/` (raw per-cell label of every configuration),
+`ground_truth/`, `reference_rev3/GSE125449_sample_histology.tsv` and the harmonisation rules in
+`scripts/_canonical_broad.py`. The script recomputes coverage-aware macro F1, coverage and the
+patient- and cell-level bootstrap intervals (same seeds and draw order as `31_rescore_common_cells.py`)
+and stops with an error if any value differs from the reference scores.
+
+### Full revised pipeline
+
+| Step | Script | Output |
+|---|---|---|
+| Raw counts recovered from the analysed objects | `33_prepare_counts_rev2.py` | `<inputs>/<GSE>/counts.h5ad`, `matrix.mtx` |
+| Recovered counts vs GEO matrices | `57_rev3_validate_counts_geo.py` | `expected_results_rev3/rev3_counts_vs_geo.csv` |
+| Shared liver reference | `42_build_shared_reference.py` | `<inputs>/DISCO_reference/` |
+| Reference-trained tools | `43_run_reference_tools_rev2.R`, `44_run_scmap_scn_scpred_rev2.R` | `<annotation out>/<GSE>_<Tool>_pred.csv` |
+| Re-runs (SignacX, CellAssign, scGPT) | `34`, `36`, `35`/`37` | as above |
+| Scoring, bootstrap, Friedman/Nemenyi | `31_rescore_common_cells.py` | `rev2_scores.csv`, `rev2_pairwise_bootstrap.csv`, ... |
+| Sensitivity, leave-one-patient-out, CNV by sample | `51_sensitivity_lopo_cnv.py` | `rev2_sensitivity_*.csv`, `rev2_lopo_*.csv` |
+| GSE125449 by histology | `52_rev3_histology_split.py` | `rev3_GSE125449_histology_*.csv` |
+| Friedman with within-cohort rank permutation | `53_rev3_friedman_permutation.py` | `rev3_friedman.csv` |
+| Seven-class analysis (generic hepatic labels unresolved) | `54_rev3_sevenclass_unresolved.py` | `rev3_sevenclass_*.csv` |
+| GSE162616 by sample | `56_rev3_sorted_ILC_by_sample.py` | `rev3_GSE162616_sorted_ILC_by_sample.csv` |
+| Main tables and figures, supplement | `55_make_tables_figures_rev3.py`, `60_make_supplement_rev3.py` | `$HCCBENCH_PAPER_OUT/` |
+
+```bash
+bash run_all.sh rev3      # 31 (GSE125449 HCC samples), 51, 46, 52-54, 56, 57, 58, 55, 60
+```
+
+### Representative tool re-run from public files
+
+`scripts/run_representative_rerun.sh` re-runs SingleR with the shared liver reference on GSE125449
+starting from the GEO count matrices: `59_build_query_GSE125449_from_geo.py` builds the query (cells
+located on GEO by sample and barcode; gene filter of `01`), `43_run_reference_tools_rev2.R` runs the
+tool (R 4.5.2, SingleR 2.12.0, Seurat 5.5.0; `de.method = "classic"`, pruned labels), and the labels
+are compared cell by cell with `predictions_rev2/GSE125449_predictions_rev2.csv.gz`.
+
+```bash
+HCCBENCH_GEO_DIR=./data HCCBENCH_REFERENCE_DIR=/path/to/DISCO_reference \
+PYTHON=python RSCRIPT=Rscript bash scripts/run_representative_rerun.sh rerun_out
+```
+
+### Paths
+
+No path in the scripts needs editing: every location is read from an environment variable whose
+default is the location used for the manuscript.
+
+| Variable | Meaning |
+|---|---|
+| `HCCBENCH_DATA_ROOT` | root of the analysed objects, tool outputs and GEO downloads (default `/mnt/10t/assi_result`) |
+| `HCCBENCH_WORK_ROOT` | root of the manuscript build directories (default `/mnt/10t/holiday`) |
+| `HCCBENCH_GEO_DIR` | GEO supplementary files, `<GSE>/suppl/` (scripts 57, 59) |
+| `HCCBENCH_INPUTS_DIR`, `HCCBENCH_ANNOT_OUT` | count inputs and prediction output of `43` |
+| `HCCBENCH_REFERENCE_DIR` | shared reference directory for the representative re-run |
+| `HCCBENCH_RESULTS`, `HCCBENCH_PAPER_OUT` | result directory read by `46`/`55`/`60`, and their output directory |
+| `HCCBENCH_GSE125449_SUBSET` | `all` (default), `HCC` (primary analysis) or `iCCA`, used by `31` |
+| `HCCBENCH_FLOAT_FORMAT` | number format of the score tables of `31` (`%.6f` for the manuscript) |
+| `HCCBENCH_ROOT` | repository root for `58`, `59` (default: parent of `scripts/`) |
+
+The analysed objects of GSE162616, GSE202642 and GSE223204 come from DISCO, which re-processes the
+raw reads uniformly; their recovered counts therefore differ from the authors' GEO matrices
+(`rev3_counts_vs_geo.csv`), whereas those of GSE125449 and GSE149614 are identical to the GEO counts.
+
+---
+
 ## Revision 2 (2026-11): revised evaluation
 
 The second revision re-implements the evaluation in response to the reviewers.

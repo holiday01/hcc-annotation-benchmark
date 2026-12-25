@@ -4,6 +4,9 @@ Collects all numeric values in expected_results_rev2/*.csv, rev2_manuscript_numb
 supplementary inputs, in the roundings used in the text (3/2/1 decimals, percentages, integers), and
 reports each number token of the documents that matches none of them, with context.
 """
+import os as _hcc_os  # machine-specific roots; override with environment variables
+HCCBENCH_DATA = _hcc_os.environ.get("HCCBENCH_DATA_ROOT", "/mnt/10t/assi_result")
+HCCBENCH_WORK = _hcc_os.environ.get("HCCBENCH_WORK_ROOT", "/mnt/10t/holiday")
 import glob
 import json
 import os
@@ -13,9 +16,9 @@ import sys
 import numpy as np
 import pandas as pd
 
-E = "/mnt/10t/holiday/hcc_paper/release/expected_results_rev2"
-R = "/mnt/10t/holiday/hcc_paper/rev2"
-EXTRA = ["/mnt/10t/assi_result/HCC/benchmark_datasets/annotation_results_rev2/scgpt_reference_exclusion.csv"]
+E = (HCCBENCH_WORK + "/hcc_paper/release/expected_results_rev2")
+R = (HCCBENCH_WORK + "/hcc_paper/rev2")
+EXTRA = [(HCCBENCH_DATA + "/HCC/benchmark_datasets/annotation_results_rev2/scgpt_reference_exclusion.csv")]
 
 vals = set()
 

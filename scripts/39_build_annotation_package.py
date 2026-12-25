@@ -30,6 +30,9 @@ Environment: ~/envs/scgpt_rev2 (scanpy 1.11.5, leidenalg, scikit-image, openpyxl
 Usage: python 39_build_annotation_package.py [GSE ...]
 """
 from __future__ import annotations
+import os as _hcc_os  # machine-specific roots; override with environment variables
+HCCBENCH_DATA = _hcc_os.environ.get("HCCBENCH_DATA_ROOT", "/mnt/10t/assi_result")
+HCCBENCH_WORK = _hcc_os.environ.get("HCCBENCH_WORK_ROOT", "/mnt/10t/holiday")
 
 import base64
 import glob
@@ -54,11 +57,11 @@ from sklearn.metrics import adjusted_rand_score  # noqa: E402
 
 warnings.filterwarnings("ignore")
 SEED = 42
-BENCH = "/mnt/10t/assi_result/HCC/benchmark_datasets"
+BENCH = (HCCBENCH_DATA + "/HCC/benchmark_datasets")
 IN = f"{BENCH}/rev2_inputs"
-GEO = "/mnt/10t/assi_result/GEO_DATA"
-OPEN = "/mnt/10t/assi_result/HCC/open_source_model"
-OUT = "/mnt/10t/holiday/hcc_paper/annotation_package_rev2"
+GEO = (HCCBENCH_DATA + "/GEO_DATA")
+OPEN = (HCCBENCH_DATA + "/HCC/open_source_model")
+OUT = (HCCBENCH_WORK + "/hcc_paper/annotation_package_rev2")
 PKG, KEY = f"{OUT}/package", f"{OUT}/key_DO_NOT_SHARE"
 COHORTS = ["GSE125449", "GSE149614", "GSE156625", "GSE162616", "GSE202642", "GSE223204"]
 CODE_ORDER = np.random.default_rng(20261114).permutation(len(COHORTS))

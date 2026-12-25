@@ -6,6 +6,8 @@ predictions; nothing is typed by hand. Output: /mnt/10t/holiday/hcc_paper/rev2/
   tables/Table{1..5}.tex, figures/Figure{1..6}.pdf, figures/FigureS1.pdf, supp/TableS*.tex
 Environment: ~/envs/scgpt_rev2 (matplotlib, pandas).
 """
+import os as _hcc_os  # machine-specific roots; override with environment variables
+HCCBENCH_WORK = _hcc_os.environ.get("HCCBENCH_WORK_ROOT", "/mnt/10t/holiday")
 import importlib.util
 import os
 
@@ -21,7 +23,7 @@ spec = importlib.util.spec_from_file_location("r31", os.path.join(HERE, "31_resc
 r31 = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(r31)
 E = os.path.join(os.path.dirname(HERE), "expected_results_rev2")
-OUT = "/mnt/10t/holiday/hcc_paper/rev2"
+OUT = (HCCBENCH_WORK + "/hcc_paper/rev2")
 for d in ["tables", "figures", "supp"]:
     os.makedirs(f"{OUT}/{d}", exist_ok=True)
 plt.rcParams.update({"font.size": 9, "font.family": "DejaVu Sans", "pdf.fonttype": 42})

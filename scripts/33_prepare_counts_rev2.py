@@ -19,6 +19,8 @@ Output, per cohort, in /mnt/10t/assi_result/HCC/benchmark_datasets/rev2_inputs/<
 Usage: ~/.pyenv/versions/3.11.9/bin/python 33_prepare_counts_rev2.py [GSE ...]
 """
 from __future__ import annotations
+import os as _hcc_os  # machine-specific roots; override with environment variables
+HCCBENCH_DATA = _hcc_os.environ.get("HCCBENCH_DATA_ROOT", "/mnt/10t/assi_result")
 
 import os
 import sys
@@ -29,9 +31,9 @@ import pandas as pd
 import scipy.io as sio
 import scipy.sparse as sp
 
-BENCH = "/mnt/10t/assi_result/HCC/benchmark_datasets"
-OPEN = "/mnt/10t/assi_result/HCC/open_source_model"
-GEO = "/mnt/10t/assi_result/GEO_DATA"
+BENCH = (HCCBENCH_DATA + "/HCC/benchmark_datasets")
+OPEN = (HCCBENCH_DATA + "/HCC/open_source_model")
+GEO = (HCCBENCH_DATA + "/GEO_DATA")
 OUT = f"{BENCH}/rev2_inputs"
 MIN_GROUP = 200
 

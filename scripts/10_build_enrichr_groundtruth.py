@@ -33,6 +33,8 @@ Usage:
     # Re-query EnrichR (results may differ if upstream databases changed)
     python 10_build_enrichr_groundtruth.py --refresh
 """
+import os as _hcc_os  # machine-specific roots; override with environment variables
+HCCBENCH_DATA = _hcc_os.environ.get("HCCBENCH_DATA_ROOT", "/mnt/10t/assi_result")
 
 import argparse
 import os
@@ -47,7 +49,7 @@ warnings.filterwarnings("ignore")
 # Paths
 # ─────────────────────────────────────────────────────────────────────────────
 BASE   = os.environ.get("BENCHMARK_DATA_DIR",
-                        "/mnt/10t/assi_result/HCC/benchmark_datasets")
+                        (HCCBENCH_DATA + "/HCC/benchmark_datasets"))
 GT_DIR = os.environ.get(
     "BENCHMARK_GT_DIR",
     os.path.join(os.path.dirname(os.path.abspath(__file__)),

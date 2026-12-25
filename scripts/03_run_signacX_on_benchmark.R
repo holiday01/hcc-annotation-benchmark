@@ -5,13 +5,15 @@
 #
 # Requires: Seurat, SignacX, SeuratDisk
 
+# machine-specific roots; override with environment variables
+HCCBENCH_DATA <- Sys.getenv("HCCBENCH_DATA_ROOT", "/mnt/10t/assi_result")
 library(Seurat)
 library(SignacX)
 library(SeuratDisk)
 library(Matrix)
 library(dplyr)
 
-OUT_DIR <- "/mnt/10t/assi_result/HCC/benchmark_datasets/annotation_results"
+OUT_DIR <- paste0(HCCBENCH_DATA, "/HCC/benchmark_datasets/annotation_results")
 dir.create(OUT_DIR, showWarnings = FALSE, recursive = TRUE)
 
 run_signacx <- function(h5ad_path, dataset_name) {
@@ -49,12 +51,12 @@ run_signacx <- function(h5ad_path, dataset_name) {
 
 # Run on both datasets (GSE149614 only after h5ad is ready)
 run_signacx(
-  "/mnt/10t/assi_result/HCC/benchmark_datasets/GSE125449_benchmark.h5ad",
+  paste0(HCCBENCH_DATA, "/HCC/benchmark_datasets/GSE125449_benchmark.h5ad"),
   "GSE125449"
 )
 
 # Uncomment after GSE149614_benchmark.h5ad is ready:
 # run_signacx(
-#   "/mnt/10t/assi_result/HCC/benchmark_datasets/GSE149614_benchmark.h5ad",
+#   paste0(HCCBENCH_DATA, "/HCC/benchmark_datasets/GSE149614_benchmark.h5ad"),
 #   "GSE149614"
 # )

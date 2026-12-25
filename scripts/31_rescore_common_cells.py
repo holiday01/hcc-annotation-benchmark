@@ -73,6 +73,8 @@ Usage: python 31_rescore_common_cells.py [--B 1000] [--out DIR]
 Seed 42.
 """
 from __future__ import annotations
+import os as _hcc_os  # machine-specific roots; override with environment variables
+HCCBENCH_DATA = _hcc_os.environ.get("HCCBENCH_DATA_ROOT", "/mnt/10t/assi_result")
 
 import argparse
 import importlib.util
@@ -106,7 +108,10 @@ TOOLS = ORIGINAL7 + ADDED
 # on the validation cohorts, the same cluster partition as the GT.
 CIRCULAR_ENRICHR = {"ScType", "CyteType"}
 COHORTS = ["GSE125449", "GSE149614", "GSE156625", "GSE162616", "GSE202642", "GSE223204"]
-H5AD_VAL = "/mnt/10t/assi_result/HCC/open_source_model/cytetype/adata_CyteType_{}.h5ad"
+H5AD_VAL = (HCCBENCH_DATA + "/HCC/open_source_model/cytetype/adata_CyteType_{}.h5ad")
+# Revision 3: optional restriction of the GSE125449 investigator-label evaluation to one histology.
+GSE125449_SUBSET = os.environ.get("HCCBENCH_GSE125449_SUBSET", "all")
+HISTOLOGY_TSV = os.path.join(os.path.dirname(HERE), "reference_rev3", "GSE125449_sample_histology.tsv")
 
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -187,7 +192,7 @@ def _read_ori(sub, fname, col):
     return pd.Series(d[col].fillna("Unknown").astype(str).values, index=d["barcode"].astype(str))
 
 
-REV2_DIR = "/mnt/10t/assi_result/HCC/benchmark_datasets/annotation_results_rev2"
+REV2_DIR = (HCCBENCH_DATA + "/HCC/benchmark_datasets/annotation_results_rev2")
 
 
 def _signacx_fine_or_coarse(fine: pd.Series, coarse: pd.Series) -> pd.Series:
@@ -291,6 +296,14 @@ def load_gt_and_samples(ds: str, gt_type: str, vocab: str, mapping: str = "canon
             import anndata as ad
             a = ad.read_h5ad(H5AD_VAL.format(ds), backed="r")
             samples = pd.Series(a.obs["sample"].astype(str).values, index=a.obs_names.astype(str))
+    if ds == "GSE125449" and gt_type == "published" and GSE125449_SUBSET != "all":
+        # Revision 3: GSE125449 contains HCC and intrahepatic cholangiocarcinoma samples.
+        # HCCBENCH_GSE125449_SUBSET=HCC (or iCCA) keeps the cells of that histology
+        # (GEO "cancer type"; reference_rev3/GSE125449_sample_histology.tsv).
+        h = pd.read_csv(HISTOLOGY_TSV, sep="\t")
+        keep_s = set(h.loc[h["histology"] == GSE125449_SUBSET, "sample"])
+        assert keep_s, GSE125449_SUBSET
+        gt = gt[samples.reindex(gt.index).isin(keep_s).to_numpy()]
     if ds == "GSE149614":
         # 21 samples from 10 patients (tumour, non-tumour, portal-vein and lymph-node sites, e.g. HCC07T,
         # HCC07N, HCC07P): the resampling unit is the patient, so all sites of a patient stay together.
@@ -543,8 +556,10 @@ def main():
                       f"(sel {r['MacroF1_selective']:.3f})", flush=True)
 
     scores = pd.DataFrame(all_rows)
-    scores.to_csv(f"{args.out}/rev2_scores.csv", index=False, float_format="%.4f")
-    pd.DataFrame(all_pairs).to_csv(f"{args.out}/rev2_pairwise_bootstrap.csv", index=False, float_format="%.4f")
+    # HCCBENCH_FLOAT_FORMAT (revision 3: "%.6f") keeps more decimals so that displayed values are rounded once.
+    ff = os.environ.get("HCCBENCH_FLOAT_FORMAT", "%.4f")
+    scores.to_csv(f"{args.out}/rev2_scores.csv", index=False, float_format=ff)
+    pd.DataFrame(all_pairs).to_csv(f"{args.out}/rev2_pairwise_bootstrap.csv", index=False, float_format=ff)
     pd.DataFrame(audit).to_csv(f"{args.out}/rev2_label_audit.csv", index=False)
     pd.DataFrame(cellsets).to_csv(f"{args.out}/rev2_cellsets.csv", index=False)
     if map_rows:

@@ -18,13 +18,15 @@
 #
 # Usage: Rscript 34_rerun_SignacX_rev2.R [GSE ...]      (env SIGNACX_CORES, default 6)
 
+# machine-specific roots; override with environment variables
+HCCBENCH_DATA <- Sys.getenv("HCCBENCH_DATA_ROOT", "/mnt/10t/assi_result")
 args <- commandArgs(trailingOnly = TRUE)
 file_arg <- grep("^--file=", commandArgs(FALSE), value = TRUE)
 HERE <- dirname(normalizePath(sub("^--file=", "", file_arg)))
 source(file.path(HERE, "_signacx_patched.R"))
 
-IN  <- "/mnt/10t/assi_result/HCC/benchmark_datasets/rev2_inputs"
-OUT <- "/mnt/10t/assi_result/HCC/benchmark_datasets/annotation_results_rev2"
+IN  <- paste0(HCCBENCH_DATA, "/HCC/benchmark_datasets/rev2_inputs")
+OUT <- paste0(HCCBENCH_DATA, "/HCC/benchmark_datasets/annotation_results_rev2")
 dir.create(OUT, showWarnings = FALSE, recursive = TRUE)
 NCORES <- as.integer(Sys.getenv("SIGNACX_CORES", "6"))
 cohorts <- if (length(args)) args else

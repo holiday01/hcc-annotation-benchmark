@@ -15,16 +15,19 @@
 # Output: benchmark_datasets/ground_truth/GSE156625_published_ground_truth.tsv
 #         (barcode, author_CellType, author_CT_mye, celltype), also copied to release/ground_truth/.
 
+# machine-specific roots; override with environment variables
+HCCBENCH_DATA <- Sys.getenv("HCCBENCH_DATA_ROOT", "/mnt/10t/assi_result")
+HCCBENCH_WORK <- Sys.getenv("HCCBENCH_WORK_ROOT", "/mnt/10t/holiday")
 suppressMessages({
   library(Matrix)
   lib4 <- "/home/holiday01/R/seurat4_lib"
   .libPaths(c(lib4, .libPaths()))
   library(SeuratObject, lib.loc = lib4)
 })
-SRC <- "/mnt/10t/assi_result/GEO_DATA/GSE156625/suppl/GSE156625_HCCF_integrated.RData"
-OUT <- "/mnt/10t/assi_result/HCC/benchmark_datasets/ground_truth/GSE156625_published_ground_truth.tsv"
-REL <- "/mnt/10t/holiday/hcc_paper/release/ground_truth/GSE156625_published_ground_truth.tsv"
-BENCH <- "/mnt/10t/assi_result/HCC/benchmark_datasets/rev2_inputs/GSE156625/barcodes.tsv"
+SRC <- paste0(HCCBENCH_DATA, "/GEO_DATA/GSE156625/suppl/GSE156625_HCCF_integrated.RData")
+OUT <- paste0(HCCBENCH_DATA, "/HCC/benchmark_datasets/ground_truth/GSE156625_published_ground_truth.tsv")
+REL <- paste0(HCCBENCH_WORK, "/hcc_paper/release/ground_truth/GSE156625_published_ground_truth.tsv")
+BENCH <- paste0(HCCBENCH_DATA, "/HCC/benchmark_datasets/rev2_inputs/GSE156625/barcodes.tsv")
 
 x <- readRDS(SRC)
 md <- x@meta.data[x@meta.data$tech == "HCC", ]

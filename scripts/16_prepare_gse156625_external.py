@@ -15,6 +15,9 @@ Outputs:
 """
 
 from __future__ import annotations
+import os as _hcc_os  # machine-specific roots; override with environment variables
+HCCBENCH_DATA = _hcc_os.environ.get("HCCBENCH_DATA_ROOT", "/mnt/10t/assi_result")
+HCCBENCH_WORK = _hcc_os.environ.get("HCCBENCH_WORK_ROOT", "/mnt/10t/holiday")
 
 from pathlib import Path
 import shutil
@@ -29,11 +32,11 @@ import scanpy as sc
 warnings.filterwarnings("ignore")
 
 SOURCE_H5AD = Path(
-    "/mnt/10t/assi_result/GEO_DATA/GSE156625/suppl/GSE156625_HCCscanpyobj.h5ad"
+    (HCCBENCH_DATA + "/GEO_DATA/GSE156625/suppl/GSE156625_HCCscanpyobj.h5ad")
 )
-BENCHMARK_DIR = Path("/mnt/10t/assi_result/HCC/benchmark_datasets")
+BENCHMARK_DIR = Path((HCCBENCH_DATA + "/HCC/benchmark_datasets"))
 WORK_GT_DIR = BENCHMARK_DIR / "ground_truth"
-REPO_GT_DIR = Path("/mnt/10t/holiday/hcc-annotation-benchmark/ground_truth")
+REPO_GT_DIR = Path((HCCBENCH_WORK + "/hcc-annotation-benchmark/ground_truth"))
 OUT_H5AD = BENCHMARK_DIR / "GSE156625_benchmark.h5ad"
 OUT_GT = WORK_GT_DIR / "GSE156625_enrichr_ground_truth.tsv"
 

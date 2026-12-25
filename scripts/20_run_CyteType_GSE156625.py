@@ -7,6 +7,8 @@ benchmark h5ad (computed during script 16), avoiding redundant clustering.
 Output:
     /mnt/10t/assi_result/HCC/benchmark_datasets/annotation_results/GSE156625_CyteType_pred.csv
 """
+import os as _hcc_os  # machine-specific roots; override with environment variables
+HCCBENCH_DATA = _hcc_os.environ.get("HCCBENCH_DATA_ROOT", "/mnt/10t/assi_result")
 
 import anndata as ad
 import scanpy as sc
@@ -14,8 +16,8 @@ import pandas as pd
 import numpy as np
 import os
 
-BENCHMARK_H5AD = "/mnt/10t/assi_result/HCC/benchmark_datasets/GSE156625_benchmark.h5ad"
-OUT_DIR = "/mnt/10t/assi_result/HCC/benchmark_datasets/annotation_results"
+BENCHMARK_H5AD = (HCCBENCH_DATA + "/HCC/benchmark_datasets/GSE156625_benchmark.h5ad")
+OUT_DIR = (HCCBENCH_DATA + "/HCC/benchmark_datasets/annotation_results")
 os.makedirs(OUT_DIR, exist_ok=True)
 
 
