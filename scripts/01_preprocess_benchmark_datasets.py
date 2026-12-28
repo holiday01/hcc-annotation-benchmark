@@ -2,6 +2,8 @@
 Preprocess GSE149614 and GSE125449 for benchmark evaluation.
 Loads raw count matrices, applies standard QC, and saves as h5ad with ground truth labels.
 """
+import os as _hcc_os  # machine-specific roots; override with environment variables
+HCCBENCH_DATA = _hcc_os.environ.get("HCCBENCH_DATA_ROOT", "/mnt/10t/assi_result")
 
 import scanpy as sc
 import anndata as ad
@@ -13,7 +15,7 @@ import os
 
 sc.settings.verbosity = 1
 
-OUT_DIR = "/mnt/10t/assi_result/HCC/benchmark_datasets"
+OUT_DIR = (HCCBENCH_DATA + "/HCC/benchmark_datasets")
 GT_DIR  = f"{OUT_DIR}/ground_truth"
 
 # ─────────────────────────────────────────────
@@ -23,7 +25,7 @@ print("=" * 60)
 print("Processing GSE149614 (71,915 cells, 6 broad cell types)")
 print("=" * 60)
 
-SUPPL_149614 = "/mnt/10t/assi_result/GEO_DATA/GSE149614/suppl"
+SUPPL_149614 = (HCCBENCH_DATA + "/GEO_DATA/GSE149614/suppl")
 
 # Load raw count matrix (genes x cells)
 # Note: normalized.txt.gz is corrupted (only 570 lines); use count.txt (3.5 GB, complete)
@@ -73,7 +75,7 @@ print("\n" + "=" * 60)
 print("Processing GSE125449 (9,946 cells, 7 cell types)")
 print("=" * 60)
 
-SUPPL_125449 = "/mnt/10t/assi_result/GEO_DATA/GSE125449/suppl"
+SUPPL_125449 = (HCCBENCH_DATA + "/GEO_DATA/GSE125449/suppl")
 
 adatas = []
 for setname in ["Set1", "Set2"]:

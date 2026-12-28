@@ -5,6 +5,8 @@ Writes expected_results_rev2/rev2_manuscript_numbers.md (human-readable) and .js
 The manuscript, supplement and response letter must quote numbers only from this file;
 re-run it after any re-analysis and diff the output.
 """
+import os as _hcc_os  # machine-specific roots; override with environment variables
+HCCBENCH_DATA = _hcc_os.environ.get("HCCBENCH_DATA_ROOT", "/mnt/10t/assi_result")
 import json
 import os
 
@@ -12,9 +14,9 @@ import numpy as np
 import pandas as pd
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-E = os.path.join(os.path.dirname(HERE), "expected_results_rev2")
-A2 = "/mnt/10t/assi_result/HCC/benchmark_datasets/annotation_results_rev2"
-GT = "/mnt/10t/assi_result/HCC/benchmark_datasets/ground_truth"
+E = os.environ.get("HCCBENCH_RESULTS", os.path.join(os.path.dirname(HERE), "expected_results_rev2"))
+A2 = (HCCBENCH_DATA + "/HCC/benchmark_datasets/annotation_results_rev2")
+GT = (HCCBENCH_DATA + "/HCC/benchmark_datasets/ground_truth")
 N = {}
 md = []
 
@@ -108,7 +110,7 @@ for _, r in so.iterrows():
 ex = pd.read_csv(f"{A2}/scgpt_reference_exclusion.csv")
 for _, r in ex.iterrows():
     put(f"disco_removed_{r.series}", f"{int(r.n_DISCO_cells_removed)} cells / {int(r.n_DISCO_samples_removed)} samples")
-ref = pd.read_csv("/mnt/10t/assi_result/HCC/benchmark_datasets/rev2_inputs/DISCO_reference/cells.csv")
+ref = pd.read_csv((HCCBENCH_DATA + "/HCC/benchmark_datasets/rev2_inputs/DISCO_reference/cells.csv"))
 put("shared_ref_cells", len(ref), str(ref.label.value_counts().to_dict()))
 put("shared_ref_samples", int(ref["sample"].nunique()))
 k = pd.read_csv(f"{E}/rev2_scgpt_k_sensitivity.csv")

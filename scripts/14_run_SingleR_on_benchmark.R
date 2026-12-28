@@ -4,6 +4,8 @@
 # full-matrix benchmark datasets. The output schema matches the existing
 # annotation_results/*_pred.csv files used by 02_benchmark_evaluation.py.
 
+# machine-specific roots; override with environment variables
+HCCBENCH_DATA <- Sys.getenv("HCCBENCH_DATA_ROOT", "/mnt/10t/assi_result")
 suppressPackageStartupMessages({
   library(Matrix)
   library(SingleR)
@@ -13,15 +15,15 @@ suppressPackageStartupMessages({
   library(zellkonverter)
 })
 
-BASE <- "/mnt/10t/assi_result/HCC/benchmark_datasets"
+BASE <- paste0(HCCBENCH_DATA, "/HCC/benchmark_datasets")
 OUT_DIR <- file.path(BASE, "annotation_results")
 DATASETS <- c("GSE125449", "GSE149614", "GSE156625",
               "GSE162616", "GSE202642", "GSE223204")
 H5AD_INPUTS <- c(
-  "GSE156625" = "/mnt/10t/assi_result/HCC/benchmark_datasets/GSE156625_benchmark.h5ad",
-  "GSE162616" = "/mnt/10t/assi_result/HCC/open_source_model/cytetype/adata_CyteType_GSE162616.h5ad",
-  "GSE202642" = "/mnt/10t/assi_result/HCC/open_source_model/cytetype/adata_CyteType_GSE202642.h5ad",
-  "GSE223204" = "/mnt/10t/assi_result/HCC/open_source_model/cytetype/adata_CyteType_GSE223204.h5ad"
+  "GSE156625" = paste0(HCCBENCH_DATA, "/HCC/benchmark_datasets/GSE156625_benchmark.h5ad"),
+  "GSE162616" = paste0(HCCBENCH_DATA, "/HCC/open_source_model/cytetype/adata_CyteType_GSE162616.h5ad"),
+  "GSE202642" = paste0(HCCBENCH_DATA, "/HCC/open_source_model/cytetype/adata_CyteType_GSE202642.h5ad"),
+  "GSE223204" = paste0(HCCBENCH_DATA, "/HCC/open_source_model/cytetype/adata_CyteType_GSE223204.h5ad")
 )
 
 dir.create(OUT_DIR, recursive = TRUE, showWarnings = FALSE)

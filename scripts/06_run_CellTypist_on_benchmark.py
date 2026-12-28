@@ -5,13 +5,15 @@ Uses Healthy_Human_Liver.pkl model (liver-specific, publicly available).
 CellTypist is a logistic regression-based classifier trained on curated
 single-cell atlases. No markers needed — uses full transcriptome.
 """
+import os as _hcc_os  # machine-specific roots; override with environment variables
+HCCBENCH_DATA = _hcc_os.environ.get("HCCBENCH_DATA_ROOT", "/mnt/10t/assi_result")
 
 import anndata, scanpy as sc, pandas as pd, numpy as np, warnings, os
 warnings.filterwarnings('ignore')
 import celltypist
 from celltypist import models
 
-OUT_DIR = "/mnt/10t/assi_result/HCC/benchmark_datasets/annotation_results"
+OUT_DIR = (HCCBENCH_DATA + "/HCC/benchmark_datasets/annotation_results")
 os.makedirs(OUT_DIR, exist_ok=True)
 
 # ─────────────────────────────────────────────
@@ -116,19 +118,19 @@ def run_celltypist(h5ad_path, dataset_name, label_map, majority_voting=True):
 
 if __name__ == "__main__":
     run_celltypist(
-        "/mnt/10t/assi_result/HCC/benchmark_datasets/GSE125449_benchmark.h5ad",
+        (HCCBENCH_DATA + "/HCC/benchmark_datasets/GSE125449_benchmark.h5ad"),
         "GSE125449",
         CELLTYPIST_TO_125449,
         majority_voting=True,
     )
     run_celltypist(
-        "/mnt/10t/assi_result/HCC/benchmark_datasets/GSE149614_benchmark.h5ad",
+        (HCCBENCH_DATA + "/HCC/benchmark_datasets/GSE149614_benchmark.h5ad"),
         "GSE149614",
         CELLTYPIST_TO_BROAD,
         majority_voting=True,
     )
     run_celltypist(
-        "/mnt/10t/assi_result/HCC/benchmark_datasets/GSE156625_benchmark.h5ad",
+        (HCCBENCH_DATA + "/HCC/benchmark_datasets/GSE156625_benchmark.h5ad"),
         "GSE156625",
         CELLTYPIST_TO_BROAD,
         majority_voting=False,

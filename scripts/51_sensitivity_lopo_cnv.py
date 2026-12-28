@@ -30,6 +30,8 @@ Writes (default expected_results_rev2/, or --out):
   rev2_cnv_GSE149614_by_sample.csv       CNV-high hepatocytes per sample, per site and overall
   rev2_cluster_purity_GSE156625.csv      majority-label share of the two partitions
 """
+import os as _hcc_os  # machine-specific roots; override with environment variables
+HCCBENCH_WORK = _hcc_os.environ.get("HCCBENCH_WORK_ROOT", "/mnt/10t/holiday")
 import argparse
 import importlib.util
 import os
@@ -45,6 +47,9 @@ spec.loader.exec_module(r31)
 ap = argparse.ArgumentParser()
 ap.add_argument("--out", default=os.path.join(os.path.dirname(HERE), "expected_results_rev2"))
 ap.add_argument("--B", type=int, default=1000)
+ap.add_argument("--main-scores", default=os.path.join(os.path.dirname(HERE), "expected_results_rev2",
+                                                    "rev2_scores.csv"),
+                help="scores of 31_rescore_common_cells.py run with the same HCCBENCH_GSE125449_SUBSET")
 args = ap.parse_args()
 OUT = args.out
 os.makedirs(OUT, exist_ok=True)
@@ -88,7 +93,7 @@ sens = pd.DataFrame(rows)
 sens.to_csv(f"{OUT}/rev2_sensitivity_stromal_mapping.csv", index=False, float_format="%.6f")
 
 # check against the main scores (canonical mapping must reproduce 31_rescore_common_cells.py)
-main = pd.read_csv(os.path.join(os.path.dirname(HERE), "expected_results_rev2", "rev2_scores.csv"))
+main = pd.read_csv(args.main_scores)
 main = main[(main.GT == "published") & (main.Vocab == "broad6") & (main.ToolSet == "all")]
 chk = sens[sens.Mapping == "canonical"].merge(main[["Dataset", "Tool", "MacroF1"]], on=["Dataset", "Tool"],
                                               suffixes=("", "_main"))
@@ -186,8 +191,8 @@ lab156 = pd.read_csv(f"{GTD}/GSE156625_published_ground_truth.tsv", sep="\t", in
 parts = [("authors' clustering (used by ScType and CyteType)",
           pd.read_csv(f"{GTD}/GSE156625_enrichr_ground_truth.tsv", sep="\t", index_col=0)["clusters"].astype(str)),
          ("independent re-clustering (39_build_annotation_package.py)",
-          pd.read_csv("/mnt/10t/holiday/hcc_paper/annotation_package_rev2/key_DO_NOT_SHARE/"
-                      "GSE156625_cluster_assignments.csv.gz", index_col="barcode")["cluster"].astype(str))]
+          pd.read_csv((HCCBENCH_WORK + "/hcc_paper/annotation_package_rev2/key_DO_NOT_SHARE/"
+                      "GSE156625_cluster_assignments.csv.gz"), index_col="barcode")["cluster"].astype(str))]
 pur = []
 for name, part in parts:
     part.index = part.index.astype(str)

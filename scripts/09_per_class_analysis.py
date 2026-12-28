@@ -6,6 +6,9 @@ Outputs:
   - FigS2: Per-class F1 heatmap for GSE125449 benchmark
   - Table S1: Full per-class metrics CSV
 """
+import os as _hcc_os  # machine-specific roots; override with environment variables
+HCCBENCH_DATA = _hcc_os.environ.get("HCCBENCH_DATA_ROOT", "/mnt/10t/assi_result")
+HCCBENCH_WORK = _hcc_os.environ.get("HCCBENCH_WORK_ROOT", "/mnt/10t/holiday")
 
 import pandas as pd
 import numpy as np
@@ -17,9 +20,9 @@ from sklearn.metrics import f1_score, precision_score, recall_score, classificat
 import os
 import runpy
 
-ANNOT_DIR = "/mnt/10t/assi_result/HCC/benchmark_datasets/annotation_results"
-FIG_DIR   = "/mnt/10t/assi_result/HCC/benchmark_datasets/evaluation/figures"
-EVAL_DIR  = "/mnt/10t/assi_result/HCC/benchmark_datasets/evaluation"
+ANNOT_DIR = (HCCBENCH_DATA + "/HCC/benchmark_datasets/annotation_results")
+FIG_DIR   = (HCCBENCH_DATA + "/HCC/benchmark_datasets/evaluation/figures")
+EVAL_DIR  = (HCCBENCH_DATA + "/HCC/benchmark_datasets/evaluation")
 os.makedirs(FIG_DIR, exist_ok=True)
 
 BROAD_LABELS    = ["T/NK", "Myeloid", "Hepatocyte", "B", "Endothelial", "Fibroblast"]
@@ -36,8 +39,8 @@ TOOL_COLORS = {
 }
 TOOL_ORDER = ["CellTypist", "ScType", "CyteType", "scGPT", "SingleR", "signacX", "CellAssign"]
 
-GT_DIR = "/mnt/10t/assi_result/HCC/benchmark_datasets/ground_truth"
-EVAL_MOD = runpy.run_path("/mnt/10t/holiday/hcc-annotation-benchmark/scripts/02_benchmark_evaluation.py")
+GT_DIR = (HCCBENCH_DATA + "/HCC/benchmark_datasets/ground_truth")
+EVAL_MOD = runpy.run_path((HCCBENCH_WORK + "/hcc-annotation-benchmark/scripts/02_benchmark_evaluation.py"))
 BROAD6_TO_BROAD7 = EVAL_MOD["BROAD6_TO_BROAD7"]
 SIGNACX_TO_BROAD6 = EVAL_MOD["SIGNACX_TO_BROAD6"]
 SIGNACX_TO_BROAD7 = EVAL_MOD["SIGNACX_TO_BROAD7"]

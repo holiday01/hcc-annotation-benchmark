@@ -4,6 +4,9 @@
 Writes /mnt/10t/holiday/hcc_paper/rev2/supplementary_rev2.tex and
 rev2/supp/SupplementaryData{1,2,3}.csv. Every value comes from expected_results_rev2/.
 """
+import os as _hcc_os  # machine-specific roots; override with environment variables
+HCCBENCH_DATA = _hcc_os.environ.get("HCCBENCH_DATA_ROOT", "/mnt/10t/assi_result")
+HCCBENCH_WORK = _hcc_os.environ.get("HCCBENCH_WORK_ROOT", "/mnt/10t/holiday")
 import os
 import shutil
 
@@ -12,8 +15,8 @@ import pandas as pd
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 E = os.path.join(os.path.dirname(HERE), "expected_results_rev2")
-A2 = "/mnt/10t/assi_result/HCC/benchmark_datasets/annotation_results_rev2"
-OUT = "/mnt/10t/holiday/hcc_paper/rev2"
+A2 = (HCCBENCH_DATA + "/HCC/benchmark_datasets/annotation_results_rev2")
+OUT = (HCCBENCH_WORK + "/hcc_paper/rev2")
 os.makedirs(f"{OUT}/supp", exist_ok=True)
 NAME = {"SeuratLT": "Seurat label transfer", "SingleRdisco": "SingleR (liver ref.)",
         "SingleR": "SingleR (HPCA)", "CellAssign": "CellAssign", "CellTypist": "CellTypist",
@@ -71,7 +74,7 @@ add(table("Label harmonisation summary: number of distinct raw labels per tool a
 
 # S2 shared reference
 ex = pd.read_csv(f"{A2}/scgpt_reference_exclusion.csv")
-ref = pd.read_csv("/mnt/10t/assi_result/HCC/benchmark_datasets/rev2_inputs/DISCO_reference/cells.csv")
+ref = pd.read_csv((HCCBENCH_DATA + "/HCC/benchmark_datasets/rev2_inputs/DISCO_reference/cells.csv"))
 rows = [[r.series, str(int(r.n_accessions)), f"{int(r.n_DISCO_samples_removed)}", f"{int(r.n_DISCO_cells_removed):,}"]
         for r in ex.itertuples()]
 comp = ref.label.value_counts()

@@ -6,6 +6,8 @@
 #
 # Usage: Rscript 24_run_singler_signacx_on_simulated.R
 
+# machine-specific roots; override with environment variables
+HCCBENCH_DATA <- Sys.getenv("HCCBENCH_DATA_ROOT", "/mnt/10t/assi_result")
 suppressPackageStartupMessages({
   library(Seurat)
   library(SingleR)
@@ -17,8 +19,8 @@ suppressPackageStartupMessages({
 options(Seurat.object.assay.version = "v3")
 use_python("/home/holiday01/miniconda/bin/python3", required = TRUE)
 
-H5AD   <- "/mnt/10t/assi_result/HCC/benchmark_datasets/simulated_benchmark.h5ad"
-OUT_DIR <- "/mnt/10t/assi_result/HCC/benchmark_datasets/annotation_results"
+H5AD   <- paste0(HCCBENCH_DATA, "/HCC/benchmark_datasets/simulated_benchmark.h5ad")
+OUT_DIR <- paste0(HCCBENCH_DATA, "/HCC/benchmark_datasets/annotation_results")
 dir.create(OUT_DIR, showWarnings = FALSE, recursive = TRUE)
 
 # ── Load simulated h5ad via reticulate ───────────────────────────────────────

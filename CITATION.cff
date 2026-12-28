@@ -6,16 +6,17 @@ message: >-
 title: "HCC scRNA-seq Cell Type Annotation Benchmark"
 abstract: >-
   Benchmarking pipeline for hepatocellular carcinoma single-cell RNA
-  sequencing cell-type annotation tools. Version 1.2.2 (second revision)
+  sequencing cell-type annotation tools. Version 1.3.0 (third revision)
   evaluates twelve configurations of eleven tools (reference-based,
   marker-based, neural-network, foundation-model and large-language-model)
   on six cohorts, scoring every tool on the same cells with one label
   harmonisation, against investigator-curated labels, a flow-sorted cohort
   and an exploratory inferCNV-based copy-number analysis, with EnrichR-derived labels as a
-  secondary concordance reference.
+  secondary concordance reference. The primary analysis uses the HCC samples
+  of GSE125449, whose cholangiocarcinoma samples are analysed separately.
 type: software
-version: 1.2.2
-date-released: 2026-11-15
+version: 1.3.0
+date-released: 2026-12-23
 authors:
   - family-names: Chiu
     given-names: Yen-Jung

@@ -1,0 +1,1842 @@
+Vocab,Subset,Tool,GT,Pred,n_cells
+broad6,all,CellTypist,B,B,991
+broad6,all,CellTypist,B,T/NK,2
+broad6,all,CellTypist,Endothelial,Endothelial,1091
+broad6,all,CellTypist,Endothelial,Fibroblast,4
+broad6,all,CellTypist,Endothelial,Myeloid,1
+broad6,all,CellTypist,Endothelial,T/NK,1
+broad6,all,CellTypist,Fibroblast,Endothelial,2
+broad6,all,CellTypist,Fibroblast,Fibroblast,976
+broad6,all,CellTypist,Fibroblast,Hepatocyte,2
+broad6,all,CellTypist,Fibroblast,Myeloid,1
+broad6,all,CellTypist,Hepatocyte,B,3
+broad6,all,CellTypist,Hepatocyte,Endothelial,22
+broad6,all,CellTypist,Hepatocyte,Fibroblast,2
+broad6,all,CellTypist,Hepatocyte,Hepatocyte,3011
+broad6,all,CellTypist,Hepatocyte,Myeloid,1
+broad6,all,CellTypist,Hepatocyte,T/NK,55
+broad6,all,CellTypist,Myeloid,B,75
+broad6,all,CellTypist,Myeloid,Myeloid,675
+broad6,all,CellTypist,Myeloid,T/NK,2
+broad6,all,CellTypist,T/NK,B,40
+broad6,all,CellTypist,T/NK,Endothelial,1
+broad6,all,CellTypist,T/NK,Hepatocyte,2
+broad6,all,CellTypist,T/NK,Myeloid,1
+broad6,all,CellTypist,T/NK,T/NK,2791
+broad6,all,SingleR,B,B,945
+broad6,all,SingleR,B,Myeloid,1
+broad6,all,SingleR,B,T/NK,45
+broad6,all,SingleR,B,Unknown,2
+broad6,all,SingleR,Endothelial,Endothelial,1079
+broad6,all,SingleR,Endothelial,Fibroblast,3
+broad6,all,SingleR,Endothelial,Hepatocyte,3
+broad6,all,SingleR,Endothelial,Myeloid,4
+broad6,all,SingleR,Endothelial,T/NK,4
+broad6,all,SingleR,Endothelial,Unknown,4
+broad6,all,SingleR,Fibroblast,Endothelial,9
+broad6,all,SingleR,Fibroblast,Fibroblast,386
+broad6,all,SingleR,Fibroblast,Hepatocyte,4
+broad6,all,SingleR,Fibroblast,Myeloid,1
+broad6,all,SingleR,Fibroblast,Unknown,581
+broad6,all,SingleR,Hepatocyte,B,1
+broad6,all,SingleR,Hepatocyte,Endothelial,3
+broad6,all,SingleR,Hepatocyte,Fibroblast,8
+broad6,all,SingleR,Hepatocyte,Hepatocyte,3023
+broad6,all,SingleR,Hepatocyte,Myeloid,7
+broad6,all,SingleR,Hepatocyte,T/NK,6
+broad6,all,SingleR,Hepatocyte,Unknown,46
+broad6,all,SingleR,Myeloid,B,71
+broad6,all,SingleR,Myeloid,Myeloid,671
+broad6,all,SingleR,Myeloid,T/NK,6
+broad6,all,SingleR,Myeloid,Unknown,4
+broad6,all,SingleR,T/NK,B,24
+broad6,all,SingleR,T/NK,Endothelial,3
+broad6,all,SingleR,T/NK,Hepatocyte,1
+broad6,all,SingleR,T/NK,Myeloid,1
+broad6,all,SingleR,T/NK,T/NK,2802
+broad6,all,SingleR,T/NK,Unknown,4
+broad6,all,ScType,B,B,968
+broad6,all,ScType,B,T/NK,25
+broad6,all,ScType,Endothelial,Endothelial,1090
+broad6,all,ScType,Endothelial,Fibroblast,4
+broad6,all,ScType,Endothelial,Myeloid,2
+broad6,all,ScType,Endothelial,T/NK,1
+broad6,all,ScType,Fibroblast,Endothelial,1
+broad6,all,ScType,Fibroblast,Fibroblast,977
+broad6,all,ScType,Fibroblast,Hepatocyte,2
+broad6,all,ScType,Fibroblast,Myeloid,1
+broad6,all,ScType,Hepatocyte,B,2
+broad6,all,ScType,Hepatocyte,Endothelial,2
+broad6,all,ScType,Hepatocyte,Fibroblast,2
+broad6,all,ScType,Hepatocyte,Hepatocyte,3082
+broad6,all,ScType,Hepatocyte,Myeloid,1
+broad6,all,ScType,Hepatocyte,T/NK,5
+broad6,all,ScType,Myeloid,B,2
+broad6,all,ScType,Myeloid,Myeloid,746
+broad6,all,ScType,Myeloid,T/NK,4
+broad6,all,ScType,T/NK,B,25
+broad6,all,ScType,T/NK,Hepatocyte,3
+broad6,all,ScType,T/NK,Myeloid,1
+broad6,all,ScType,T/NK,T/NK,2806
+broad6,all,CellAssign,B,B,970
+broad6,all,CellAssign,B,Myeloid,17
+broad6,all,CellAssign,B,T/NK,6
+broad6,all,CellAssign,Endothelial,B,2
+broad6,all,CellAssign,Endothelial,Endothelial,1047
+broad6,all,CellAssign,Endothelial,Fibroblast,38
+broad6,all,CellAssign,Endothelial,Hepatocyte,1
+broad6,all,CellAssign,Endothelial,Myeloid,4
+broad6,all,CellAssign,Endothelial,T/NK,5
+broad6,all,CellAssign,Fibroblast,B,2
+broad6,all,CellAssign,Fibroblast,Endothelial,5
+broad6,all,CellAssign,Fibroblast,Fibroblast,962
+broad6,all,CellAssign,Fibroblast,Hepatocyte,1
+broad6,all,CellAssign,Fibroblast,Myeloid,4
+broad6,all,CellAssign,Fibroblast,T/NK,7
+broad6,all,CellAssign,Hepatocyte,B,52
+broad6,all,CellAssign,Hepatocyte,Endothelial,16
+broad6,all,CellAssign,Hepatocyte,Fibroblast,36
+broad6,all,CellAssign,Hepatocyte,Hepatocyte,1494
+broad6,all,CellAssign,Hepatocyte,Myeloid,1246
+broad6,all,CellAssign,Hepatocyte,T/NK,250
+broad6,all,CellAssign,Myeloid,B,71
+broad6,all,CellAssign,Myeloid,Endothelial,1
+broad6,all,CellAssign,Myeloid,Hepatocyte,2
+broad6,all,CellAssign,Myeloid,Myeloid,664
+broad6,all,CellAssign,Myeloid,T/NK,14
+broad6,all,CellAssign,T/NK,B,43
+broad6,all,CellAssign,T/NK,Endothelial,9
+broad6,all,CellAssign,T/NK,Fibroblast,7
+broad6,all,CellAssign,T/NK,Hepatocyte,4
+broad6,all,CellAssign,T/NK,Myeloid,14
+broad6,all,CellAssign,T/NK,T/NK,2758
+broad6,all,SignacX,B,B,799
+broad6,all,SignacX,B,Myeloid,82
+broad6,all,SignacX,B,T/NK,38
+broad6,all,SignacX,B,Unknown,74
+broad6,all,SignacX,Endothelial,Endothelial,1025
+broad6,all,SignacX,Endothelial,Fibroblast,3
+broad6,all,SignacX,Endothelial,Hepatocyte,1
+broad6,all,SignacX,Endothelial,Myeloid,2
+broad6,all,SignacX,Endothelial,Unknown,66
+broad6,all,SignacX,Fibroblast,Endothelial,5
+broad6,all,SignacX,Fibroblast,Fibroblast,746
+broad6,all,SignacX,Fibroblast,T/NK,2
+broad6,all,SignacX,Fibroblast,Unknown,228
+broad6,all,SignacX,Hepatocyte,Endothelial,11
+broad6,all,SignacX,Hepatocyte,Fibroblast,80
+broad6,all,SignacX,Hepatocyte,Hepatocyte,2273
+broad6,all,SignacX,Hepatocyte,Myeloid,18
+broad6,all,SignacX,Hepatocyte,T/NK,10
+broad6,all,SignacX,Hepatocyte,Unknown,702
+broad6,all,SignacX,Myeloid,B,42
+broad6,all,SignacX,Myeloid,Myeloid,422
+broad6,all,SignacX,Myeloid,T/NK,1
+broad6,all,SignacX,Myeloid,Unknown,287
+broad6,all,SignacX,T/NK,B,9
+broad6,all,SignacX,T/NK,Endothelial,1
+broad6,all,SignacX,T/NK,Myeloid,10
+broad6,all,SignacX,T/NK,T/NK,2670
+broad6,all,SignacX,T/NK,Unknown,145
+broad6,all,CyteType,B,B,992
+broad6,all,CyteType,B,T/NK,1
+broad6,all,CyteType,Endothelial,Endothelial,1087
+broad6,all,CyteType,Endothelial,Fibroblast,5
+broad6,all,CyteType,Endothelial,Hepatocyte,1
+broad6,all,CyteType,Endothelial,Myeloid,2
+broad6,all,CyteType,Endothelial,T/NK,2
+broad6,all,CyteType,Fibroblast,Endothelial,1
+broad6,all,CyteType,Fibroblast,Fibroblast,977
+broad6,all,CyteType,Fibroblast,Hepatocyte,2
+broad6,all,CyteType,Fibroblast,Myeloid,1
+broad6,all,CyteType,Hepatocyte,B,1
+broad6,all,CyteType,Hepatocyte,Endothelial,1
+broad6,all,CyteType,Hepatocyte,Fibroblast,3
+broad6,all,CyteType,Hepatocyte,Hepatocyte,3087
+broad6,all,CyteType,Hepatocyte,T/NK,2
+broad6,all,CyteType,Myeloid,B,63
+broad6,all,CyteType,Myeloid,Hepatocyte,2
+broad6,all,CyteType,Myeloid,Myeloid,685
+broad6,all,CyteType,Myeloid,T/NK,2
+broad6,all,CyteType,T/NK,B,18
+broad6,all,CyteType,T/NK,Endothelial,1
+broad6,all,CyteType,T/NK,Hepatocyte,3
+broad6,all,CyteType,T/NK,Myeloid,3
+broad6,all,CyteType,T/NK,T/NK,2810
+broad6,all,scGPT,B,B,993
+broad6,all,scGPT,Endothelial,Endothelial,1082
+broad6,all,scGPT,Endothelial,Fibroblast,14
+broad6,all,scGPT,Endothelial,T/NK,1
+broad6,all,scGPT,Fibroblast,B,1
+broad6,all,scGPT,Fibroblast,Endothelial,39
+broad6,all,scGPT,Fibroblast,Fibroblast,939
+broad6,all,scGPT,Fibroblast,Myeloid,2
+broad6,all,scGPT,Hepatocyte,B,63
+broad6,all,scGPT,Hepatocyte,Endothelial,185
+broad6,all,scGPT,Hepatocyte,Fibroblast,59
+broad6,all,scGPT,Hepatocyte,Hepatocyte,2719
+broad6,all,scGPT,Hepatocyte,Myeloid,38
+broad6,all,scGPT,Hepatocyte,T/NK,30
+broad6,all,scGPT,Myeloid,B,69
+broad6,all,scGPT,Myeloid,Myeloid,681
+broad6,all,scGPT,Myeloid,T/NK,2
+broad6,all,scGPT,T/NK,B,28
+broad6,all,scGPT,T/NK,Endothelial,2
+broad6,all,scGPT,T/NK,Hepatocyte,2
+broad6,all,scGPT,T/NK,Myeloid,4
+broad6,all,scGPT,T/NK,T/NK,2799
+broad6,all,SeuratLT,B,B,984
+broad6,all,SeuratLT,B,T/NK,9
+broad6,all,SeuratLT,Endothelial,Endothelial,1062
+broad6,all,SeuratLT,Endothelial,Fibroblast,33
+broad6,all,SeuratLT,Endothelial,T/NK,2
+broad6,all,SeuratLT,Fibroblast,Endothelial,19
+broad6,all,SeuratLT,Fibroblast,Fibroblast,962
+broad6,all,SeuratLT,Hepatocyte,B,2
+broad6,all,SeuratLT,Hepatocyte,Endothelial,1
+broad6,all,SeuratLT,Hepatocyte,Fibroblast,7
+broad6,all,SeuratLT,Hepatocyte,Hepatocyte,3065
+broad6,all,SeuratLT,Hepatocyte,T/NK,19
+broad6,all,SeuratLT,Myeloid,B,73
+broad6,all,SeuratLT,Myeloid,Myeloid,671
+broad6,all,SeuratLT,Myeloid,T/NK,8
+broad6,all,SeuratLT,T/NK,B,30
+broad6,all,SeuratLT,T/NK,Endothelial,4
+broad6,all,SeuratLT,T/NK,Fibroblast,2
+broad6,all,SeuratLT,T/NK,Hepatocyte,2
+broad6,all,SeuratLT,T/NK,Myeloid,34
+broad6,all,SeuratLT,T/NK,T/NK,2763
+broad6,all,SingleRdisco,B,B,993
+broad6,all,SingleRdisco,Endothelial,Endothelial,1062
+broad6,all,SingleRdisco,Endothelial,Fibroblast,33
+broad6,all,SingleRdisco,Endothelial,Myeloid,1
+broad6,all,SingleRdisco,Endothelial,Unknown,1
+broad6,all,SingleRdisco,Fibroblast,Fibroblast,981
+broad6,all,SingleRdisco,Hepatocyte,B,6
+broad6,all,SingleRdisco,Hepatocyte,Endothelial,341
+broad6,all,SingleRdisco,Hepatocyte,Fibroblast,89
+broad6,all,SingleRdisco,Hepatocyte,Hepatocyte,2441
+broad6,all,SingleRdisco,Hepatocyte,Myeloid,28
+broad6,all,SingleRdisco,Hepatocyte,T/NK,3
+broad6,all,SingleRdisco,Hepatocyte,Unknown,186
+broad6,all,SingleRdisco,Myeloid,B,70
+broad6,all,SingleRdisco,Myeloid,Endothelial,1
+broad6,all,SingleRdisco,Myeloid,Myeloid,680
+broad6,all,SingleRdisco,Myeloid,T/NK,1
+broad6,all,SingleRdisco,T/NK,B,52
+broad6,all,SingleRdisco,T/NK,Endothelial,2
+broad6,all,SingleRdisco,T/NK,Fibroblast,1
+broad6,all,SingleRdisco,T/NK,Hepatocyte,2
+broad6,all,SingleRdisco,T/NK,Myeloid,2
+broad6,all,SingleRdisco,T/NK,T/NK,2760
+broad6,all,SingleRdisco,T/NK,Unknown,16
+broad6,all,scmap,B,B,965
+broad6,all,scmap,B,Myeloid,8
+broad6,all,scmap,B,T/NK,9
+broad6,all,scmap,B,Unknown,11
+broad6,all,scmap,Endothelial,Endothelial,1054
+broad6,all,scmap,Endothelial,Fibroblast,26
+broad6,all,scmap,Endothelial,Myeloid,2
+broad6,all,scmap,Endothelial,T/NK,1
+broad6,all,scmap,Endothelial,Unknown,14
+broad6,all,scmap,Fibroblast,Endothelial,1
+broad6,all,scmap,Fibroblast,Fibroblast,949
+broad6,all,scmap,Fibroblast,Myeloid,1
+broad6,all,scmap,Fibroblast,Unknown,30
+broad6,all,scmap,Hepatocyte,B,375
+broad6,all,scmap,Hepatocyte,Endothelial,553
+broad6,all,scmap,Hepatocyte,Fibroblast,44
+broad6,all,scmap,Hepatocyte,Hepatocyte,1202
+broad6,all,scmap,Hepatocyte,Myeloid,71
+broad6,all,scmap,Hepatocyte,T/NK,8
+broad6,all,scmap,Hepatocyte,Unknown,841
+broad6,all,scmap,Myeloid,B,58
+broad6,all,scmap,Myeloid,Myeloid,690
+broad6,all,scmap,Myeloid,Unknown,4
+broad6,all,scmap,T/NK,B,63
+broad6,all,scmap,T/NK,Endothelial,2
+broad6,all,scmap,T/NK,Myeloid,24
+broad6,all,scmap,T/NK,T/NK,2717
+broad6,all,scmap,T/NK,Unknown,29
+broad6,all,scPred,B,B,980
+broad6,all,scPred,B,T/NK,2
+broad6,all,scPred,B,Unknown,11
+broad6,all,scPred,Endothelial,Endothelial,1075
+broad6,all,scPred,Endothelial,Fibroblast,16
+broad6,all,scPred,Endothelial,Unknown,6
+broad6,all,scPred,Fibroblast,Fibroblast,969
+broad6,all,scPred,Fibroblast,Unknown,12
+broad6,all,scPred,Hepatocyte,B,5
+broad6,all,scPred,Hepatocyte,Endothelial,4
+broad6,all,scPred,Hepatocyte,Fibroblast,5
+broad6,all,scPred,Hepatocyte,Hepatocyte,2981
+broad6,all,scPred,Hepatocyte,Myeloid,2
+broad6,all,scPred,Hepatocyte,Unknown,97
+broad6,all,scPred,Myeloid,B,71
+broad6,all,scPred,Myeloid,Myeloid,666
+broad6,all,scPred,Myeloid,T/NK,1
+broad6,all,scPred,Myeloid,Unknown,14
+broad6,all,scPred,T/NK,B,28
+broad6,all,scPred,T/NK,Endothelial,3
+broad6,all,scPred,T/NK,Fibroblast,1
+broad6,all,scPred,T/NK,Hepatocyte,3
+broad6,all,scPred,T/NK,Myeloid,4
+broad6,all,scPred,T/NK,T/NK,2521
+broad6,all,scPred,T/NK,Unknown,275
+broad6,all,SingleCellNet,B,B,970
+broad6,all,SingleCellNet,B,Endothelial,2
+broad6,all,SingleCellNet,B,Myeloid,8
+broad6,all,SingleCellNet,B,T/NK,13
+broad6,all,SingleCellNet,Endothelial,B,1
+broad6,all,SingleCellNet,Endothelial,Endothelial,1068
+broad6,all,SingleCellNet,Endothelial,Fibroblast,24
+broad6,all,SingleCellNet,Endothelial,Hepatocyte,1
+broad6,all,SingleCellNet,Endothelial,Myeloid,2
+broad6,all,SingleCellNet,Endothelial,T/NK,1
+broad6,all,SingleCellNet,Fibroblast,B,12
+broad6,all,SingleCellNet,Fibroblast,Endothelial,73
+broad6,all,SingleCellNet,Fibroblast,Fibroblast,887
+broad6,all,SingleCellNet,Fibroblast,Hepatocyte,1
+broad6,all,SingleCellNet,Fibroblast,Myeloid,6
+broad6,all,SingleCellNet,Fibroblast,T/NK,2
+broad6,all,SingleCellNet,Hepatocyte,B,284
+broad6,all,SingleCellNet,Hepatocyte,Endothelial,493
+broad6,all,SingleCellNet,Hepatocyte,Fibroblast,18
+broad6,all,SingleCellNet,Hepatocyte,Hepatocyte,2092
+broad6,all,SingleCellNet,Hepatocyte,Myeloid,82
+broad6,all,SingleCellNet,Hepatocyte,T/NK,125
+broad6,all,SingleCellNet,Myeloid,B,72
+broad6,all,SingleCellNet,Myeloid,Endothelial,4
+broad6,all,SingleCellNet,Myeloid,Myeloid,674
+broad6,all,SingleCellNet,Myeloid,T/NK,2
+broad6,all,SingleCellNet,T/NK,B,209
+broad6,all,SingleCellNet,T/NK,Endothelial,35
+broad6,all,SingleCellNet,T/NK,Hepatocyte,20
+broad6,all,SingleCellNet,T/NK,Myeloid,65
+broad6,all,SingleCellNet,T/NK,T/NK,2506
+broad6,HCC,CellTypist,B,B,605
+broad6,HCC,CellTypist,Endothelial,Endothelial,764
+broad6,HCC,CellTypist,Endothelial,Myeloid,1
+broad6,HCC,CellTypist,Fibroblast,Endothelial,1
+broad6,HCC,CellTypist,Fibroblast,Fibroblast,535
+broad6,HCC,CellTypist,Fibroblast,Hepatocyte,1
+broad6,HCC,CellTypist,Fibroblast,Myeloid,1
+broad6,HCC,CellTypist,Hepatocyte,B,1
+broad6,HCC,CellTypist,Hepatocyte,Endothelial,1
+broad6,HCC,CellTypist,Hepatocyte,Fibroblast,1
+broad6,HCC,CellTypist,Hepatocyte,Hepatocyte,956
+broad6,HCC,CellTypist,Hepatocyte,T/NK,53
+broad6,HCC,CellTypist,Myeloid,B,34
+broad6,HCC,CellTypist,Myeloid,Myeloid,266
+broad6,HCC,CellTypist,T/NK,B,11
+broad6,HCC,CellTypist,T/NK,Endothelial,1
+broad6,HCC,CellTypist,T/NK,T/NK,589
+broad6,HCC,SingleR,B,B,582
+broad6,HCC,SingleR,B,Myeloid,1
+broad6,HCC,SingleR,B,T/NK,21
+broad6,HCC,SingleR,B,Unknown,1
+broad6,HCC,SingleR,Endothelial,Endothelial,757
+broad6,HCC,SingleR,Endothelial,Fibroblast,2
+broad6,HCC,SingleR,Endothelial,Hepatocyte,1
+broad6,HCC,SingleR,Endothelial,Myeloid,3
+broad6,HCC,SingleR,Endothelial,T/NK,2
+broad6,HCC,SingleR,Fibroblast,Endothelial,8
+broad6,HCC,SingleR,Fibroblast,Fibroblast,124
+broad6,HCC,SingleR,Fibroblast,Hepatocyte,4
+broad6,HCC,SingleR,Fibroblast,Myeloid,1
+broad6,HCC,SingleR,Fibroblast,Unknown,401
+broad6,HCC,SingleR,Hepatocyte,B,1
+broad6,HCC,SingleR,Hepatocyte,Fibroblast,1
+broad6,HCC,SingleR,Hepatocyte,Hepatocyte,998
+broad6,HCC,SingleR,Hepatocyte,T/NK,2
+broad6,HCC,SingleR,Hepatocyte,Unknown,10
+broad6,HCC,SingleR,Myeloid,B,34
+broad6,HCC,SingleR,Myeloid,Myeloid,264
+broad6,HCC,SingleR,Myeloid,T/NK,1
+broad6,HCC,SingleR,Myeloid,Unknown,1
+broad6,HCC,SingleR,T/NK,B,8
+broad6,HCC,SingleR,T/NK,T/NK,593
+broad6,HCC,ScType,B,B,605
+broad6,HCC,ScType,Endothelial,Endothelial,763
+broad6,HCC,ScType,Endothelial,Myeloid,2
+broad6,HCC,ScType,Fibroblast,Endothelial,1
+broad6,HCC,ScType,Fibroblast,Fibroblast,536
+broad6,HCC,ScType,Fibroblast,Myeloid,1
+broad6,HCC,ScType,Hepatocyte,B,1
+broad6,HCC,ScType,Hepatocyte,Endothelial,1
+broad6,HCC,ScType,Hepatocyte,Fibroblast,1
+broad6,HCC,ScType,Hepatocyte,Hepatocyte,1007
+broad6,HCC,ScType,Hepatocyte,T/NK,2
+broad6,HCC,ScType,Myeloid,B,1
+broad6,HCC,ScType,Myeloid,Myeloid,299
+broad6,HCC,ScType,T/NK,B,9
+broad6,HCC,ScType,T/NK,Hepatocyte,1
+broad6,HCC,ScType,T/NK,T/NK,591
+broad6,HCC,CellAssign,B,B,605
+broad6,HCC,CellAssign,Endothelial,Endothelial,732
+broad6,HCC,CellAssign,Endothelial,Fibroblast,28
+broad6,HCC,CellAssign,Endothelial,Hepatocyte,1
+broad6,HCC,CellAssign,Endothelial,Myeloid,2
+broad6,HCC,CellAssign,Endothelial,T/NK,2
+broad6,HCC,CellAssign,Fibroblast,Endothelial,3
+broad6,HCC,CellAssign,Fibroblast,Fibroblast,528
+broad6,HCC,CellAssign,Fibroblast,Hepatocyte,1
+broad6,HCC,CellAssign,Fibroblast,Myeloid,4
+broad6,HCC,CellAssign,Fibroblast,T/NK,2
+broad6,HCC,CellAssign,Hepatocyte,B,4
+broad6,HCC,CellAssign,Hepatocyte,Fibroblast,3
+broad6,HCC,CellAssign,Hepatocyte,Hepatocyte,973
+broad6,HCC,CellAssign,Hepatocyte,Myeloid,19
+broad6,HCC,CellAssign,Hepatocyte,T/NK,13
+broad6,HCC,CellAssign,Myeloid,B,33
+broad6,HCC,CellAssign,Myeloid,Endothelial,1
+broad6,HCC,CellAssign,Myeloid,Hepatocyte,1
+broad6,HCC,CellAssign,Myeloid,Myeloid,261
+broad6,HCC,CellAssign,Myeloid,T/NK,4
+broad6,HCC,CellAssign,T/NK,B,18
+broad6,HCC,CellAssign,T/NK,Endothelial,2
+broad6,HCC,CellAssign,T/NK,Hepatocyte,2
+broad6,HCC,CellAssign,T/NK,Myeloid,2
+broad6,HCC,CellAssign,T/NK,T/NK,577
+broad6,HCC,SignacX,B,B,506
+broad6,HCC,SignacX,B,Myeloid,52
+broad6,HCC,SignacX,B,T/NK,22
+broad6,HCC,SignacX,B,Unknown,25
+broad6,HCC,SignacX,Endothelial,Endothelial,733
+broad6,HCC,SignacX,Endothelial,Fibroblast,2
+broad6,HCC,SignacX,Endothelial,Hepatocyte,1
+broad6,HCC,SignacX,Endothelial,Myeloid,1
+broad6,HCC,SignacX,Endothelial,Unknown,28
+broad6,HCC,SignacX,Fibroblast,Endothelial,1
+broad6,HCC,SignacX,Fibroblast,Fibroblast,352
+broad6,HCC,SignacX,Fibroblast,Unknown,185
+broad6,HCC,SignacX,Hepatocyte,Endothelial,4
+broad6,HCC,SignacX,Hepatocyte,Fibroblast,56
+broad6,HCC,SignacX,Hepatocyte,Hepatocyte,610
+broad6,HCC,SignacX,Hepatocyte,Myeloid,7
+broad6,HCC,SignacX,Hepatocyte,T/NK,4
+broad6,HCC,SignacX,Hepatocyte,Unknown,331
+broad6,HCC,SignacX,Myeloid,B,13
+broad6,HCC,SignacX,Myeloid,Myeloid,163
+broad6,HCC,SignacX,Myeloid,Unknown,124
+broad6,HCC,SignacX,T/NK,B,3
+broad6,HCC,SignacX,T/NK,T/NK,564
+broad6,HCC,SignacX,T/NK,Unknown,34
+broad6,HCC,CyteType,B,B,605
+broad6,HCC,CyteType,Endothelial,Endothelial,761
+broad6,HCC,CyteType,Endothelial,Fibroblast,1
+broad6,HCC,CyteType,Endothelial,Myeloid,2
+broad6,HCC,CyteType,Endothelial,T/NK,1
+broad6,HCC,CyteType,Fibroblast,Endothelial,1
+broad6,HCC,CyteType,Fibroblast,Fibroblast,536
+broad6,HCC,CyteType,Fibroblast,Myeloid,1
+broad6,HCC,CyteType,Hepatocyte,B,1
+broad6,HCC,CyteType,Hepatocyte,Fibroblast,1
+broad6,HCC,CyteType,Hepatocyte,Hepatocyte,1009
+broad6,HCC,CyteType,Hepatocyte,T/NK,1
+broad6,HCC,CyteType,Myeloid,B,29
+broad6,HCC,CyteType,Myeloid,Myeloid,271
+broad6,HCC,CyteType,T/NK,B,10
+broad6,HCC,CyteType,T/NK,Hepatocyte,1
+broad6,HCC,CyteType,T/NK,T/NK,590
+broad6,HCC,scGPT,B,B,605
+broad6,HCC,scGPT,Endothelial,Endothelial,751
+broad6,HCC,scGPT,Endothelial,Fibroblast,14
+broad6,HCC,scGPT,Fibroblast,Endothelial,6
+broad6,HCC,scGPT,Fibroblast,Fibroblast,531
+broad6,HCC,scGPT,Fibroblast,Myeloid,1
+broad6,HCC,scGPT,Hepatocyte,B,6
+broad6,HCC,scGPT,Hepatocyte,Endothelial,4
+broad6,HCC,scGPT,Hepatocyte,Fibroblast,5
+broad6,HCC,scGPT,Hepatocyte,Hepatocyte,991
+broad6,HCC,scGPT,Hepatocyte,Myeloid,2
+broad6,HCC,scGPT,Hepatocyte,T/NK,4
+broad6,HCC,scGPT,Myeloid,B,31
+broad6,HCC,scGPT,Myeloid,Myeloid,268
+broad6,HCC,scGPT,Myeloid,T/NK,1
+broad6,HCC,scGPT,T/NK,B,15
+broad6,HCC,scGPT,T/NK,T/NK,586
+broad6,HCC,SeuratLT,B,B,605
+broad6,HCC,SeuratLT,Endothelial,Endothelial,739
+broad6,HCC,SeuratLT,Endothelial,Fibroblast,26
+broad6,HCC,SeuratLT,Fibroblast,Endothelial,9
+broad6,HCC,SeuratLT,Fibroblast,Fibroblast,529
+broad6,HCC,SeuratLT,Hepatocyte,B,1
+broad6,HCC,SeuratLT,Hepatocyte,Fibroblast,2
+broad6,HCC,SeuratLT,Hepatocyte,Hepatocyte,1008
+broad6,HCC,SeuratLT,Hepatocyte,T/NK,1
+broad6,HCC,SeuratLT,Myeloid,B,32
+broad6,HCC,SeuratLT,Myeloid,Myeloid,266
+broad6,HCC,SeuratLT,Myeloid,T/NK,2
+broad6,HCC,SeuratLT,T/NK,B,15
+broad6,HCC,SeuratLT,T/NK,Myeloid,14
+broad6,HCC,SeuratLT,T/NK,T/NK,572
+broad6,HCC,SingleRdisco,B,B,605
+broad6,HCC,SingleRdisco,Endothelial,Endothelial,732
+broad6,HCC,SingleRdisco,Endothelial,Fibroblast,32
+broad6,HCC,SingleRdisco,Endothelial,Myeloid,1
+broad6,HCC,SingleRdisco,Fibroblast,Fibroblast,538
+broad6,HCC,SingleRdisco,Hepatocyte,B,2
+broad6,HCC,SingleRdisco,Hepatocyte,Fibroblast,4
+broad6,HCC,SingleRdisco,Hepatocyte,Hepatocyte,1001
+broad6,HCC,SingleRdisco,Hepatocyte,T/NK,1
+broad6,HCC,SingleRdisco,Hepatocyte,Unknown,4
+broad6,HCC,SingleRdisco,Myeloid,B,33
+broad6,HCC,SingleRdisco,Myeloid,Endothelial,1
+broad6,HCC,SingleRdisco,Myeloid,Myeloid,265
+broad6,HCC,SingleRdisco,Myeloid,T/NK,1
+broad6,HCC,SingleRdisco,T/NK,B,25
+broad6,HCC,SingleRdisco,T/NK,T/NK,575
+broad6,HCC,SingleRdisco,T/NK,Unknown,1
+broad6,HCC,scmap,B,B,596
+broad6,HCC,scmap,B,Unknown,9
+broad6,HCC,scmap,Endothelial,Endothelial,732
+broad6,HCC,scmap,Endothelial,Fibroblast,26
+broad6,HCC,scmap,Endothelial,Myeloid,2
+broad6,HCC,scmap,Endothelial,Unknown,5
+broad6,HCC,scmap,Fibroblast,Fibroblast,533
+broad6,HCC,scmap,Fibroblast,Myeloid,1
+broad6,HCC,scmap,Fibroblast,Unknown,4
+broad6,HCC,scmap,Hepatocyte,B,6
+broad6,HCC,scmap,Hepatocyte,Endothelial,4
+broad6,HCC,scmap,Hepatocyte,Fibroblast,12
+broad6,HCC,scmap,Hepatocyte,Hepatocyte,929
+broad6,HCC,scmap,Hepatocyte,Myeloid,2
+broad6,HCC,scmap,Hepatocyte,T/NK,2
+broad6,HCC,scmap,Hepatocyte,Unknown,57
+broad6,HCC,scmap,Myeloid,B,30
+broad6,HCC,scmap,Myeloid,Myeloid,269
+broad6,HCC,scmap,Myeloid,Unknown,1
+broad6,HCC,scmap,T/NK,B,39
+broad6,HCC,scmap,T/NK,Myeloid,2
+broad6,HCC,scmap,T/NK,T/NK,545
+broad6,HCC,scmap,T/NK,Unknown,15
+broad6,HCC,scPred,B,B,605
+broad6,HCC,scPred,Endothelial,Endothelial,750
+broad6,HCC,scPred,Endothelial,Fibroblast,12
+broad6,HCC,scPred,Endothelial,Unknown,3
+broad6,HCC,scPred,Fibroblast,Fibroblast,536
+broad6,HCC,scPred,Fibroblast,Unknown,2
+broad6,HCC,scPred,Hepatocyte,B,3
+broad6,HCC,scPred,Hepatocyte,Endothelial,3
+broad6,HCC,scPred,Hepatocyte,Fibroblast,3
+broad6,HCC,scPred,Hepatocyte,Hepatocyte,975
+broad6,HCC,scPred,Hepatocyte,Unknown,28
+broad6,HCC,scPred,Myeloid,B,32
+broad6,HCC,scPred,Myeloid,Myeloid,266
+broad6,HCC,scPred,Myeloid,T/NK,1
+broad6,HCC,scPred,Myeloid,Unknown,1
+broad6,HCC,scPred,T/NK,B,15
+broad6,HCC,scPred,T/NK,T/NK,508
+broad6,HCC,scPred,T/NK,Unknown,78
+broad6,HCC,SingleCellNet,B,B,605
+broad6,HCC,SingleCellNet,Endothelial,Endothelial,742
+broad6,HCC,SingleCellNet,Endothelial,Fibroblast,21
+broad6,HCC,SingleCellNet,Endothelial,Myeloid,2
+broad6,HCC,SingleCellNet,Fibroblast,Endothelial,6
+broad6,HCC,SingleCellNet,Fibroblast,Fibroblast,532
+broad6,HCC,SingleCellNet,Hepatocyte,B,11
+broad6,HCC,SingleCellNet,Hepatocyte,Endothelial,19
+broad6,HCC,SingleCellNet,Hepatocyte,Fibroblast,11
+broad6,HCC,SingleCellNet,Hepatocyte,Hepatocyte,964
+broad6,HCC,SingleCellNet,Hepatocyte,Myeloid,3
+broad6,HCC,SingleCellNet,Hepatocyte,T/NK,4
+broad6,HCC,SingleCellNet,Myeloid,B,34
+broad6,HCC,SingleCellNet,Myeloid,Endothelial,4
+broad6,HCC,SingleCellNet,Myeloid,Myeloid,260
+broad6,HCC,SingleCellNet,Myeloid,T/NK,2
+broad6,HCC,SingleCellNet,T/NK,B,108
+broad6,HCC,SingleCellNet,T/NK,Endothelial,3
+broad6,HCC,SingleCellNet,T/NK,Myeloid,12
+broad6,HCC,SingleCellNet,T/NK,T/NK,478
+broad6,iCCA,CellTypist,B,B,386
+broad6,iCCA,CellTypist,B,T/NK,2
+broad6,iCCA,CellTypist,Endothelial,Endothelial,327
+broad6,iCCA,CellTypist,Endothelial,Fibroblast,4
+broad6,iCCA,CellTypist,Endothelial,T/NK,1
+broad6,iCCA,CellTypist,Fibroblast,Endothelial,1
+broad6,iCCA,CellTypist,Fibroblast,Fibroblast,441
+broad6,iCCA,CellTypist,Fibroblast,Hepatocyte,1
+broad6,iCCA,CellTypist,Hepatocyte,B,2
+broad6,iCCA,CellTypist,Hepatocyte,Endothelial,21
+broad6,iCCA,CellTypist,Hepatocyte,Fibroblast,1
+broad6,iCCA,CellTypist,Hepatocyte,Hepatocyte,2055
+broad6,iCCA,CellTypist,Hepatocyte,Myeloid,1
+broad6,iCCA,CellTypist,Hepatocyte,T/NK,2
+broad6,iCCA,CellTypist,Myeloid,B,41
+broad6,iCCA,CellTypist,Myeloid,Myeloid,409
+broad6,iCCA,CellTypist,Myeloid,T/NK,2
+broad6,iCCA,CellTypist,T/NK,B,29
+broad6,iCCA,CellTypist,T/NK,Hepatocyte,2
+broad6,iCCA,CellTypist,T/NK,Myeloid,1
+broad6,iCCA,CellTypist,T/NK,T/NK,2202
+broad6,iCCA,SingleR,B,B,363
+broad6,iCCA,SingleR,B,T/NK,24
+broad6,iCCA,SingleR,B,Unknown,1
+broad6,iCCA,SingleR,Endothelial,Endothelial,322
+broad6,iCCA,SingleR,Endothelial,Fibroblast,1
+broad6,iCCA,SingleR,Endothelial,Hepatocyte,2
+broad6,iCCA,SingleR,Endothelial,Myeloid,1
+broad6,iCCA,SingleR,Endothelial,T/NK,2
+broad6,iCCA,SingleR,Endothelial,Unknown,4
+broad6,iCCA,SingleR,Fibroblast,Endothelial,1
+broad6,iCCA,SingleR,Fibroblast,Fibroblast,262
+broad6,iCCA,SingleR,Fibroblast,Unknown,180
+broad6,iCCA,SingleR,Hepatocyte,Endothelial,3
+broad6,iCCA,SingleR,Hepatocyte,Fibroblast,7
+broad6,iCCA,SingleR,Hepatocyte,Hepatocyte,2025
+broad6,iCCA,SingleR,Hepatocyte,Myeloid,7
+broad6,iCCA,SingleR,Hepatocyte,T/NK,4
+broad6,iCCA,SingleR,Hepatocyte,Unknown,36
+broad6,iCCA,SingleR,Myeloid,B,37
+broad6,iCCA,SingleR,Myeloid,Myeloid,407
+broad6,iCCA,SingleR,Myeloid,T/NK,5
+broad6,iCCA,SingleR,Myeloid,Unknown,3
+broad6,iCCA,SingleR,T/NK,B,16
+broad6,iCCA,SingleR,T/NK,Endothelial,3
+broad6,iCCA,SingleR,T/NK,Hepatocyte,1
+broad6,iCCA,SingleR,T/NK,Myeloid,1
+broad6,iCCA,SingleR,T/NK,T/NK,2209
+broad6,iCCA,SingleR,T/NK,Unknown,4
+broad6,iCCA,ScType,B,B,363
+broad6,iCCA,ScType,B,T/NK,25
+broad6,iCCA,ScType,Endothelial,Endothelial,327
+broad6,iCCA,ScType,Endothelial,Fibroblast,4
+broad6,iCCA,ScType,Endothelial,T/NK,1
+broad6,iCCA,ScType,Fibroblast,Fibroblast,441
+broad6,iCCA,ScType,Fibroblast,Hepatocyte,2
+broad6,iCCA,ScType,Hepatocyte,B,1
+broad6,iCCA,ScType,Hepatocyte,Endothelial,1
+broad6,iCCA,ScType,Hepatocyte,Fibroblast,1
+broad6,iCCA,ScType,Hepatocyte,Hepatocyte,2075
+broad6,iCCA,ScType,Hepatocyte,Myeloid,1
+broad6,iCCA,ScType,Hepatocyte,T/NK,3
+broad6,iCCA,ScType,Myeloid,B,1
+broad6,iCCA,ScType,Myeloid,Myeloid,447
+broad6,iCCA,ScType,Myeloid,T/NK,4
+broad6,iCCA,ScType,T/NK,B,16
+broad6,iCCA,ScType,T/NK,Hepatocyte,2
+broad6,iCCA,ScType,T/NK,Myeloid,1
+broad6,iCCA,ScType,T/NK,T/NK,2215
+broad6,iCCA,CellAssign,B,B,365
+broad6,iCCA,CellAssign,B,Myeloid,17
+broad6,iCCA,CellAssign,B,T/NK,6
+broad6,iCCA,CellAssign,Endothelial,B,2
+broad6,iCCA,CellAssign,Endothelial,Endothelial,315
+broad6,iCCA,CellAssign,Endothelial,Fibroblast,10
+broad6,iCCA,CellAssign,Endothelial,Myeloid,2
+broad6,iCCA,CellAssign,Endothelial,T/NK,3
+broad6,iCCA,CellAssign,Fibroblast,B,2
+broad6,iCCA,CellAssign,Fibroblast,Endothelial,2
+broad6,iCCA,CellAssign,Fibroblast,Fibroblast,434
+broad6,iCCA,CellAssign,Fibroblast,T/NK,5
+broad6,iCCA,CellAssign,Hepatocyte,B,48
+broad6,iCCA,CellAssign,Hepatocyte,Endothelial,16
+broad6,iCCA,CellAssign,Hepatocyte,Fibroblast,33
+broad6,iCCA,CellAssign,Hepatocyte,Hepatocyte,521
+broad6,iCCA,CellAssign,Hepatocyte,Myeloid,1227
+broad6,iCCA,CellAssign,Hepatocyte,T/NK,237
+broad6,iCCA,CellAssign,Myeloid,B,38
+broad6,iCCA,CellAssign,Myeloid,Hepatocyte,1
+broad6,iCCA,CellAssign,Myeloid,Myeloid,403
+broad6,iCCA,CellAssign,Myeloid,T/NK,10
+broad6,iCCA,CellAssign,T/NK,B,25
+broad6,iCCA,CellAssign,T/NK,Endothelial,7
+broad6,iCCA,CellAssign,T/NK,Fibroblast,7
+broad6,iCCA,CellAssign,T/NK,Hepatocyte,2
+broad6,iCCA,CellAssign,T/NK,Myeloid,12
+broad6,iCCA,CellAssign,T/NK,T/NK,2181
+broad6,iCCA,SignacX,B,B,293
+broad6,iCCA,SignacX,B,Myeloid,30
+broad6,iCCA,SignacX,B,T/NK,16
+broad6,iCCA,SignacX,B,Unknown,49
+broad6,iCCA,SignacX,Endothelial,Endothelial,292
+broad6,iCCA,SignacX,Endothelial,Fibroblast,1
+broad6,iCCA,SignacX,Endothelial,Myeloid,1
+broad6,iCCA,SignacX,Endothelial,Unknown,38
+broad6,iCCA,SignacX,Fibroblast,Endothelial,4
+broad6,iCCA,SignacX,Fibroblast,Fibroblast,394
+broad6,iCCA,SignacX,Fibroblast,T/NK,2
+broad6,iCCA,SignacX,Fibroblast,Unknown,43
+broad6,iCCA,SignacX,Hepatocyte,Endothelial,7
+broad6,iCCA,SignacX,Hepatocyte,Fibroblast,24
+broad6,iCCA,SignacX,Hepatocyte,Hepatocyte,1663
+broad6,iCCA,SignacX,Hepatocyte,Myeloid,11
+broad6,iCCA,SignacX,Hepatocyte,T/NK,6
+broad6,iCCA,SignacX,Hepatocyte,Unknown,371
+broad6,iCCA,SignacX,Myeloid,B,29
+broad6,iCCA,SignacX,Myeloid,Myeloid,259
+broad6,iCCA,SignacX,Myeloid,T/NK,1
+broad6,iCCA,SignacX,Myeloid,Unknown,163
+broad6,iCCA,SignacX,T/NK,B,6
+broad6,iCCA,SignacX,T/NK,Endothelial,1
+broad6,iCCA,SignacX,T/NK,Myeloid,10
+broad6,iCCA,SignacX,T/NK,T/NK,2106
+broad6,iCCA,SignacX,T/NK,Unknown,111
+broad6,iCCA,CyteType,B,B,387
+broad6,iCCA,CyteType,B,T/NK,1
+broad6,iCCA,CyteType,Endothelial,Endothelial,326
+broad6,iCCA,CyteType,Endothelial,Fibroblast,4
+broad6,iCCA,CyteType,Endothelial,Hepatocyte,1
+broad6,iCCA,CyteType,Endothelial,T/NK,1
+broad6,iCCA,CyteType,Fibroblast,Fibroblast,441
+broad6,iCCA,CyteType,Fibroblast,Hepatocyte,2
+broad6,iCCA,CyteType,Hepatocyte,Endothelial,1
+broad6,iCCA,CyteType,Hepatocyte,Fibroblast,2
+broad6,iCCA,CyteType,Hepatocyte,Hepatocyte,2078
+broad6,iCCA,CyteType,Hepatocyte,T/NK,1
+broad6,iCCA,CyteType,Myeloid,B,34
+broad6,iCCA,CyteType,Myeloid,Hepatocyte,2
+broad6,iCCA,CyteType,Myeloid,Myeloid,414
+broad6,iCCA,CyteType,Myeloid,T/NK,2
+broad6,iCCA,CyteType,T/NK,B,8
+broad6,iCCA,CyteType,T/NK,Endothelial,1
+broad6,iCCA,CyteType,T/NK,Hepatocyte,2
+broad6,iCCA,CyteType,T/NK,Myeloid,3
+broad6,iCCA,CyteType,T/NK,T/NK,2220
+broad6,iCCA,scGPT,B,B,388
+broad6,iCCA,scGPT,Endothelial,Endothelial,331
+broad6,iCCA,scGPT,Endothelial,T/NK,1
+broad6,iCCA,scGPT,Fibroblast,B,1
+broad6,iCCA,scGPT,Fibroblast,Endothelial,33
+broad6,iCCA,scGPT,Fibroblast,Fibroblast,408
+broad6,iCCA,scGPT,Fibroblast,Myeloid,1
+broad6,iCCA,scGPT,Hepatocyte,B,57
+broad6,iCCA,scGPT,Hepatocyte,Endothelial,181
+broad6,iCCA,scGPT,Hepatocyte,Fibroblast,54
+broad6,iCCA,scGPT,Hepatocyte,Hepatocyte,1728
+broad6,iCCA,scGPT,Hepatocyte,Myeloid,36
+broad6,iCCA,scGPT,Hepatocyte,T/NK,26
+broad6,iCCA,scGPT,Myeloid,B,38
+broad6,iCCA,scGPT,Myeloid,Myeloid,413
+broad6,iCCA,scGPT,Myeloid,T/NK,1
+broad6,iCCA,scGPT,T/NK,B,13
+broad6,iCCA,scGPT,T/NK,Endothelial,2
+broad6,iCCA,scGPT,T/NK,Hepatocyte,2
+broad6,iCCA,scGPT,T/NK,Myeloid,4
+broad6,iCCA,scGPT,T/NK,T/NK,2213
+broad6,iCCA,SeuratLT,B,B,379
+broad6,iCCA,SeuratLT,B,T/NK,9
+broad6,iCCA,SeuratLT,Endothelial,Endothelial,323
+broad6,iCCA,SeuratLT,Endothelial,Fibroblast,7
+broad6,iCCA,SeuratLT,Endothelial,T/NK,2
+broad6,iCCA,SeuratLT,Fibroblast,Endothelial,10
+broad6,iCCA,SeuratLT,Fibroblast,Fibroblast,433
+broad6,iCCA,SeuratLT,Hepatocyte,B,1
+broad6,iCCA,SeuratLT,Hepatocyte,Endothelial,1
+broad6,iCCA,SeuratLT,Hepatocyte,Fibroblast,5
+broad6,iCCA,SeuratLT,Hepatocyte,Hepatocyte,2057
+broad6,iCCA,SeuratLT,Hepatocyte,T/NK,18
+broad6,iCCA,SeuratLT,Myeloid,B,41
+broad6,iCCA,SeuratLT,Myeloid,Myeloid,405
+broad6,iCCA,SeuratLT,Myeloid,T/NK,6
+broad6,iCCA,SeuratLT,T/NK,B,15
+broad6,iCCA,SeuratLT,T/NK,Endothelial,4
+broad6,iCCA,SeuratLT,T/NK,Fibroblast,2
+broad6,iCCA,SeuratLT,T/NK,Hepatocyte,2
+broad6,iCCA,SeuratLT,T/NK,Myeloid,20
+broad6,iCCA,SeuratLT,T/NK,T/NK,2191
+broad6,iCCA,SingleRdisco,B,B,388
+broad6,iCCA,SingleRdisco,Endothelial,Endothelial,330
+broad6,iCCA,SingleRdisco,Endothelial,Fibroblast,1
+broad6,iCCA,SingleRdisco,Endothelial,Unknown,1
+broad6,iCCA,SingleRdisco,Fibroblast,Fibroblast,443
+broad6,iCCA,SingleRdisco,Hepatocyte,B,4
+broad6,iCCA,SingleRdisco,Hepatocyte,Endothelial,341
+broad6,iCCA,SingleRdisco,Hepatocyte,Fibroblast,85
+broad6,iCCA,SingleRdisco,Hepatocyte,Hepatocyte,1440
+broad6,iCCA,SingleRdisco,Hepatocyte,Myeloid,28
+broad6,iCCA,SingleRdisco,Hepatocyte,T/NK,2
+broad6,iCCA,SingleRdisco,Hepatocyte,Unknown,182
+broad6,iCCA,SingleRdisco,Myeloid,B,37
+broad6,iCCA,SingleRdisco,Myeloid,Myeloid,415
+broad6,iCCA,SingleRdisco,T/NK,B,27
+broad6,iCCA,SingleRdisco,T/NK,Endothelial,2
+broad6,iCCA,SingleRdisco,T/NK,Fibroblast,1
+broad6,iCCA,SingleRdisco,T/NK,Hepatocyte,2
+broad6,iCCA,SingleRdisco,T/NK,Myeloid,2
+broad6,iCCA,SingleRdisco,T/NK,T/NK,2185
+broad6,iCCA,SingleRdisco,T/NK,Unknown,15
+broad6,iCCA,scmap,B,B,369
+broad6,iCCA,scmap,B,Myeloid,8
+broad6,iCCA,scmap,B,T/NK,9
+broad6,iCCA,scmap,B,Unknown,2
+broad6,iCCA,scmap,Endothelial,Endothelial,322
+broad6,iCCA,scmap,Endothelial,T/NK,1
+broad6,iCCA,scmap,Endothelial,Unknown,9
+broad6,iCCA,scmap,Fibroblast,Endothelial,1
+broad6,iCCA,scmap,Fibroblast,Fibroblast,416
+broad6,iCCA,scmap,Fibroblast,Unknown,26
+broad6,iCCA,scmap,Hepatocyte,B,369
+broad6,iCCA,scmap,Hepatocyte,Endothelial,549
+broad6,iCCA,scmap,Hepatocyte,Fibroblast,32
+broad6,iCCA,scmap,Hepatocyte,Hepatocyte,273
+broad6,iCCA,scmap,Hepatocyte,Myeloid,69
+broad6,iCCA,scmap,Hepatocyte,T/NK,6
+broad6,iCCA,scmap,Hepatocyte,Unknown,784
+broad6,iCCA,scmap,Myeloid,B,28
+broad6,iCCA,scmap,Myeloid,Myeloid,421
+broad6,iCCA,scmap,Myeloid,Unknown,3
+broad6,iCCA,scmap,T/NK,B,24
+broad6,iCCA,scmap,T/NK,Endothelial,2
+broad6,iCCA,scmap,T/NK,Myeloid,22
+broad6,iCCA,scmap,T/NK,T/NK,2172
+broad6,iCCA,scmap,T/NK,Unknown,14
+broad6,iCCA,scPred,B,B,375
+broad6,iCCA,scPred,B,T/NK,2
+broad6,iCCA,scPred,B,Unknown,11
+broad6,iCCA,scPred,Endothelial,Endothelial,325
+broad6,iCCA,scPred,Endothelial,Fibroblast,4
+broad6,iCCA,scPred,Endothelial,Unknown,3
+broad6,iCCA,scPred,Fibroblast,Fibroblast,433
+broad6,iCCA,scPred,Fibroblast,Unknown,10
+broad6,iCCA,scPred,Hepatocyte,B,2
+broad6,iCCA,scPred,Hepatocyte,Endothelial,1
+broad6,iCCA,scPred,Hepatocyte,Fibroblast,2
+broad6,iCCA,scPred,Hepatocyte,Hepatocyte,2006
+broad6,iCCA,scPred,Hepatocyte,Myeloid,2
+broad6,iCCA,scPred,Hepatocyte,Unknown,69
+broad6,iCCA,scPred,Myeloid,B,39
+broad6,iCCA,scPred,Myeloid,Myeloid,400
+broad6,iCCA,scPred,Myeloid,Unknown,13
+broad6,iCCA,scPred,T/NK,B,13
+broad6,iCCA,scPred,T/NK,Endothelial,3
+broad6,iCCA,scPred,T/NK,Fibroblast,1
+broad6,iCCA,scPred,T/NK,Hepatocyte,3
+broad6,iCCA,scPred,T/NK,Myeloid,4
+broad6,iCCA,scPred,T/NK,T/NK,2013
+broad6,iCCA,scPred,T/NK,Unknown,197
+broad6,iCCA,SingleCellNet,B,B,365
+broad6,iCCA,SingleCellNet,B,Endothelial,2
+broad6,iCCA,SingleCellNet,B,Myeloid,8
+broad6,iCCA,SingleCellNet,B,T/NK,13
+broad6,iCCA,SingleCellNet,Endothelial,B,1
+broad6,iCCA,SingleCellNet,Endothelial,Endothelial,326
+broad6,iCCA,SingleCellNet,Endothelial,Fibroblast,3
+broad6,iCCA,SingleCellNet,Endothelial,Hepatocyte,1
+broad6,iCCA,SingleCellNet,Endothelial,T/NK,1
+broad6,iCCA,SingleCellNet,Fibroblast,B,12
+broad6,iCCA,SingleCellNet,Fibroblast,Endothelial,67
+broad6,iCCA,SingleCellNet,Fibroblast,Fibroblast,355
+broad6,iCCA,SingleCellNet,Fibroblast,Hepatocyte,1
+broad6,iCCA,SingleCellNet,Fibroblast,Myeloid,6
+broad6,iCCA,SingleCellNet,Fibroblast,T/NK,2
+broad6,iCCA,SingleCellNet,Hepatocyte,B,273
+broad6,iCCA,SingleCellNet,Hepatocyte,Endothelial,474
+broad6,iCCA,SingleCellNet,Hepatocyte,Fibroblast,7
+broad6,iCCA,SingleCellNet,Hepatocyte,Hepatocyte,1128
+broad6,iCCA,SingleCellNet,Hepatocyte,Myeloid,79
+broad6,iCCA,SingleCellNet,Hepatocyte,T/NK,121
+broad6,iCCA,SingleCellNet,Myeloid,B,38
+broad6,iCCA,SingleCellNet,Myeloid,Myeloid,414
+broad6,iCCA,SingleCellNet,T/NK,B,101
+broad6,iCCA,SingleCellNet,T/NK,Endothelial,32
+broad6,iCCA,SingleCellNet,T/NK,Hepatocyte,20
+broad6,iCCA,SingleCellNet,T/NK,Myeloid,53
+broad6,iCCA,SingleCellNet,T/NK,T/NK,2028
+broad7,all,CellTypist,B cell,B cell,991
+broad7,all,CellTypist,B cell,T cell,2
+broad7,all,CellTypist,CAF,CAF,976
+broad7,all,CellTypist,CAF,HPC-like,1
+broad7,all,CellTypist,CAF,Malignant cell,1
+broad7,all,CellTypist,CAF,TAM,1
+broad7,all,CellTypist,CAF,TEC,2
+broad7,all,CellTypist,HPC-like,B cell,2
+broad7,all,CellTypist,HPC-like,CAF,1
+broad7,all,CellTypist,HPC-like,HPC-like,953
+broad7,all,CellTypist,HPC-like,Malignant cell,94
+broad7,all,CellTypist,HPC-like,T cell,31
+broad7,all,CellTypist,HPC-like,TEC,21
+broad7,all,CellTypist,Malignant cell,B cell,1
+broad7,all,CellTypist,Malignant cell,CAF,1
+broad7,all,CellTypist,Malignant cell,HPC-like,1533
+broad7,all,CellTypist,Malignant cell,Malignant cell,431
+broad7,all,CellTypist,Malignant cell,T cell,24
+broad7,all,CellTypist,Malignant cell,TAM,1
+broad7,all,CellTypist,Malignant cell,TEC,1
+broad7,all,CellTypist,T cell,B cell,40
+broad7,all,CellTypist,T cell,HPC-like,2
+broad7,all,CellTypist,T cell,T cell,2791
+broad7,all,CellTypist,T cell,TAM,1
+broad7,all,CellTypist,T cell,TEC,1
+broad7,all,CellTypist,TAM,B cell,75
+broad7,all,CellTypist,TAM,T cell,2
+broad7,all,CellTypist,TAM,TAM,675
+broad7,all,CellTypist,TEC,CAF,4
+broad7,all,CellTypist,TEC,T cell,1
+broad7,all,CellTypist,TEC,TAM,1
+broad7,all,CellTypist,TEC,TEC,1091
+broad7,all,SingleR,B cell,B cell,945
+broad7,all,SingleR,B cell,T cell,45
+broad7,all,SingleR,B cell,TAM,1
+broad7,all,SingleR,B cell,Unknown,2
+broad7,all,SingleR,CAF,CAF,386
+broad7,all,SingleR,CAF,Malignant cell,4
+broad7,all,SingleR,CAF,TAM,1
+broad7,all,SingleR,CAF,TEC,9
+broad7,all,SingleR,CAF,Unknown,581
+broad7,all,SingleR,HPC-like,CAF,3
+broad7,all,SingleR,HPC-like,Malignant cell,1067
+broad7,all,SingleR,HPC-like,T cell,4
+broad7,all,SingleR,HPC-like,TAM,3
+broad7,all,SingleR,HPC-like,TEC,1
+broad7,all,SingleR,HPC-like,Unknown,24
+broad7,all,SingleR,Malignant cell,B cell,1
+broad7,all,SingleR,Malignant cell,CAF,5
+broad7,all,SingleR,Malignant cell,Malignant cell,1956
+broad7,all,SingleR,Malignant cell,T cell,2
+broad7,all,SingleR,Malignant cell,TAM,4
+broad7,all,SingleR,Malignant cell,TEC,2
+broad7,all,SingleR,Malignant cell,Unknown,22
+broad7,all,SingleR,T cell,B cell,24
+broad7,all,SingleR,T cell,Malignant cell,1
+broad7,all,SingleR,T cell,T cell,2802
+broad7,all,SingleR,T cell,TAM,1
+broad7,all,SingleR,T cell,TEC,3
+broad7,all,SingleR,T cell,Unknown,4
+broad7,all,SingleR,TAM,B cell,71
+broad7,all,SingleR,TAM,T cell,6
+broad7,all,SingleR,TAM,TAM,671
+broad7,all,SingleR,TAM,Unknown,4
+broad7,all,SingleR,TEC,CAF,3
+broad7,all,SingleR,TEC,Malignant cell,3
+broad7,all,SingleR,TEC,T cell,4
+broad7,all,SingleR,TEC,TAM,4
+broad7,all,SingleR,TEC,TEC,1079
+broad7,all,SingleR,TEC,Unknown,4
+broad7,all,ScType,B cell,B cell,968
+broad7,all,ScType,B cell,T cell,25
+broad7,all,ScType,CAF,CAF,977
+broad7,all,ScType,CAF,HPC-like,2
+broad7,all,ScType,CAF,TAM,1
+broad7,all,ScType,CAF,TEC,1
+broad7,all,ScType,HPC-like,B cell,1
+broad7,all,ScType,HPC-like,CAF,1
+broad7,all,ScType,HPC-like,HPC-like,887
+broad7,all,ScType,HPC-like,Malignant cell,209
+broad7,all,ScType,HPC-like,T cell,3
+broad7,all,ScType,HPC-like,TEC,1
+broad7,all,ScType,Malignant cell,B cell,1
+broad7,all,ScType,Malignant cell,CAF,1
+broad7,all,ScType,Malignant cell,HPC-like,1002
+broad7,all,ScType,Malignant cell,Malignant cell,984
+broad7,all,ScType,Malignant cell,T cell,2
+broad7,all,ScType,Malignant cell,TAM,1
+broad7,all,ScType,Malignant cell,TEC,1
+broad7,all,ScType,T cell,B cell,25
+broad7,all,ScType,T cell,HPC-like,1
+broad7,all,ScType,T cell,Malignant cell,2
+broad7,all,ScType,T cell,T cell,2806
+broad7,all,ScType,T cell,TAM,1
+broad7,all,ScType,TAM,B cell,2
+broad7,all,ScType,TAM,T cell,4
+broad7,all,ScType,TAM,TAM,746
+broad7,all,ScType,TEC,CAF,4
+broad7,all,ScType,TEC,T cell,1
+broad7,all,ScType,TEC,TAM,2
+broad7,all,ScType,TEC,TEC,1090
+broad7,all,CellAssign,B cell,B cell,969
+broad7,all,CellAssign,B cell,HPC-like,6
+broad7,all,CellAssign,B cell,T cell,18
+broad7,all,CellAssign,CAF,B cell,3
+broad7,all,CellAssign,CAF,CAF,949
+broad7,all,CellAssign,CAF,HPC-like,3
+broad7,all,CellAssign,CAF,Malignant cell,2
+broad7,all,CellAssign,CAF,T cell,18
+broad7,all,CellAssign,CAF,TAM,1
+broad7,all,CellAssign,CAF,TEC,5
+broad7,all,CellAssign,HPC-like,B cell,4
+broad7,all,CellAssign,HPC-like,CAF,6
+broad7,all,CellAssign,HPC-like,HPC-like,842
+broad7,all,CellAssign,HPC-like,Malignant cell,185
+broad7,all,CellAssign,HPC-like,T cell,51
+broad7,all,CellAssign,HPC-like,TEC,14
+broad7,all,CellAssign,Malignant cell,B cell,6
+broad7,all,CellAssign,Malignant cell,CAF,3
+broad7,all,CellAssign,Malignant cell,HPC-like,1135
+broad7,all,CellAssign,Malignant cell,Malignant cell,820
+broad7,all,CellAssign,Malignant cell,T cell,25
+broad7,all,CellAssign,Malignant cell,TEC,3
+broad7,all,CellAssign,T cell,B cell,41
+broad7,all,CellAssign,T cell,CAF,10
+broad7,all,CellAssign,T cell,HPC-like,17
+broad7,all,CellAssign,T cell,Malignant cell,1
+broad7,all,CellAssign,T cell,T cell,2756
+broad7,all,CellAssign,T cell,TEC,10
+broad7,all,CellAssign,TAM,B cell,93
+broad7,all,CellAssign,TAM,CAF,4
+broad7,all,CellAssign,TAM,HPC-like,43
+broad7,all,CellAssign,TAM,Malignant cell,113
+broad7,all,CellAssign,TAM,T cell,292
+broad7,all,CellAssign,TAM,TAM,185
+broad7,all,CellAssign,TAM,TEC,22
+broad7,all,CellAssign,TEC,CAF,25
+broad7,all,CellAssign,TEC,HPC-like,4
+broad7,all,CellAssign,TEC,T cell,8
+broad7,all,CellAssign,TEC,TEC,1060
+broad7,all,SignacX,B cell,B cell,799
+broad7,all,SignacX,B cell,T cell,38
+broad7,all,SignacX,B cell,TAM,82
+broad7,all,SignacX,B cell,Unknown,74
+broad7,all,SignacX,CAF,CAF,746
+broad7,all,SignacX,CAF,T cell,2
+broad7,all,SignacX,CAF,TEC,5
+broad7,all,SignacX,CAF,Unknown,228
+broad7,all,SignacX,HPC-like,CAF,33
+broad7,all,SignacX,HPC-like,Malignant cell,804
+broad7,all,SignacX,HPC-like,T cell,10
+broad7,all,SignacX,HPC-like,TAM,15
+broad7,all,SignacX,HPC-like,TEC,10
+broad7,all,SignacX,HPC-like,Unknown,230
+broad7,all,SignacX,Malignant cell,CAF,47
+broad7,all,SignacX,Malignant cell,Malignant cell,1469
+broad7,all,SignacX,Malignant cell,TAM,3
+broad7,all,SignacX,Malignant cell,TEC,1
+broad7,all,SignacX,Malignant cell,Unknown,472
+broad7,all,SignacX,T cell,B cell,9
+broad7,all,SignacX,T cell,T cell,2670
+broad7,all,SignacX,T cell,TAM,10
+broad7,all,SignacX,T cell,TEC,1
+broad7,all,SignacX,T cell,Unknown,145
+broad7,all,SignacX,TAM,B cell,42
+broad7,all,SignacX,TAM,T cell,1
+broad7,all,SignacX,TAM,TAM,422
+broad7,all,SignacX,TAM,Unknown,287
+broad7,all,SignacX,TEC,CAF,3
+broad7,all,SignacX,TEC,Malignant cell,1
+broad7,all,SignacX,TEC,TAM,2
+broad7,all,SignacX,TEC,TEC,1025
+broad7,all,SignacX,TEC,Unknown,66
+broad7,all,CyteType,B cell,B cell,992
+broad7,all,CyteType,B cell,T cell,1
+broad7,all,CyteType,CAF,CAF,977
+broad7,all,CyteType,CAF,Malignant cell,2
+broad7,all,CyteType,CAF,TAM,1
+broad7,all,CyteType,CAF,TEC,1
+broad7,all,CyteType,HPC-like,CAF,1
+broad7,all,CyteType,HPC-like,Malignant cell,1101
+broad7,all,CyteType,Malignant cell,B cell,1
+broad7,all,CyteType,Malignant cell,CAF,2
+broad7,all,CyteType,Malignant cell,Malignant cell,1986
+broad7,all,CyteType,Malignant cell,T cell,2
+broad7,all,CyteType,Malignant cell,TEC,1
+broad7,all,CyteType,T cell,B cell,18
+broad7,all,CyteType,T cell,Malignant cell,3
+broad7,all,CyteType,T cell,T cell,2810
+broad7,all,CyteType,T cell,TAM,3
+broad7,all,CyteType,T cell,TEC,1
+broad7,all,CyteType,TAM,B cell,63
+broad7,all,CyteType,TAM,Malignant cell,2
+broad7,all,CyteType,TAM,T cell,2
+broad7,all,CyteType,TAM,TAM,685
+broad7,all,CyteType,TEC,CAF,5
+broad7,all,CyteType,TEC,Malignant cell,1
+broad7,all,CyteType,TEC,T cell,2
+broad7,all,CyteType,TEC,TAM,2
+broad7,all,CyteType,TEC,TEC,1087
+broad7,all,scGPT,B cell,B cell,993
+broad7,all,scGPT,CAF,B cell,1
+broad7,all,scGPT,CAF,CAF,939
+broad7,all,scGPT,CAF,TAM,2
+broad7,all,scGPT,CAF,TEC,39
+broad7,all,scGPT,HPC-like,B cell,45
+broad7,all,scGPT,HPC-like,CAF,9
+broad7,all,scGPT,HPC-like,Malignant cell,918
+broad7,all,scGPT,HPC-like,T cell,11
+broad7,all,scGPT,HPC-like,TAM,14
+broad7,all,scGPT,HPC-like,TEC,105
+broad7,all,scGPT,Malignant cell,B cell,18
+broad7,all,scGPT,Malignant cell,CAF,50
+broad7,all,scGPT,Malignant cell,Malignant cell,1801
+broad7,all,scGPT,Malignant cell,T cell,19
+broad7,all,scGPT,Malignant cell,TAM,24
+broad7,all,scGPT,Malignant cell,TEC,80
+broad7,all,scGPT,T cell,B cell,28
+broad7,all,scGPT,T cell,Malignant cell,2
+broad7,all,scGPT,T cell,T cell,2799
+broad7,all,scGPT,T cell,TAM,4
+broad7,all,scGPT,T cell,TEC,2
+broad7,all,scGPT,TAM,B cell,69
+broad7,all,scGPT,TAM,T cell,2
+broad7,all,scGPT,TAM,TAM,681
+broad7,all,scGPT,TEC,CAF,14
+broad7,all,scGPT,TEC,T cell,1
+broad7,all,scGPT,TEC,TEC,1082
+broad7,all,SeuratLT,B cell,B cell,984
+broad7,all,SeuratLT,B cell,T cell,9
+broad7,all,SeuratLT,CAF,CAF,962
+broad7,all,SeuratLT,CAF,TEC,19
+broad7,all,SeuratLT,HPC-like,B cell,1
+broad7,all,SeuratLT,HPC-like,CAF,3
+broad7,all,SeuratLT,HPC-like,Malignant cell,1083
+broad7,all,SeuratLT,HPC-like,T cell,15
+broad7,all,SeuratLT,Malignant cell,B cell,1
+broad7,all,SeuratLT,Malignant cell,CAF,4
+broad7,all,SeuratLT,Malignant cell,Malignant cell,1982
+broad7,all,SeuratLT,Malignant cell,T cell,4
+broad7,all,SeuratLT,Malignant cell,TEC,1
+broad7,all,SeuratLT,T cell,B cell,30
+broad7,all,SeuratLT,T cell,CAF,2
+broad7,all,SeuratLT,T cell,Malignant cell,2
+broad7,all,SeuratLT,T cell,T cell,2763
+broad7,all,SeuratLT,T cell,TAM,34
+broad7,all,SeuratLT,T cell,TEC,4
+broad7,all,SeuratLT,TAM,B cell,73
+broad7,all,SeuratLT,TAM,T cell,8
+broad7,all,SeuratLT,TAM,TAM,671
+broad7,all,SeuratLT,TEC,CAF,33
+broad7,all,SeuratLT,TEC,T cell,2
+broad7,all,SeuratLT,TEC,TEC,1062
+broad7,all,SingleRdisco,B cell,B cell,993
+broad7,all,SingleRdisco,CAF,CAF,981
+broad7,all,SingleRdisco,HPC-like,B cell,4
+broad7,all,SingleRdisco,HPC-like,CAF,25
+broad7,all,SingleRdisco,HPC-like,Malignant cell,901
+broad7,all,SingleRdisco,HPC-like,T cell,3
+broad7,all,SingleRdisco,HPC-like,TAM,7
+broad7,all,SingleRdisco,HPC-like,TEC,29
+broad7,all,SingleRdisco,HPC-like,Unknown,133
+broad7,all,SingleRdisco,Malignant cell,B cell,2
+broad7,all,SingleRdisco,Malignant cell,CAF,64
+broad7,all,SingleRdisco,Malignant cell,Malignant cell,1540
+broad7,all,SingleRdisco,Malignant cell,TAM,21
+broad7,all,SingleRdisco,Malignant cell,TEC,312
+broad7,all,SingleRdisco,Malignant cell,Unknown,53
+broad7,all,SingleRdisco,T cell,B cell,52
+broad7,all,SingleRdisco,T cell,CAF,1
+broad7,all,SingleRdisco,T cell,Malignant cell,2
+broad7,all,SingleRdisco,T cell,T cell,2760
+broad7,all,SingleRdisco,T cell,TAM,2
+broad7,all,SingleRdisco,T cell,TEC,2
+broad7,all,SingleRdisco,T cell,Unknown,16
+broad7,all,SingleRdisco,TAM,B cell,70
+broad7,all,SingleRdisco,TAM,T cell,1
+broad7,all,SingleRdisco,TAM,TAM,680
+broad7,all,SingleRdisco,TAM,TEC,1
+broad7,all,SingleRdisco,TEC,CAF,33
+broad7,all,SingleRdisco,TEC,TAM,1
+broad7,all,SingleRdisco,TEC,TEC,1062
+broad7,all,SingleRdisco,TEC,Unknown,1
+broad7,all,scmap,B cell,B cell,965
+broad7,all,scmap,B cell,T cell,9
+broad7,all,scmap,B cell,TAM,8
+broad7,all,scmap,B cell,Unknown,11
+broad7,all,scmap,CAF,CAF,949
+broad7,all,scmap,CAF,TAM,1
+broad7,all,scmap,CAF,TEC,1
+broad7,all,scmap,CAF,Unknown,30
+broad7,all,scmap,HPC-like,B cell,296
+broad7,all,scmap,HPC-like,CAF,4
+broad7,all,scmap,HPC-like,Malignant cell,200
+broad7,all,scmap,HPC-like,T cell,4
+broad7,all,scmap,HPC-like,TAM,23
+broad7,all,scmap,HPC-like,TEC,44
+broad7,all,scmap,HPC-like,Unknown,531
+broad7,all,scmap,Malignant cell,B cell,79
+broad7,all,scmap,Malignant cell,CAF,40
+broad7,all,scmap,Malignant cell,Malignant cell,1002
+broad7,all,scmap,Malignant cell,T cell,4
+broad7,all,scmap,Malignant cell,TAM,48
+broad7,all,scmap,Malignant cell,TEC,509
+broad7,all,scmap,Malignant cell,Unknown,310
+broad7,all,scmap,T cell,B cell,63
+broad7,all,scmap,T cell,T cell,2717
+broad7,all,scmap,T cell,TAM,24
+broad7,all,scmap,T cell,TEC,2
+broad7,all,scmap,T cell,Unknown,29
+broad7,all,scmap,TAM,B cell,58
+broad7,all,scmap,TAM,TAM,690
+broad7,all,scmap,TAM,Unknown,4
+broad7,all,scmap,TEC,CAF,26
+broad7,all,scmap,TEC,T cell,1
+broad7,all,scmap,TEC,TAM,2
+broad7,all,scmap,TEC,TEC,1054
+broad7,all,scmap,TEC,Unknown,14
+broad7,all,scPred,B cell,B cell,980
+broad7,all,scPred,B cell,T cell,2
+broad7,all,scPred,B cell,Unknown,11
+broad7,all,scPred,CAF,CAF,969
+broad7,all,scPred,CAF,Unknown,12
+broad7,all,scPred,HPC-like,B cell,3
+broad7,all,scPred,HPC-like,CAF,2
+broad7,all,scPred,HPC-like,Malignant cell,1028
+broad7,all,scPred,HPC-like,TAM,2
+broad7,all,scPred,HPC-like,TEC,2
+broad7,all,scPred,HPC-like,Unknown,65
+broad7,all,scPred,Malignant cell,B cell,2
+broad7,all,scPred,Malignant cell,CAF,3
+broad7,all,scPred,Malignant cell,Malignant cell,1953
+broad7,all,scPred,Malignant cell,TEC,2
+broad7,all,scPred,Malignant cell,Unknown,32
+broad7,all,scPred,T cell,B cell,28
+broad7,all,scPred,T cell,CAF,1
+broad7,all,scPred,T cell,Malignant cell,3
+broad7,all,scPred,T cell,T cell,2521
+broad7,all,scPred,T cell,TAM,4
+broad7,all,scPred,T cell,TEC,3
+broad7,all,scPred,T cell,Unknown,275
+broad7,all,scPred,TAM,B cell,71
+broad7,all,scPred,TAM,T cell,1
+broad7,all,scPred,TAM,TAM,666
+broad7,all,scPred,TAM,Unknown,14
+broad7,all,scPred,TEC,CAF,16
+broad7,all,scPred,TEC,TEC,1075
+broad7,all,scPred,TEC,Unknown,6
+broad7,all,SingleCellNet,B cell,B cell,970
+broad7,all,SingleCellNet,B cell,T cell,13
+broad7,all,SingleCellNet,B cell,TAM,8
+broad7,all,SingleCellNet,B cell,TEC,2
+broad7,all,SingleCellNet,CAF,B cell,12
+broad7,all,SingleCellNet,CAF,CAF,887
+broad7,all,SingleCellNet,CAF,Malignant cell,1
+broad7,all,SingleCellNet,CAF,T cell,2
+broad7,all,SingleCellNet,CAF,TAM,6
+broad7,all,SingleCellNet,CAF,TEC,73
+broad7,all,SingleCellNet,HPC-like,B cell,238
+broad7,all,SingleCellNet,HPC-like,CAF,9
+broad7,all,SingleCellNet,HPC-like,Malignant cell,625
+broad7,all,SingleCellNet,HPC-like,T cell,75
+broad7,all,SingleCellNet,HPC-like,TAM,29
+broad7,all,SingleCellNet,HPC-like,TEC,126
+broad7,all,SingleCellNet,Malignant cell,B cell,46
+broad7,all,SingleCellNet,Malignant cell,CAF,9
+broad7,all,SingleCellNet,Malignant cell,Malignant cell,1467
+broad7,all,SingleCellNet,Malignant cell,T cell,50
+broad7,all,SingleCellNet,Malignant cell,TAM,53
+broad7,all,SingleCellNet,Malignant cell,TEC,367
+broad7,all,SingleCellNet,T cell,B cell,209
+broad7,all,SingleCellNet,T cell,Malignant cell,20
+broad7,all,SingleCellNet,T cell,T cell,2506
+broad7,all,SingleCellNet,T cell,TAM,65
+broad7,all,SingleCellNet,T cell,TEC,35
+broad7,all,SingleCellNet,TAM,B cell,72
+broad7,all,SingleCellNet,TAM,T cell,2
+broad7,all,SingleCellNet,TAM,TAM,674
+broad7,all,SingleCellNet,TAM,TEC,4
+broad7,all,SingleCellNet,TEC,B cell,1
+broad7,all,SingleCellNet,TEC,CAF,24
+broad7,all,SingleCellNet,TEC,Malignant cell,1
+broad7,all,SingleCellNet,TEC,T cell,1
+broad7,all,SingleCellNet,TEC,TAM,2
+broad7,all,SingleCellNet,TEC,TEC,1068
+broad7,HCC,CellTypist,B cell,B cell,605
+broad7,HCC,CellTypist,CAF,CAF,535
+broad7,HCC,CellTypist,CAF,Malignant cell,1
+broad7,HCC,CellTypist,CAF,TAM,1
+broad7,HCC,CellTypist,CAF,TEC,1
+broad7,HCC,CellTypist,HPC-like,CAF,1
+broad7,HCC,CellTypist,HPC-like,HPC-like,85
+broad7,HCC,CellTypist,HPC-like,Malignant cell,80
+broad7,HCC,CellTypist,HPC-like,T cell,31
+broad7,HCC,CellTypist,HPC-like,TEC,1
+broad7,HCC,CellTypist,Malignant cell,B cell,1
+broad7,HCC,CellTypist,Malignant cell,HPC-like,360
+broad7,HCC,CellTypist,Malignant cell,Malignant cell,431
+broad7,HCC,CellTypist,Malignant cell,T cell,22
+broad7,HCC,CellTypist,T cell,B cell,11
+broad7,HCC,CellTypist,T cell,T cell,589
+broad7,HCC,CellTypist,T cell,TEC,1
+broad7,HCC,CellTypist,TAM,B cell,34
+broad7,HCC,CellTypist,TAM,TAM,266
+broad7,HCC,CellTypist,TEC,TAM,1
+broad7,HCC,CellTypist,TEC,TEC,764
+broad7,HCC,SingleR,B cell,B cell,582
+broad7,HCC,SingleR,B cell,T cell,21
+broad7,HCC,SingleR,B cell,TAM,1
+broad7,HCC,SingleR,B cell,Unknown,1
+broad7,HCC,SingleR,CAF,CAF,124
+broad7,HCC,SingleR,CAF,Malignant cell,4
+broad7,HCC,SingleR,CAF,TAM,1
+broad7,HCC,SingleR,CAF,TEC,8
+broad7,HCC,SingleR,CAF,Unknown,401
+broad7,HCC,SingleR,HPC-like,CAF,1
+broad7,HCC,SingleR,HPC-like,Malignant cell,193
+broad7,HCC,SingleR,HPC-like,Unknown,4
+broad7,HCC,SingleR,Malignant cell,B cell,1
+broad7,HCC,SingleR,Malignant cell,Malignant cell,805
+broad7,HCC,SingleR,Malignant cell,T cell,2
+broad7,HCC,SingleR,Malignant cell,Unknown,6
+broad7,HCC,SingleR,T cell,B cell,8
+broad7,HCC,SingleR,T cell,T cell,593
+broad7,HCC,SingleR,TAM,B cell,34
+broad7,HCC,SingleR,TAM,T cell,1
+broad7,HCC,SingleR,TAM,TAM,264
+broad7,HCC,SingleR,TAM,Unknown,1
+broad7,HCC,SingleR,TEC,CAF,2
+broad7,HCC,SingleR,TEC,Malignant cell,1
+broad7,HCC,SingleR,TEC,T cell,2
+broad7,HCC,SingleR,TEC,TAM,3
+broad7,HCC,SingleR,TEC,TEC,757
+broad7,HCC,ScType,B cell,B cell,605
+broad7,HCC,ScType,CAF,CAF,536
+broad7,HCC,ScType,CAF,TAM,1
+broad7,HCC,ScType,CAF,TEC,1
+broad7,HCC,ScType,HPC-like,CAF,1
+broad7,HCC,ScType,HPC-like,HPC-like,10
+broad7,HCC,ScType,HPC-like,Malignant cell,185
+broad7,HCC,ScType,HPC-like,T cell,1
+broad7,HCC,ScType,HPC-like,TEC,1
+broad7,HCC,ScType,Malignant cell,B cell,1
+broad7,HCC,ScType,Malignant cell,HPC-like,2
+broad7,HCC,ScType,Malignant cell,Malignant cell,810
+broad7,HCC,ScType,Malignant cell,T cell,1
+broad7,HCC,ScType,T cell,B cell,9
+broad7,HCC,ScType,T cell,HPC-like,1
+broad7,HCC,ScType,T cell,T cell,591
+broad7,HCC,ScType,TAM,B cell,1
+broad7,HCC,ScType,TAM,TAM,299
+broad7,HCC,ScType,TEC,TAM,2
+broad7,HCC,ScType,TEC,TEC,763
+broad7,HCC,CellAssign,B cell,B cell,605
+broad7,HCC,CellAssign,CAF,CAF,520
+broad7,HCC,CellAssign,CAF,HPC-like,1
+broad7,HCC,CellAssign,CAF,Malignant cell,2
+broad7,HCC,CellAssign,CAF,T cell,12
+broad7,HCC,CellAssign,CAF,TAM,1
+broad7,HCC,CellAssign,CAF,TEC,2
+broad7,HCC,CellAssign,HPC-like,B cell,1
+broad7,HCC,CellAssign,HPC-like,CAF,1
+broad7,HCC,CellAssign,HPC-like,HPC-like,19
+broad7,HCC,CellAssign,HPC-like,Malignant cell,148
+broad7,HCC,CellAssign,HPC-like,T cell,19
+broad7,HCC,CellAssign,HPC-like,TEC,10
+broad7,HCC,CellAssign,Malignant cell,B cell,6
+broad7,HCC,CellAssign,Malignant cell,CAF,2
+broad7,HCC,CellAssign,Malignant cell,HPC-like,39
+broad7,HCC,CellAssign,Malignant cell,Malignant cell,756
+broad7,HCC,CellAssign,Malignant cell,T cell,9
+broad7,HCC,CellAssign,Malignant cell,TEC,2
+broad7,HCC,CellAssign,T cell,B cell,20
+broad7,HCC,CellAssign,T cell,T cell,579
+broad7,HCC,CellAssign,T cell,TEC,2
+broad7,HCC,CellAssign,TAM,B cell,45
+broad7,HCC,CellAssign,TAM,HPC-like,19
+broad7,HCC,CellAssign,TAM,Malignant cell,29
+broad7,HCC,CellAssign,TAM,T cell,120
+broad7,HCC,CellAssign,TAM,TAM,70
+broad7,HCC,CellAssign,TAM,TEC,17
+broad7,HCC,CellAssign,TEC,CAF,18
+broad7,HCC,CellAssign,TEC,T cell,5
+broad7,HCC,CellAssign,TEC,TEC,742
+broad7,HCC,SignacX,B cell,B cell,506
+broad7,HCC,SignacX,B cell,T cell,22
+broad7,HCC,SignacX,B cell,TAM,52
+broad7,HCC,SignacX,B cell,Unknown,25
+broad7,HCC,SignacX,CAF,CAF,352
+broad7,HCC,SignacX,CAF,TEC,1
+broad7,HCC,SignacX,CAF,Unknown,185
+broad7,HCC,SignacX,HPC-like,CAF,16
+broad7,HCC,SignacX,HPC-like,Malignant cell,75
+broad7,HCC,SignacX,HPC-like,T cell,4
+broad7,HCC,SignacX,HPC-like,TAM,6
+broad7,HCC,SignacX,HPC-like,TEC,4
+broad7,HCC,SignacX,HPC-like,Unknown,93
+broad7,HCC,SignacX,Malignant cell,CAF,40
+broad7,HCC,SignacX,Malignant cell,Malignant cell,535
+broad7,HCC,SignacX,Malignant cell,TAM,1
+broad7,HCC,SignacX,Malignant cell,Unknown,238
+broad7,HCC,SignacX,T cell,B cell,3
+broad7,HCC,SignacX,T cell,T cell,564
+broad7,HCC,SignacX,T cell,Unknown,34
+broad7,HCC,SignacX,TAM,B cell,13
+broad7,HCC,SignacX,TAM,TAM,163
+broad7,HCC,SignacX,TAM,Unknown,124
+broad7,HCC,SignacX,TEC,CAF,2
+broad7,HCC,SignacX,TEC,Malignant cell,1
+broad7,HCC,SignacX,TEC,TAM,1
+broad7,HCC,SignacX,TEC,TEC,733
+broad7,HCC,SignacX,TEC,Unknown,28
+broad7,HCC,CyteType,B cell,B cell,605
+broad7,HCC,CyteType,CAF,CAF,536
+broad7,HCC,CyteType,CAF,TAM,1
+broad7,HCC,CyteType,CAF,TEC,1
+broad7,HCC,CyteType,HPC-like,CAF,1
+broad7,HCC,CyteType,HPC-like,Malignant cell,197
+broad7,HCC,CyteType,Malignant cell,B cell,1
+broad7,HCC,CyteType,Malignant cell,Malignant cell,812
+broad7,HCC,CyteType,Malignant cell,T cell,1
+broad7,HCC,CyteType,T cell,B cell,10
+broad7,HCC,CyteType,T cell,Malignant cell,1
+broad7,HCC,CyteType,T cell,T cell,590
+broad7,HCC,CyteType,TAM,B cell,29
+broad7,HCC,CyteType,TAM,TAM,271
+broad7,HCC,CyteType,TEC,CAF,1
+broad7,HCC,CyteType,TEC,T cell,1
+broad7,HCC,CyteType,TEC,TAM,2
+broad7,HCC,CyteType,TEC,TEC,761
+broad7,HCC,scGPT,B cell,B cell,605
+broad7,HCC,scGPT,CAF,CAF,531
+broad7,HCC,scGPT,CAF,TAM,1
+broad7,HCC,scGPT,CAF,TEC,6
+broad7,HCC,scGPT,HPC-like,B cell,4
+broad7,HCC,scGPT,HPC-like,CAF,1
+broad7,HCC,scGPT,HPC-like,Malignant cell,185
+broad7,HCC,scGPT,HPC-like,T cell,2
+broad7,HCC,scGPT,HPC-like,TAM,2
+broad7,HCC,scGPT,HPC-like,TEC,4
+broad7,HCC,scGPT,Malignant cell,B cell,2
+broad7,HCC,scGPT,Malignant cell,CAF,4
+broad7,HCC,scGPT,Malignant cell,Malignant cell,806
+broad7,HCC,scGPT,Malignant cell,T cell,2
+broad7,HCC,scGPT,T cell,B cell,15
+broad7,HCC,scGPT,T cell,T cell,586
+broad7,HCC,scGPT,TAM,B cell,31
+broad7,HCC,scGPT,TAM,T cell,1
+broad7,HCC,scGPT,TAM,TAM,268
+broad7,HCC,scGPT,TEC,CAF,14
+broad7,HCC,scGPT,TEC,TEC,751
+broad7,HCC,SeuratLT,B cell,B cell,605
+broad7,HCC,SeuratLT,CAF,CAF,529
+broad7,HCC,SeuratLT,CAF,TEC,9
+broad7,HCC,SeuratLT,HPC-like,CAF,1
+broad7,HCC,SeuratLT,HPC-like,Malignant cell,196
+broad7,HCC,SeuratLT,HPC-like,T cell,1
+broad7,HCC,SeuratLT,Malignant cell,B cell,1
+broad7,HCC,SeuratLT,Malignant cell,CAF,1
+broad7,HCC,SeuratLT,Malignant cell,Malignant cell,812
+broad7,HCC,SeuratLT,T cell,B cell,15
+broad7,HCC,SeuratLT,T cell,T cell,572
+broad7,HCC,SeuratLT,T cell,TAM,14
+broad7,HCC,SeuratLT,TAM,B cell,32
+broad7,HCC,SeuratLT,TAM,T cell,2
+broad7,HCC,SeuratLT,TAM,TAM,266
+broad7,HCC,SeuratLT,TEC,CAF,26
+broad7,HCC,SeuratLT,TEC,TEC,739
+broad7,HCC,SingleRdisco,B cell,B cell,605
+broad7,HCC,SingleRdisco,CAF,CAF,538
+broad7,HCC,SingleRdisco,HPC-like,CAF,2
+broad7,HCC,SingleRdisco,HPC-like,Malignant cell,192
+broad7,HCC,SingleRdisco,HPC-like,T cell,1
+broad7,HCC,SingleRdisco,HPC-like,Unknown,3
+broad7,HCC,SingleRdisco,Malignant cell,B cell,2
+broad7,HCC,SingleRdisco,Malignant cell,CAF,2
+broad7,HCC,SingleRdisco,Malignant cell,Malignant cell,809
+broad7,HCC,SingleRdisco,Malignant cell,Unknown,1
+broad7,HCC,SingleRdisco,T cell,B cell,25
+broad7,HCC,SingleRdisco,T cell,T cell,575
+broad7,HCC,SingleRdisco,T cell,Unknown,1
+broad7,HCC,SingleRdisco,TAM,B cell,33
+broad7,HCC,SingleRdisco,TAM,T cell,1
+broad7,HCC,SingleRdisco,TAM,TAM,265
+broad7,HCC,SingleRdisco,TAM,TEC,1
+broad7,HCC,SingleRdisco,TEC,CAF,32
+broad7,HCC,SingleRdisco,TEC,TAM,1
+broad7,HCC,SingleRdisco,TEC,TEC,732
+broad7,HCC,scmap,B cell,B cell,596
+broad7,HCC,scmap,B cell,Unknown,9
+broad7,HCC,scmap,CAF,CAF,533
+broad7,HCC,scmap,CAF,TAM,1
+broad7,HCC,scmap,CAF,Unknown,4
+broad7,HCC,scmap,HPC-like,B cell,4
+broad7,HCC,scmap,HPC-like,CAF,1
+broad7,HCC,scmap,HPC-like,Malignant cell,148
+broad7,HCC,scmap,HPC-like,T cell,1
+broad7,HCC,scmap,HPC-like,TAM,2
+broad7,HCC,scmap,HPC-like,Unknown,42
+broad7,HCC,scmap,Malignant cell,B cell,2
+broad7,HCC,scmap,Malignant cell,CAF,11
+broad7,HCC,scmap,Malignant cell,Malignant cell,781
+broad7,HCC,scmap,Malignant cell,T cell,1
+broad7,HCC,scmap,Malignant cell,TEC,4
+broad7,HCC,scmap,Malignant cell,Unknown,15
+broad7,HCC,scmap,T cell,B cell,39
+broad7,HCC,scmap,T cell,T cell,545
+broad7,HCC,scmap,T cell,TAM,2
+broad7,HCC,scmap,T cell,Unknown,15
+broad7,HCC,scmap,TAM,B cell,30
+broad7,HCC,scmap,TAM,TAM,269
+broad7,HCC,scmap,TAM,Unknown,1
+broad7,HCC,scmap,TEC,CAF,26
+broad7,HCC,scmap,TEC,TAM,2
+broad7,HCC,scmap,TEC,TEC,732
+broad7,HCC,scmap,TEC,Unknown,5
+broad7,HCC,scPred,B cell,B cell,605
+broad7,HCC,scPred,CAF,CAF,536
+broad7,HCC,scPred,CAF,Unknown,2
+broad7,HCC,scPred,HPC-like,B cell,1
+broad7,HCC,scPred,HPC-like,CAF,1
+broad7,HCC,scPred,HPC-like,Malignant cell,172
+broad7,HCC,scPred,HPC-like,TEC,2
+broad7,HCC,scPred,HPC-like,Unknown,22
+broad7,HCC,scPred,Malignant cell,B cell,2
+broad7,HCC,scPred,Malignant cell,CAF,2
+broad7,HCC,scPred,Malignant cell,Malignant cell,803
+broad7,HCC,scPred,Malignant cell,TEC,1
+broad7,HCC,scPred,Malignant cell,Unknown,6
+broad7,HCC,scPred,T cell,B cell,15
+broad7,HCC,scPred,T cell,T cell,508
+broad7,HCC,scPred,T cell,Unknown,78
+broad7,HCC,scPred,TAM,B cell,32
+broad7,HCC,scPred,TAM,T cell,1
+broad7,HCC,scPred,TAM,TAM,266
+broad7,HCC,scPred,TAM,Unknown,1
+broad7,HCC,scPred,TEC,CAF,12
+broad7,HCC,scPred,TEC,TEC,750
+broad7,HCC,scPred,TEC,Unknown,3
+broad7,HCC,SingleCellNet,B cell,B cell,605
+broad7,HCC,SingleCellNet,CAF,CAF,532
+broad7,HCC,SingleCellNet,CAF,TEC,6
+broad7,HCC,SingleCellNet,HPC-like,B cell,5
+broad7,HCC,SingleCellNet,HPC-like,CAF,5
+broad7,HCC,SingleCellNet,HPC-like,Malignant cell,179
+broad7,HCC,SingleCellNet,HPC-like,T cell,2
+broad7,HCC,SingleCellNet,HPC-like,TAM,1
+broad7,HCC,SingleCellNet,HPC-like,TEC,6
+broad7,HCC,SingleCellNet,Malignant cell,B cell,6
+broad7,HCC,SingleCellNet,Malignant cell,CAF,6
+broad7,HCC,SingleCellNet,Malignant cell,Malignant cell,785
+broad7,HCC,SingleCellNet,Malignant cell,T cell,2
+broad7,HCC,SingleCellNet,Malignant cell,TAM,2
+broad7,HCC,SingleCellNet,Malignant cell,TEC,13
+broad7,HCC,SingleCellNet,T cell,B cell,108
+broad7,HCC,SingleCellNet,T cell,T cell,478
+broad7,HCC,SingleCellNet,T cell,TAM,12
+broad7,HCC,SingleCellNet,T cell,TEC,3
+broad7,HCC,SingleCellNet,TAM,B cell,34
+broad7,HCC,SingleCellNet,TAM,T cell,2
+broad7,HCC,SingleCellNet,TAM,TAM,260
+broad7,HCC,SingleCellNet,TAM,TEC,4
+broad7,HCC,SingleCellNet,TEC,CAF,21
+broad7,HCC,SingleCellNet,TEC,TAM,2
+broad7,HCC,SingleCellNet,TEC,TEC,742
+broad7,iCCA,CellTypist,B cell,B cell,386
+broad7,iCCA,CellTypist,B cell,T cell,2
+broad7,iCCA,CellTypist,CAF,CAF,441
+broad7,iCCA,CellTypist,CAF,HPC-like,1
+broad7,iCCA,CellTypist,CAF,TEC,1
+broad7,iCCA,CellTypist,HPC-like,B cell,2
+broad7,iCCA,CellTypist,HPC-like,HPC-like,868
+broad7,iCCA,CellTypist,HPC-like,Malignant cell,14
+broad7,iCCA,CellTypist,HPC-like,TEC,20
+broad7,iCCA,CellTypist,Malignant cell,CAF,1
+broad7,iCCA,CellTypist,Malignant cell,HPC-like,1173
+broad7,iCCA,CellTypist,Malignant cell,T cell,2
+broad7,iCCA,CellTypist,Malignant cell,TAM,1
+broad7,iCCA,CellTypist,Malignant cell,TEC,1
+broad7,iCCA,CellTypist,T cell,B cell,29
+broad7,iCCA,CellTypist,T cell,HPC-like,2
+broad7,iCCA,CellTypist,T cell,T cell,2202
+broad7,iCCA,CellTypist,T cell,TAM,1
+broad7,iCCA,CellTypist,TAM,B cell,41
+broad7,iCCA,CellTypist,TAM,T cell,2
+broad7,iCCA,CellTypist,TAM,TAM,409
+broad7,iCCA,CellTypist,TEC,CAF,4
+broad7,iCCA,CellTypist,TEC,T cell,1
+broad7,iCCA,CellTypist,TEC,TEC,327
+broad7,iCCA,SingleR,B cell,B cell,363
+broad7,iCCA,SingleR,B cell,T cell,24
+broad7,iCCA,SingleR,B cell,Unknown,1
+broad7,iCCA,SingleR,CAF,CAF,262
+broad7,iCCA,SingleR,CAF,TEC,1
+broad7,iCCA,SingleR,CAF,Unknown,180
+broad7,iCCA,SingleR,HPC-like,CAF,2
+broad7,iCCA,SingleR,HPC-like,Malignant cell,874
+broad7,iCCA,SingleR,HPC-like,T cell,4
+broad7,iCCA,SingleR,HPC-like,TAM,3
+broad7,iCCA,SingleR,HPC-like,TEC,1
+broad7,iCCA,SingleR,HPC-like,Unknown,20
+broad7,iCCA,SingleR,Malignant cell,CAF,5
+broad7,iCCA,SingleR,Malignant cell,Malignant cell,1151
+broad7,iCCA,SingleR,Malignant cell,TAM,4
+broad7,iCCA,SingleR,Malignant cell,TEC,2
+broad7,iCCA,SingleR,Malignant cell,Unknown,16
+broad7,iCCA,SingleR,T cell,B cell,16
+broad7,iCCA,SingleR,T cell,Malignant cell,1
+broad7,iCCA,SingleR,T cell,T cell,2209
+broad7,iCCA,SingleR,T cell,TAM,1
+broad7,iCCA,SingleR,T cell,TEC,3
+broad7,iCCA,SingleR,T cell,Unknown,4
+broad7,iCCA,SingleR,TAM,B cell,37
+broad7,iCCA,SingleR,TAM,T cell,5
+broad7,iCCA,SingleR,TAM,TAM,407
+broad7,iCCA,SingleR,TAM,Unknown,3
+broad7,iCCA,SingleR,TEC,CAF,1
+broad7,iCCA,SingleR,TEC,Malignant cell,2
+broad7,iCCA,SingleR,TEC,T cell,2
+broad7,iCCA,SingleR,TEC,TAM,1
+broad7,iCCA,SingleR,TEC,TEC,322
+broad7,iCCA,SingleR,TEC,Unknown,4
+broad7,iCCA,ScType,B cell,B cell,363
+broad7,iCCA,ScType,B cell,T cell,25
+broad7,iCCA,ScType,CAF,CAF,441
+broad7,iCCA,ScType,CAF,HPC-like,2
+broad7,iCCA,ScType,HPC-like,B cell,1
+broad7,iCCA,ScType,HPC-like,HPC-like,877
+broad7,iCCA,ScType,HPC-like,Malignant cell,24
+broad7,iCCA,ScType,HPC-like,T cell,2
+broad7,iCCA,ScType,Malignant cell,CAF,1
+broad7,iCCA,ScType,Malignant cell,HPC-like,1000
+broad7,iCCA,ScType,Malignant cell,Malignant cell,174
+broad7,iCCA,ScType,Malignant cell,T cell,1
+broad7,iCCA,ScType,Malignant cell,TAM,1
+broad7,iCCA,ScType,Malignant cell,TEC,1
+broad7,iCCA,ScType,T cell,B cell,16
+broad7,iCCA,ScType,T cell,Malignant cell,2
+broad7,iCCA,ScType,T cell,T cell,2215
+broad7,iCCA,ScType,T cell,TAM,1
+broad7,iCCA,ScType,TAM,B cell,1
+broad7,iCCA,ScType,TAM,T cell,4
+broad7,iCCA,ScType,TAM,TAM,447
+broad7,iCCA,ScType,TEC,CAF,4
+broad7,iCCA,ScType,TEC,T cell,1
+broad7,iCCA,ScType,TEC,TEC,327
+broad7,iCCA,CellAssign,B cell,B cell,364
+broad7,iCCA,CellAssign,B cell,HPC-like,6
+broad7,iCCA,CellAssign,B cell,T cell,18
+broad7,iCCA,CellAssign,CAF,B cell,3
+broad7,iCCA,CellAssign,CAF,CAF,429
+broad7,iCCA,CellAssign,CAF,HPC-like,2
+broad7,iCCA,CellAssign,CAF,T cell,6
+broad7,iCCA,CellAssign,CAF,TEC,3
+broad7,iCCA,CellAssign,HPC-like,B cell,3
+broad7,iCCA,CellAssign,HPC-like,CAF,5
+broad7,iCCA,CellAssign,HPC-like,HPC-like,823
+broad7,iCCA,CellAssign,HPC-like,Malignant cell,37
+broad7,iCCA,CellAssign,HPC-like,T cell,32
+broad7,iCCA,CellAssign,HPC-like,TEC,4
+broad7,iCCA,CellAssign,Malignant cell,CAF,1
+broad7,iCCA,CellAssign,Malignant cell,HPC-like,1096
+broad7,iCCA,CellAssign,Malignant cell,Malignant cell,64
+broad7,iCCA,CellAssign,Malignant cell,T cell,16
+broad7,iCCA,CellAssign,Malignant cell,TEC,1
+broad7,iCCA,CellAssign,T cell,B cell,21
+broad7,iCCA,CellAssign,T cell,CAF,10
+broad7,iCCA,CellAssign,T cell,HPC-like,17
+broad7,iCCA,CellAssign,T cell,Malignant cell,1
+broad7,iCCA,CellAssign,T cell,T cell,2177
+broad7,iCCA,CellAssign,T cell,TEC,8
+broad7,iCCA,CellAssign,TAM,B cell,48
+broad7,iCCA,CellAssign,TAM,CAF,4
+broad7,iCCA,CellAssign,TAM,HPC-like,24
+broad7,iCCA,CellAssign,TAM,Malignant cell,84
+broad7,iCCA,CellAssign,TAM,T cell,172
+broad7,iCCA,CellAssign,TAM,TAM,115
+broad7,iCCA,CellAssign,TAM,TEC,5
+broad7,iCCA,CellAssign,TEC,CAF,7
+broad7,iCCA,CellAssign,TEC,HPC-like,4
+broad7,iCCA,CellAssign,TEC,T cell,3
+broad7,iCCA,CellAssign,TEC,TEC,318
+broad7,iCCA,SignacX,B cell,B cell,293
+broad7,iCCA,SignacX,B cell,T cell,16
+broad7,iCCA,SignacX,B cell,TAM,30
+broad7,iCCA,SignacX,B cell,Unknown,49
+broad7,iCCA,SignacX,CAF,CAF,394
+broad7,iCCA,SignacX,CAF,T cell,2
+broad7,iCCA,SignacX,CAF,TEC,4
+broad7,iCCA,SignacX,CAF,Unknown,43
+broad7,iCCA,SignacX,HPC-like,CAF,17
+broad7,iCCA,SignacX,HPC-like,Malignant cell,729
+broad7,iCCA,SignacX,HPC-like,T cell,6
+broad7,iCCA,SignacX,HPC-like,TAM,9
+broad7,iCCA,SignacX,HPC-like,TEC,6
+broad7,iCCA,SignacX,HPC-like,Unknown,137
+broad7,iCCA,SignacX,Malignant cell,CAF,7
+broad7,iCCA,SignacX,Malignant cell,Malignant cell,934
+broad7,iCCA,SignacX,Malignant cell,TAM,2
+broad7,iCCA,SignacX,Malignant cell,TEC,1
+broad7,iCCA,SignacX,Malignant cell,Unknown,234
+broad7,iCCA,SignacX,T cell,B cell,6
+broad7,iCCA,SignacX,T cell,T cell,2106
+broad7,iCCA,SignacX,T cell,TAM,10
+broad7,iCCA,SignacX,T cell,TEC,1
+broad7,iCCA,SignacX,T cell,Unknown,111
+broad7,iCCA,SignacX,TAM,B cell,29
+broad7,iCCA,SignacX,TAM,T cell,1
+broad7,iCCA,SignacX,TAM,TAM,259
+broad7,iCCA,SignacX,TAM,Unknown,163
+broad7,iCCA,SignacX,TEC,CAF,1
+broad7,iCCA,SignacX,TEC,TAM,1
+broad7,iCCA,SignacX,TEC,TEC,292
+broad7,iCCA,SignacX,TEC,Unknown,38
+broad7,iCCA,CyteType,B cell,B cell,387
+broad7,iCCA,CyteType,B cell,T cell,1
+broad7,iCCA,CyteType,CAF,CAF,441
+broad7,iCCA,CyteType,CAF,Malignant cell,2
+broad7,iCCA,CyteType,HPC-like,Malignant cell,904
+broad7,iCCA,CyteType,Malignant cell,CAF,2
+broad7,iCCA,CyteType,Malignant cell,Malignant cell,1174
+broad7,iCCA,CyteType,Malignant cell,T cell,1
+broad7,iCCA,CyteType,Malignant cell,TEC,1
+broad7,iCCA,CyteType,T cell,B cell,8
+broad7,iCCA,CyteType,T cell,Malignant cell,2
+broad7,iCCA,CyteType,T cell,T cell,2220
+broad7,iCCA,CyteType,T cell,TAM,3
+broad7,iCCA,CyteType,T cell,TEC,1
+broad7,iCCA,CyteType,TAM,B cell,34
+broad7,iCCA,CyteType,TAM,Malignant cell,2
+broad7,iCCA,CyteType,TAM,T cell,2
+broad7,iCCA,CyteType,TAM,TAM,414
+broad7,iCCA,CyteType,TEC,CAF,4
+broad7,iCCA,CyteType,TEC,Malignant cell,1
+broad7,iCCA,CyteType,TEC,T cell,1
+broad7,iCCA,CyteType,TEC,TEC,326
+broad7,iCCA,scGPT,B cell,B cell,388
+broad7,iCCA,scGPT,CAF,B cell,1
+broad7,iCCA,scGPT,CAF,CAF,408
+broad7,iCCA,scGPT,CAF,TAM,1
+broad7,iCCA,scGPT,CAF,TEC,33
+broad7,iCCA,scGPT,HPC-like,B cell,41
+broad7,iCCA,scGPT,HPC-like,CAF,8
+broad7,iCCA,scGPT,HPC-like,Malignant cell,733
+broad7,iCCA,scGPT,HPC-like,T cell,9
+broad7,iCCA,scGPT,HPC-like,TAM,12
+broad7,iCCA,scGPT,HPC-like,TEC,101
+broad7,iCCA,scGPT,Malignant cell,B cell,16
+broad7,iCCA,scGPT,Malignant cell,CAF,46
+broad7,iCCA,scGPT,Malignant cell,Malignant cell,995
+broad7,iCCA,scGPT,Malignant cell,T cell,17
+broad7,iCCA,scGPT,Malignant cell,TAM,24
+broad7,iCCA,scGPT,Malignant cell,TEC,80
+broad7,iCCA,scGPT,T cell,B cell,13
+broad7,iCCA,scGPT,T cell,Malignant cell,2
+broad7,iCCA,scGPT,T cell,T cell,2213
+broad7,iCCA,scGPT,T cell,TAM,4
+broad7,iCCA,scGPT,T cell,TEC,2
+broad7,iCCA,scGPT,TAM,B cell,38
+broad7,iCCA,scGPT,TAM,T cell,1
+broad7,iCCA,scGPT,TAM,TAM,413
+broad7,iCCA,scGPT,TEC,T cell,1
+broad7,iCCA,scGPT,TEC,TEC,331
+broad7,iCCA,SeuratLT,B cell,B cell,379
+broad7,iCCA,SeuratLT,B cell,T cell,9
+broad7,iCCA,SeuratLT,CAF,CAF,433
+broad7,iCCA,SeuratLT,CAF,TEC,10
+broad7,iCCA,SeuratLT,HPC-like,B cell,1
+broad7,iCCA,SeuratLT,HPC-like,CAF,2
+broad7,iCCA,SeuratLT,HPC-like,Malignant cell,887
+broad7,iCCA,SeuratLT,HPC-like,T cell,14
+broad7,iCCA,SeuratLT,Malignant cell,CAF,3
+broad7,iCCA,SeuratLT,Malignant cell,Malignant cell,1170
+broad7,iCCA,SeuratLT,Malignant cell,T cell,4
+broad7,iCCA,SeuratLT,Malignant cell,TEC,1
+broad7,iCCA,SeuratLT,T cell,B cell,15
+broad7,iCCA,SeuratLT,T cell,CAF,2
+broad7,iCCA,SeuratLT,T cell,Malignant cell,2
+broad7,iCCA,SeuratLT,T cell,T cell,2191
+broad7,iCCA,SeuratLT,T cell,TAM,20
+broad7,iCCA,SeuratLT,T cell,TEC,4
+broad7,iCCA,SeuratLT,TAM,B cell,41
+broad7,iCCA,SeuratLT,TAM,T cell,6
+broad7,iCCA,SeuratLT,TAM,TAM,405
+broad7,iCCA,SeuratLT,TEC,CAF,7
+broad7,iCCA,SeuratLT,TEC,T cell,2
+broad7,iCCA,SeuratLT,TEC,TEC,323
+broad7,iCCA,SingleRdisco,B cell,B cell,388
+broad7,iCCA,SingleRdisco,CAF,CAF,443
+broad7,iCCA,SingleRdisco,HPC-like,B cell,4
+broad7,iCCA,SingleRdisco,HPC-like,CAF,23
+broad7,iCCA,SingleRdisco,HPC-like,Malignant cell,709
+broad7,iCCA,SingleRdisco,HPC-like,T cell,2
+broad7,iCCA,SingleRdisco,HPC-like,TAM,7
+broad7,iCCA,SingleRdisco,HPC-like,TEC,29
+broad7,iCCA,SingleRdisco,HPC-like,Unknown,130
+broad7,iCCA,SingleRdisco,Malignant cell,CAF,62
+broad7,iCCA,SingleRdisco,Malignant cell,Malignant cell,731
+broad7,iCCA,SingleRdisco,Malignant cell,TAM,21
+broad7,iCCA,SingleRdisco,Malignant cell,TEC,312
+broad7,iCCA,SingleRdisco,Malignant cell,Unknown,52
+broad7,iCCA,SingleRdisco,T cell,B cell,27
+broad7,iCCA,SingleRdisco,T cell,CAF,1
+broad7,iCCA,SingleRdisco,T cell,Malignant cell,2
+broad7,iCCA,SingleRdisco,T cell,T cell,2185
+broad7,iCCA,SingleRdisco,T cell,TAM,2
+broad7,iCCA,SingleRdisco,T cell,TEC,2
+broad7,iCCA,SingleRdisco,T cell,Unknown,15
+broad7,iCCA,SingleRdisco,TAM,B cell,37
+broad7,iCCA,SingleRdisco,TAM,TAM,415
+broad7,iCCA,SingleRdisco,TEC,CAF,1
+broad7,iCCA,SingleRdisco,TEC,TEC,330
+broad7,iCCA,SingleRdisco,TEC,Unknown,1
+broad7,iCCA,scmap,B cell,B cell,369
+broad7,iCCA,scmap,B cell,T cell,9
+broad7,iCCA,scmap,B cell,TAM,8
+broad7,iCCA,scmap,B cell,Unknown,2
+broad7,iCCA,scmap,CAF,CAF,416
+broad7,iCCA,scmap,CAF,TEC,1
+broad7,iCCA,scmap,CAF,Unknown,26
+broad7,iCCA,scmap,HPC-like,B cell,292
+broad7,iCCA,scmap,HPC-like,CAF,3
+broad7,iCCA,scmap,HPC-like,Malignant cell,52
+broad7,iCCA,scmap,HPC-like,T cell,3
+broad7,iCCA,scmap,HPC-like,TAM,21
+broad7,iCCA,scmap,HPC-like,TEC,44
+broad7,iCCA,scmap,HPC-like,Unknown,489
+broad7,iCCA,scmap,Malignant cell,B cell,77
+broad7,iCCA,scmap,Malignant cell,CAF,29
+broad7,iCCA,scmap,Malignant cell,Malignant cell,221
+broad7,iCCA,scmap,Malignant cell,T cell,3
+broad7,iCCA,scmap,Malignant cell,TAM,48
+broad7,iCCA,scmap,Malignant cell,TEC,505
+broad7,iCCA,scmap,Malignant cell,Unknown,295
+broad7,iCCA,scmap,T cell,B cell,24
+broad7,iCCA,scmap,T cell,T cell,2172
+broad7,iCCA,scmap,T cell,TAM,22
+broad7,iCCA,scmap,T cell,TEC,2
+broad7,iCCA,scmap,T cell,Unknown,14
+broad7,iCCA,scmap,TAM,B cell,28
+broad7,iCCA,scmap,TAM,TAM,421
+broad7,iCCA,scmap,TAM,Unknown,3
+broad7,iCCA,scmap,TEC,T cell,1
+broad7,iCCA,scmap,TEC,TEC,322
+broad7,iCCA,scmap,TEC,Unknown,9
+broad7,iCCA,scPred,B cell,B cell,375
+broad7,iCCA,scPred,B cell,T cell,2
+broad7,iCCA,scPred,B cell,Unknown,11
+broad7,iCCA,scPred,CAF,CAF,433
+broad7,iCCA,scPred,CAF,Unknown,10
+broad7,iCCA,scPred,HPC-like,B cell,2
+broad7,iCCA,scPred,HPC-like,CAF,1
+broad7,iCCA,scPred,HPC-like,Malignant cell,856
+broad7,iCCA,scPred,HPC-like,TAM,2
+broad7,iCCA,scPred,HPC-like,Unknown,43
+broad7,iCCA,scPred,Malignant cell,CAF,1
+broad7,iCCA,scPred,Malignant cell,Malignant cell,1150
+broad7,iCCA,scPred,Malignant cell,TEC,1
+broad7,iCCA,scPred,Malignant cell,Unknown,26
+broad7,iCCA,scPred,T cell,B cell,13
+broad7,iCCA,scPred,T cell,CAF,1
+broad7,iCCA,scPred,T cell,Malignant cell,3
+broad7,iCCA,scPred,T cell,T cell,2013
+broad7,iCCA,scPred,T cell,TAM,4
+broad7,iCCA,scPred,T cell,TEC,3
+broad7,iCCA,scPred,T cell,Unknown,197
+broad7,iCCA,scPred,TAM,B cell,39
+broad7,iCCA,scPred,TAM,TAM,400
+broad7,iCCA,scPred,TAM,Unknown,13
+broad7,iCCA,scPred,TEC,CAF,4
+broad7,iCCA,scPred,TEC,TEC,325
+broad7,iCCA,scPred,TEC,Unknown,3
+broad7,iCCA,SingleCellNet,B cell,B cell,365
+broad7,iCCA,SingleCellNet,B cell,T cell,13
+broad7,iCCA,SingleCellNet,B cell,TAM,8
+broad7,iCCA,SingleCellNet,B cell,TEC,2
+broad7,iCCA,SingleCellNet,CAF,B cell,12
+broad7,iCCA,SingleCellNet,CAF,CAF,355
+broad7,iCCA,SingleCellNet,CAF,Malignant cell,1
+broad7,iCCA,SingleCellNet,CAF,T cell,2
+broad7,iCCA,SingleCellNet,CAF,TAM,6
+broad7,iCCA,SingleCellNet,CAF,TEC,67
+broad7,iCCA,SingleCellNet,HPC-like,B cell,233
+broad7,iCCA,SingleCellNet,HPC-like,CAF,4
+broad7,iCCA,SingleCellNet,HPC-like,Malignant cell,446
+broad7,iCCA,SingleCellNet,HPC-like,T cell,73
+broad7,iCCA,SingleCellNet,HPC-like,TAM,28
+broad7,iCCA,SingleCellNet,HPC-like,TEC,120
+broad7,iCCA,SingleCellNet,Malignant cell,B cell,40
+broad7,iCCA,SingleCellNet,Malignant cell,CAF,3
+broad7,iCCA,SingleCellNet,Malignant cell,Malignant cell,682
+broad7,iCCA,SingleCellNet,Malignant cell,T cell,48
+broad7,iCCA,SingleCellNet,Malignant cell,TAM,51
+broad7,iCCA,SingleCellNet,Malignant cell,TEC,354
+broad7,iCCA,SingleCellNet,T cell,B cell,101
+broad7,iCCA,SingleCellNet,T cell,Malignant cell,20
+broad7,iCCA,SingleCellNet,T cell,T cell,2028
+broad7,iCCA,SingleCellNet,T cell,TAM,53
+broad7,iCCA,SingleCellNet,T cell,TEC,32
+broad7,iCCA,SingleCellNet,TAM,B cell,38
+broad7,iCCA,SingleCellNet,TAM,TAM,414
+broad7,iCCA,SingleCellNet,TEC,B cell,1
+broad7,iCCA,SingleCellNet,TEC,CAF,3
+broad7,iCCA,SingleCellNet,TEC,Malignant cell,1
+broad7,iCCA,SingleCellNet,TEC,T cell,1
+broad7,iCCA,SingleCellNet,TEC,TEC,326

@@ -18,6 +18,9 @@ Endothelial, Fibroblast unchanged; Doublet/mixed, Low quality, Other -> Unknown
 (not evaluated). Cluster labels are assigned to every cell of the cluster.
 """
 from __future__ import annotations
+import os as _hcc_os  # machine-specific roots; override with environment variables
+HCCBENCH_DATA = _hcc_os.environ.get("HCCBENCH_DATA_ROOT", "/mnt/10t/assi_result")
+HCCBENCH_WORK = _hcc_os.environ.get("HCCBENCH_WORK_ROOT", "/mnt/10t/holiday")
 
 import argparse
 import os
@@ -27,10 +30,10 @@ import numpy as np
 import pandas as pd
 from sklearn.metrics import accuracy_score, cohen_kappa_score, f1_score
 
-ROOT = "/mnt/10t/holiday/hcc_paper/annotation_package_rev2"
+ROOT = (HCCBENCH_WORK + "/hcc_paper/annotation_package_rev2")
 KEY = f"{ROOT}/key_DO_NOT_SHARE"
 RES = f"{ROOT}/results"
-GT_DIR = "/mnt/10t/assi_result/HCC/benchmark_datasets/ground_truth"
+GT_DIR = (HCCBENCH_DATA + "/HCC/benchmark_datasets/ground_truth")
 CLASSES = ["T/NK", "B", "Myeloid", "Endothelial", "Fibroblast", "Hepatocyte/epithelial",
            "Doublet/mixed", "Low quality", "Other"]
 TO_B6 = {"Hepatocyte/epithelial": "Hepatocyte", "T/NK": "T/NK", "B": "B", "Myeloid": "Myeloid",

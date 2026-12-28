@@ -20,6 +20,9 @@ rev2_simulated.csv, cnv/*.csv.gz
 Environment: ~/envs/scgpt_rev2 (scanpy 1.11.5, infercnvpy 0.6.1).
 """
 from __future__ import annotations
+import os as _hcc_os  # machine-specific roots; override with environment variables
+HCCBENCH_DATA = _hcc_os.environ.get("HCCBENCH_DATA_ROOT", "/mnt/10t/assi_result")
+HCCBENCH_WORK = _hcc_os.environ.get("HCCBENCH_WORK_ROOT", "/mnt/10t/holiday")
 
 import importlib.util
 import os
@@ -35,8 +38,8 @@ r31 = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(r31)
 import infercnvpy as cnv  # noqa: E402
 
-BENCH = "/mnt/10t/assi_result/HCC/benchmark_datasets"
-GTF = "/mnt/10t/holiday/hnsc_analysis/gencode.v38.annotation.gtf"
+BENCH = (HCCBENCH_DATA + "/HCC/benchmark_datasets")
+GTF = (HCCBENCH_WORK + "/hnsc_analysis/gencode.v38.annotation.gtf")
 OUT = os.path.join(os.path.dirname(HERE), "expected_results_rev2")
 os.makedirs(f"{OUT}/cnv", exist_ok=True)
 np.random.seed(42)

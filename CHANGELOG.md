@@ -1,5 +1,48 @@
 # Changelog
 
+## v1.3.0 (2026-12-23)
+
+Third revision (response to the second round of review). The primary analysis
+now uses the nine hepatocellular carcinoma samples of GSE125449; the per-cell
+predictions are unchanged (`predictions_rev2/`).
+
+### Added
+
+- `reference_rev3/GSE125449_sample_histology.tsv` and the GEO series matrices it
+  was read from: GSE125449 comprises nine HCC and ten intrahepatic
+  cholangiocarcinoma (iCCA) samples (GEO "cancer type").
+- `52_rev3_histology_split.py`: GSE125449 scored on all, HCC and iCCA samples,
+  with confusion tables of the hepatocyte-lineage cells.
+- `53_rev3_friedman_permutation.py`: Friedman test with a within-cohort rank
+  permutation (100,000 permutations, seed 42) instead of the chi-square
+  approximation.
+- `54_rev3_sevenclass_unresolved.py`: seven-class evaluation in which generic
+  hepatocyte or epithelial labels are "Hepatic, unresolved" and only explicit
+  malignant labels count as malignant calls.
+- `56_rev3_sorted_ILC_by_sample.py`: GSE162616 assignments by sample.
+- `57_rev3_validate_counts_geo.py`: recovered counts compared cell by cell and
+  gene by gene with the GEO count matrices (GSE125449, GSE149614, GSE162616,
+  GSE202642, GSE223204).
+- `58_reproduce_table4_frozen.py`: Table 4 from the released files only (numpy
+  and pandas); `--check` stops if any value differs from the released scores.
+- `59_build_query_GSE125449_from_geo.py` and `run_representative_rerun.sh`:
+  SingleR with the shared liver reference re-run on GSE125449 from the GEO
+  count matrices.
+- `55_make_tables_figures_rev3.py`, `60_make_supplement_rev3.py`: tables,
+  figures and supplement of the third revision.
+- `expected_results_rev3/`: all outputs, stored without rounding.
+
+### Changed
+
+- `run_all.sh`: new stages `rev3` (the revised analysis) and `verify` (Table 4
+  from the frozen files).
+- All scripts: machine-specific paths replaced by environment variables
+  (`HCCBENCH_DATA_ROOT`, `HCCBENCH_WORK_ROOT`, `HCCBENCH_INPUTS_DIR`,
+  `HCCBENCH_GEO_DIR`, `HCCBENCH_RESULTS`, ...); the defaults are the previous paths.
+- `31_rescore_common_cells.py`: `HCCBENCH_GSE125449_SUBSET` (all, HCC, iCCA)
+  and `HCCBENCH_FLOAT_FORMAT`; `43`, `46`, `51`: input and output locations
+  can be set by environment variables or options.
+
 ## v1.2.2 (2026-11-15)
 
 Second check of the revision before resubmission. Point estimates of the main

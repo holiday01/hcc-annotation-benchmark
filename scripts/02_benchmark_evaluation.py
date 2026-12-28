@@ -26,6 +26,8 @@ Prediction column notes:
 
 Metrics: Accuracy, Macro F1, Cohen's Kappa, Unknown rate, Per-class F1
 """
+import os as _hcc_os  # machine-specific roots; override with environment variables
+HCCBENCH_DATA = _hcc_os.environ.get("HCCBENCH_DATA_ROOT", "/mnt/10t/assi_result")
 
 import pandas as pd
 import numpy as np
@@ -36,11 +38,11 @@ from sklearn.metrics import (
 import warnings
 warnings.filterwarnings("ignore")
 
-OUT_DIR   = "/mnt/10t/assi_result/HCC/benchmark_datasets"
+OUT_DIR   = (HCCBENCH_DATA + "/HCC/benchmark_datasets")
 EVAL_DIR  = f"{OUT_DIR}/evaluation"
 ANNOT_DIR = f"{OUT_DIR}/annotation_results"
 GT_DIR    = f"{OUT_DIR}/ground_truth"
-TOOLS_DIR = "/mnt/10t/assi_result/HCC/open_source_model"
+TOOLS_DIR = (HCCBENCH_DATA + "/HCC/open_source_model")
 os.makedirs(EVAL_DIR, exist_ok=True)
 
 BROAD_6 = ["T/NK", "Myeloid", "Hepatocyte", "B", "Endothelial", "Fibroblast"]

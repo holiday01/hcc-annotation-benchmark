@@ -7,6 +7,8 @@ revision-2 scoring rules of 31_rescore_common_cells.py (canonical GT mapping,
 macro F1 over the GT classes present, all GT-labelled cells; scGPT never
 abstains). Writes expected_results_rev2/rev2_scgpt_k_sensitivity.csv.
 """
+import os as _hcc_os  # machine-specific roots; override with environment variables
+HCCBENCH_DATA = _hcc_os.environ.get("HCCBENCH_DATA_ROOT", "/mnt/10t/assi_result")
 import importlib.util
 import os
 
@@ -16,7 +18,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 spec = importlib.util.spec_from_file_location("r31", os.path.join(HERE, "31_rescore_common_cells.py"))
 r31 = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(r31)
-KDIR = "/mnt/10t/assi_result/HCC/benchmark_datasets/annotation_results_rev2/scgpt_k_sensitivity"
+KDIR = (HCCBENCH_DATA + "/HCC/benchmark_datasets/annotation_results_rev2/scgpt_k_sensitivity")
 OUT = os.path.join(os.path.dirname(HERE), "expected_results_rev2", "rev2_scgpt_k_sensitivity.csv")
 
 rows = []

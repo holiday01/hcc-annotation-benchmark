@@ -15,6 +15,8 @@ Outputs:
 Usage:
   /home/holiday01/miniconda/envs/drug_sc/bin/python 27_run_CellAssign_GSE156625.py
 """
+import os as _hcc_os  # machine-specific roots; override with environment variables
+HCCBENCH_DATA = _hcc_os.environ.get("HCCBENCH_DATA_ROOT", "/mnt/10t/assi_result")
 
 import os, warnings, random
 import anndata, scanpy as sc, pandas as pd, numpy as np
@@ -35,7 +37,7 @@ import scvi
 from scvi.external import CellAssign
 import scipy.io as sio
 
-OUT_DIR = "/mnt/10t/assi_result/HCC/benchmark_datasets/annotation_results"
+OUT_DIR = (HCCBENCH_DATA + "/HCC/benchmark_datasets/annotation_results")
 os.makedirs(OUT_DIR, exist_ok=True)
 
 # Broad6 markers (identical to MARKERS_BROAD in 05_run_CellAssign_on_benchmark.py)
@@ -48,8 +50,8 @@ MARKERS_BROAD = {
     "Fibroblast":  ["COL1A1", "COL1A2", "COL3A1", "ACTA2", "FAP", "PDGFRA", "DCN", "LUM", "PDPN", "THY1"],
 }
 
-BENCHMARK_H5AD = "/mnt/10t/assi_result/HCC/benchmark_datasets/GSE156625_benchmark.h5ad"
-SUPPL_DIR      = "/mnt/10t/assi_result/GEO_DATA/GSE156625/suppl"
+BENCHMARK_H5AD = (HCCBENCH_DATA + "/HCC/benchmark_datasets/GSE156625_benchmark.h5ad")
+SUPPL_DIR      = (HCCBENCH_DATA + "/GEO_DATA/GSE156625/suppl")
 RAW_MTX        = f"{SUPPL_DIR}/GSE156625_HCCmatrix.mtx"
 RAW_BARCODES   = f"{SUPPL_DIR}/GSE156625_HCCbarcodes.tsv"
 RAW_GENES      = f"{SUPPL_DIR}/GSE156625_HCCgenes.tsv"

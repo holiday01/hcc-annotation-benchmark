@@ -21,6 +21,8 @@
 
 # Load the system Matrix (1.7) before adding the Seurat 4 library, as in _signacx_patched.R;
 # loading Matrix 1.6.5 from ~/R/seurat4_lib breaks Seurat/SeuratObject 4 ("generalMatrix_validate").
+# machine-specific roots; override with environment variables
+HCCBENCH_DATA <- Sys.getenv("HCCBENCH_DATA_ROOT", "/mnt/10t/assi_result")
 suppressMessages(library(Matrix))
 .libPaths(c(path.expand("~/R/rev2_lib"), path.expand("~/R/seurat4_lib"), .libPaths()))
 args <- commandArgs(trailingOnly = TRUE)
@@ -28,8 +30,8 @@ tools <- c("scmap", "SingleCellNet", "scPred")
 if (length(args) && args[1] == "--tools") { tools <- strsplit(args[2], ",")[[1]]; args <- args[-(1:2)] }
 cohorts <- if (length(args)) args else
   c("GSE223204", "GSE125449", "GSE162616", "GSE156625", "GSE202642", "GSE149614")
-IN  <- "/mnt/10t/assi_result/HCC/benchmark_datasets/rev2_inputs"
-OUT <- "/mnt/10t/assi_result/HCC/benchmark_datasets/annotation_results_rev2"
+IN  <- paste0(HCCBENCH_DATA, "/HCC/benchmark_datasets/rev2_inputs")
+OUT <- paste0(HCCBENCH_DATA, "/HCC/benchmark_datasets/annotation_results_rev2")
 set.seed(42)
 
 read_counts <- function(d) {

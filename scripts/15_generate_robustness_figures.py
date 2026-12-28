@@ -11,6 +11,8 @@ Output:
 """
 
 from __future__ import annotations
+import os as _hcc_os  # machine-specific roots; override with environment variables
+HCCBENCH_WORK = _hcc_os.environ.get("HCCBENCH_WORK_ROOT", "/mnt/10t/holiday")
 
 from pathlib import Path
 
@@ -22,7 +24,7 @@ import pandas as pd
 import seaborn as sns
 
 
-REPO_DIR = Path("/mnt/10t/holiday/hcc-annotation-benchmark")
+REPO_DIR = Path((HCCBENCH_WORK + "/hcc-annotation-benchmark"))
 RESULT_DIR = REPO_DIR / "results"
 FIG_DIR = RESULT_DIR / "figures"
 

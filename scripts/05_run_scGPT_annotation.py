@@ -10,6 +10,8 @@ Approach:
 
 Model: wanglab/scGPT-human (downloaded from HuggingFace)
 """
+import os as _hcc_os  # machine-specific roots; override with environment variables
+HCCBENCH_DATA = _hcc_os.environ.get("HCCBENCH_DATA_ROOT", "/mnt/10t/assi_result")
 
 import os
 import json
@@ -40,15 +42,15 @@ except ImportError:
     pass
 
 # ── paths ─────────────────────────────────────────────────────────────────────
-BASE = Path("/mnt/10t/assi_result/HCC")
+BASE = Path((HCCBENCH_DATA + "/HCC"))
 BENCHMARK = BASE / "benchmark_datasets"
 MODEL_DIR = BENCHMARK / "scgpt_model"
 RESULTS_DIR = BENCHMARK / "annotation_results"
 RESULTS_DIR.mkdir(exist_ok=True)
 
 DISCO_H5AD = Path(
-    "/mnt/10t/assi_result/DISCO_DATA/"
-    "disco_adata_mt5_cell200gen5_no_combat_with_celltype_20240415.h5ad"
+    (HCCBENCH_DATA + "/DISCO_DATA/"
+    "disco_adata_mt5_cell200gen5_no_combat_with_celltype_20240415.h5ad")
 )
 
 # ── dataset configs ────────────────────────────────────────────────────────────

@@ -18,6 +18,9 @@ Outputs:
 Usage:
   /home/holiday01/miniconda/bin/python 28_scgpt_knn_k_sensitivity.py
 """
+import os as _hcc_os  # machine-specific roots; override with environment variables
+HCCBENCH_DATA = _hcc_os.environ.get("HCCBENCH_DATA_ROOT", "/mnt/10t/assi_result")
+HCCBENCH_WORK = _hcc_os.environ.get("HCCBENCH_WORK_ROOT", "/mnt/10t/holiday")
 
 import os, random, warnings, json
 import numpy as np
@@ -42,15 +45,15 @@ if torch.cuda.is_available():
 torch.backends.cudnn.deterministic = True
 torch.backends.cudnn.benchmark = False
 
-BASE        = Path("/mnt/10t/assi_result/HCC")
+BASE        = Path((HCCBENCH_DATA + "/HCC"))
 BENCHMARK   = BASE / "benchmark_datasets"
 MODEL_DIR   = BENCHMARK / "scgpt_model"
-DISCO_H5AD  = Path("/mnt/10t/assi_result/DISCO_DATA/disco_adata_mt5_cell200gen5_no_combat_with_celltype_20240415.h5ad")
+DISCO_H5AD  = Path((HCCBENCH_DATA + "/DISCO_DATA/disco_adata_mt5_cell200gen5_no_combat_with_celltype_20240415.h5ad"))
 QUERY_H5AD  = BENCHMARK / "GSE149614_benchmark.h5ad"
 GT_PATH     = BENCHMARK / "ground_truth" / "GSE149614_ground_truth.tsv"
 
-OUT_DIR     = Path("/mnt/10t/holiday/hcc_paper/release/expected_results")
-CACHE_DIR   = Path("/mnt/10t/holiday/hcc_paper/release/cache")
+OUT_DIR     = Path((HCCBENCH_WORK + "/hcc_paper/release/expected_results"))
+CACHE_DIR   = Path((HCCBENCH_WORK + "/hcc_paper/release/cache"))
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 CACHE_DIR.mkdir(parents=True, exist_ok=True)
 

@@ -19,6 +19,8 @@
 # Output: annotation_results_rev2/<GSE>_<Tool>_pred.csv (barcode, pred_celltype, score)
 # Usage:  Rscript 43_run_reference_tools_rev2.R [--tools SeuratLT,SingleRdisco] [GSE ...]
 
+# machine-specific roots; override with environment variables
+HCCBENCH_DATA <- Sys.getenv("HCCBENCH_DATA_ROOT", "/mnt/10t/assi_result")
 suppressMessages({
   library(Matrix)
   library(Seurat)
@@ -30,8 +32,8 @@ tools <- c("SeuratLT", "SingleRdisco")
 if (length(args) && args[1] == "--tools") { tools <- strsplit(args[2], ",")[[1]]; args <- args[-(1:2)] }
 cohorts <- if (length(args)) args else
   c("GSE223204", "GSE125449", "GSE162616", "GSE156625", "GSE202642", "GSE149614")
-IN  <- "/mnt/10t/assi_result/HCC/benchmark_datasets/rev2_inputs"
-OUT <- "/mnt/10t/assi_result/HCC/benchmark_datasets/annotation_results_rev2"
+IN  <- Sys.getenv("HCCBENCH_INPUTS_DIR", paste0(HCCBENCH_DATA, "/HCC/benchmark_datasets/rev2_inputs"))
+OUT <- Sys.getenv("HCCBENCH_ANNOT_OUT", paste0(HCCBENCH_DATA, "/HCC/benchmark_datasets/annotation_results_rev2"))
 set.seed(42)
 cat("Seurat", as.character(packageVersion("Seurat")), "| SingleR", as.character(packageVersion("SingleR")), "\n")
 

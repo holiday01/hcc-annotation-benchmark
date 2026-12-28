@@ -1,0 +1,439 @@
+Vocab,Subset,sample,histology,class,n_cells
+broad6,all,S02_P01_LCP21,HCC,B,6
+broad6,all,S02_P01_LCP21,HCC,Endothelial,219
+broad6,all,S02_P01_LCP21,HCC,Fibroblast,284
+broad6,all,S02_P01_LCP21,HCC,Hepatocyte,3
+broad6,all,S02_P01_LCP21,HCC,Myeloid,9
+broad6,all,S02_P01_LCP21,HCC,T/NK,171
+broad6,all,S07_P02_LCP28,HCC,Endothelial,4
+broad6,all,S07_P02_LCP28,HCC,Fibroblast,5
+broad6,all,S07_P02_LCP28,HCC,T/NK,100
+broad6,all,S08_P03_LCP26,iCCA,Endothelial,4
+broad6,all,S08_P03_LCP26,iCCA,Fibroblast,12
+broad6,all,S08_P03_LCP26,iCCA,Hepatocyte,184
+broad6,all,S08_P03_LCP26,iCCA,Myeloid,89
+broad6,all,S08_P03_LCP26,iCCA,T/NK,8
+broad6,all,S09_P04_LCP25,iCCA,B,2
+broad6,all,S09_P04_LCP25,iCCA,Endothelial,4
+broad6,all,S09_P04_LCP25,iCCA,Fibroblast,24
+broad6,all,S09_P04_LCP25,iCCA,Hepatocyte,163
+broad6,all,S09_P04_LCP25,iCCA,Myeloid,4
+broad6,all,S09_P04_LCP25,iCCA,T/NK,10
+broad6,all,S10_P05_LCP23,HCC,Endothelial,61
+broad6,all,S10_P05_LCP23,HCC,Fibroblast,7
+broad6,all,S10_P05_LCP23,HCC,Hepatocyte,58
+broad6,all,S11_P06_LCP29,iCCA,Endothelial,152
+broad6,all,S11_P06_LCP29,iCCA,Fibroblast,146
+broad6,all,S11_P06_LCP29,iCCA,Hepatocyte,89
+broad6,all,S11_P06_LCP29,iCCA,Myeloid,16
+broad6,all,S11_P06_LCP29,iCCA,T/NK,532
+broad6,all,S12_P07_LCP30,HCC,B,558
+broad6,all,S12_P07_LCP30,HCC,Endothelial,11
+broad6,all,S12_P07_LCP30,HCC,Fibroblast,14
+broad6,all,S12_P07_LCP30,HCC,Hepatocyte,35
+broad6,all,S12_P07_LCP30,HCC,Myeloid,58
+broad6,all,S12_P07_LCP30,HCC,T/NK,116
+broad6,all,S15_P09_LCP38,HCC,B,3
+broad6,all,S15_P09_LCP38,HCC,Endothelial,412
+broad6,all,S15_P09_LCP38,HCC,Fibroblast,180
+broad6,all,S15_P09_LCP38,HCC,Hepatocyte,271
+broad6,all,S15_P09_LCP38,HCC,Myeloid,155
+broad6,all,S15_P09_LCP38,HCC,T/NK,21
+broad6,all,S16_P10_LCP18,HCC,B,19
+broad6,all,S16_P10_LCP18,HCC,Hepatocyte,1
+broad6,all,S16_P10_LCP18,HCC,Myeloid,6
+broad6,all,S16_P10_LCP18,HCC,T/NK,90
+broad6,all,S19_P11_LCP39,iCCA,B,7
+broad6,all,S19_P11_LCP39,iCCA,Endothelial,5
+broad6,all,S19_P11_LCP39,iCCA,Fibroblast,13
+broad6,all,S19_P11_LCP39,iCCA,Hepatocyte,64
+broad6,all,S19_P11_LCP39,iCCA,Myeloid,82
+broad6,all,S19_P11_LCP39,iCCA,T/NK,273
+broad6,all,S20_P12_LCP35,iCCA,B,3
+broad6,all,S20_P12_LCP35,iCCA,Endothelial,3
+broad6,all,S20_P12_LCP35,iCCA,Fibroblast,37
+broad6,all,S20_P12_LCP35,iCCA,Hepatocyte,7
+broad6,all,S20_P12_LCP35,iCCA,Myeloid,13
+broad6,all,S20_P12_LCP35,iCCA,T/NK,70
+broad6,all,S21_P13_LCP37,HCC,Endothelial,4
+broad6,all,S21_P13_LCP37,HCC,Fibroblast,2
+broad6,all,S21_P13_LCP37,HCC,Hepatocyte,81
+broad6,all,S21_P13_LCP37,HCC,Myeloid,5
+broad6,all,S21_P13_LCP37,HCC,T/NK,38
+broad6,all,S300_P02_LCP60,iCCA,B,150
+broad6,all,S300_P02_LCP60,iCCA,Endothelial,2
+broad6,all,S300_P02_LCP60,iCCA,Fibroblast,2
+broad6,all,S300_P02_LCP60,iCCA,Hepatocyte,52
+broad6,all,S300_P02_LCP60,iCCA,Myeloid,86
+broad6,all,S300_P02_LCP60,iCCA,T/NK,1068
+broad6,all,S305_P06_LCP56,iCCA,Endothelial,1
+broad6,all,S305_P06_LCP56,iCCA,Fibroblast,1
+broad6,all,S305_P06_LCP56,iCCA,Hepatocyte,92
+broad6,all,S305_P06_LCP56,iCCA,Myeloid,3
+broad6,all,S305_P06_LCP56,iCCA,T/NK,39
+broad6,all,S351_P10_LCP34,HCC,B,5
+broad6,all,S351_P10_LCP34,HCC,Endothelial,48
+broad6,all,S351_P10_LCP34,HCC,Fibroblast,44
+broad6,all,S351_P10_LCP34,HCC,Hepatocyte,57
+broad6,all,S351_P10_LCP34,HCC,Myeloid,23
+broad6,all,S351_P10_LCP34,HCC,T/NK,57
+broad6,all,S355_P13_LCP42,iCCA,B,200
+broad6,all,S355_P13_LCP42,iCCA,Endothelial,14
+broad6,all,S355_P13_LCP42,iCCA,Fibroblast,15
+broad6,all,S355_P13_LCP42,iCCA,Hepatocyte,40
+broad6,all,S355_P13_LCP42,iCCA,Myeloid,86
+broad6,all,S355_P13_LCP42,iCCA,T/NK,136
+broad6,all,S358_P16_LCP46,iCCA,B,2
+broad6,all,S358_P16_LCP46,iCCA,Endothelial,6
+broad6,all,S358_P16_LCP46,iCCA,Fibroblast,15
+broad6,all,S358_P16_LCP46,iCCA,Hepatocyte,506
+broad6,all,S358_P16_LCP46,iCCA,Myeloid,43
+broad6,all,S358_P16_LCP46,iCCA,T/NK,11
+broad6,all,S364_P21_LCP65,HCC,B,14
+broad6,all,S364_P21_LCP65,HCC,Endothelial,6
+broad6,all,S364_P21_LCP65,HCC,Fibroblast,2
+broad6,all,S364_P21_LCP65,HCC,Hepatocyte,506
+broad6,all,S364_P21_LCP65,HCC,Myeloid,44
+broad6,all,S364_P21_LCP65,HCC,T/NK,8
+broad6,all,S365_P22_LCP66,iCCA,B,24
+broad6,all,S365_P22_LCP66,iCCA,Endothelial,141
+broad6,all,S365_P22_LCP66,iCCA,Fibroblast,178
+broad6,all,S365_P22_LCP66,iCCA,Hepatocyte,885
+broad6,all,S365_P22_LCP66,iCCA,Myeloid,30
+broad6,all,S365_P22_LCP66,iCCA,T/NK,87
+broad6,HCC,S02_P01_LCP21,HCC,B,6
+broad6,HCC,S02_P01_LCP21,HCC,Endothelial,219
+broad6,HCC,S02_P01_LCP21,HCC,Fibroblast,284
+broad6,HCC,S02_P01_LCP21,HCC,Hepatocyte,3
+broad6,HCC,S02_P01_LCP21,HCC,Myeloid,9
+broad6,HCC,S02_P01_LCP21,HCC,T/NK,171
+broad6,HCC,S07_P02_LCP28,HCC,Endothelial,4
+broad6,HCC,S07_P02_LCP28,HCC,Fibroblast,5
+broad6,HCC,S07_P02_LCP28,HCC,T/NK,100
+broad6,HCC,S10_P05_LCP23,HCC,Endothelial,61
+broad6,HCC,S10_P05_LCP23,HCC,Fibroblast,7
+broad6,HCC,S10_P05_LCP23,HCC,Hepatocyte,58
+broad6,HCC,S12_P07_LCP30,HCC,B,558
+broad6,HCC,S12_P07_LCP30,HCC,Endothelial,11
+broad6,HCC,S12_P07_LCP30,HCC,Fibroblast,14
+broad6,HCC,S12_P07_LCP30,HCC,Hepatocyte,35
+broad6,HCC,S12_P07_LCP30,HCC,Myeloid,58
+broad6,HCC,S12_P07_LCP30,HCC,T/NK,116
+broad6,HCC,S15_P09_LCP38,HCC,B,3
+broad6,HCC,S15_P09_LCP38,HCC,Endothelial,412
+broad6,HCC,S15_P09_LCP38,HCC,Fibroblast,180
+broad6,HCC,S15_P09_LCP38,HCC,Hepatocyte,271
+broad6,HCC,S15_P09_LCP38,HCC,Myeloid,155
+broad6,HCC,S15_P09_LCP38,HCC,T/NK,21
+broad6,HCC,S16_P10_LCP18,HCC,B,19
+broad6,HCC,S16_P10_LCP18,HCC,Hepatocyte,1
+broad6,HCC,S16_P10_LCP18,HCC,Myeloid,6
+broad6,HCC,S16_P10_LCP18,HCC,T/NK,90
+broad6,HCC,S21_P13_LCP37,HCC,Endothelial,4
+broad6,HCC,S21_P13_LCP37,HCC,Fibroblast,2
+broad6,HCC,S21_P13_LCP37,HCC,Hepatocyte,81
+broad6,HCC,S21_P13_LCP37,HCC,Myeloid,5
+broad6,HCC,S21_P13_LCP37,HCC,T/NK,38
+broad6,HCC,S351_P10_LCP34,HCC,B,5
+broad6,HCC,S351_P10_LCP34,HCC,Endothelial,48
+broad6,HCC,S351_P10_LCP34,HCC,Fibroblast,44
+broad6,HCC,S351_P10_LCP34,HCC,Hepatocyte,57
+broad6,HCC,S351_P10_LCP34,HCC,Myeloid,23
+broad6,HCC,S351_P10_LCP34,HCC,T/NK,57
+broad6,HCC,S364_P21_LCP65,HCC,B,14
+broad6,HCC,S364_P21_LCP65,HCC,Endothelial,6
+broad6,HCC,S364_P21_LCP65,HCC,Fibroblast,2
+broad6,HCC,S364_P21_LCP65,HCC,Hepatocyte,506
+broad6,HCC,S364_P21_LCP65,HCC,Myeloid,44
+broad6,HCC,S364_P21_LCP65,HCC,T/NK,8
+broad6,iCCA,S08_P03_LCP26,iCCA,Endothelial,4
+broad6,iCCA,S08_P03_LCP26,iCCA,Fibroblast,12
+broad6,iCCA,S08_P03_LCP26,iCCA,Hepatocyte,184
+broad6,iCCA,S08_P03_LCP26,iCCA,Myeloid,89
+broad6,iCCA,S08_P03_LCP26,iCCA,T/NK,8
+broad6,iCCA,S09_P04_LCP25,iCCA,B,2
+broad6,iCCA,S09_P04_LCP25,iCCA,Endothelial,4
+broad6,iCCA,S09_P04_LCP25,iCCA,Fibroblast,24
+broad6,iCCA,S09_P04_LCP25,iCCA,Hepatocyte,163
+broad6,iCCA,S09_P04_LCP25,iCCA,Myeloid,4
+broad6,iCCA,S09_P04_LCP25,iCCA,T/NK,10
+broad6,iCCA,S11_P06_LCP29,iCCA,Endothelial,152
+broad6,iCCA,S11_P06_LCP29,iCCA,Fibroblast,146
+broad6,iCCA,S11_P06_LCP29,iCCA,Hepatocyte,89
+broad6,iCCA,S11_P06_LCP29,iCCA,Myeloid,16
+broad6,iCCA,S11_P06_LCP29,iCCA,T/NK,532
+broad6,iCCA,S19_P11_LCP39,iCCA,B,7
+broad6,iCCA,S19_P11_LCP39,iCCA,Endothelial,5
+broad6,iCCA,S19_P11_LCP39,iCCA,Fibroblast,13
+broad6,iCCA,S19_P11_LCP39,iCCA,Hepatocyte,64
+broad6,iCCA,S19_P11_LCP39,iCCA,Myeloid,82
+broad6,iCCA,S19_P11_LCP39,iCCA,T/NK,273
+broad6,iCCA,S20_P12_LCP35,iCCA,B,3
+broad6,iCCA,S20_P12_LCP35,iCCA,Endothelial,3
+broad6,iCCA,S20_P12_LCP35,iCCA,Fibroblast,37
+broad6,iCCA,S20_P12_LCP35,iCCA,Hepatocyte,7
+broad6,iCCA,S20_P12_LCP35,iCCA,Myeloid,13
+broad6,iCCA,S20_P12_LCP35,iCCA,T/NK,70
+broad6,iCCA,S300_P02_LCP60,iCCA,B,150
+broad6,iCCA,S300_P02_LCP60,iCCA,Endothelial,2
+broad6,iCCA,S300_P02_LCP60,iCCA,Fibroblast,2
+broad6,iCCA,S300_P02_LCP60,iCCA,Hepatocyte,52
+broad6,iCCA,S300_P02_LCP60,iCCA,Myeloid,86
+broad6,iCCA,S300_P02_LCP60,iCCA,T/NK,1068
+broad6,iCCA,S305_P06_LCP56,iCCA,Endothelial,1
+broad6,iCCA,S305_P06_LCP56,iCCA,Fibroblast,1
+broad6,iCCA,S305_P06_LCP56,iCCA,Hepatocyte,92
+broad6,iCCA,S305_P06_LCP56,iCCA,Myeloid,3
+broad6,iCCA,S305_P06_LCP56,iCCA,T/NK,39
+broad6,iCCA,S355_P13_LCP42,iCCA,B,200
+broad6,iCCA,S355_P13_LCP42,iCCA,Endothelial,14
+broad6,iCCA,S355_P13_LCP42,iCCA,Fibroblast,15
+broad6,iCCA,S355_P13_LCP42,iCCA,Hepatocyte,40
+broad6,iCCA,S355_P13_LCP42,iCCA,Myeloid,86
+broad6,iCCA,S355_P13_LCP42,iCCA,T/NK,136
+broad6,iCCA,S358_P16_LCP46,iCCA,B,2
+broad6,iCCA,S358_P16_LCP46,iCCA,Endothelial,6
+broad6,iCCA,S358_P16_LCP46,iCCA,Fibroblast,15
+broad6,iCCA,S358_P16_LCP46,iCCA,Hepatocyte,506
+broad6,iCCA,S358_P16_LCP46,iCCA,Myeloid,43
+broad6,iCCA,S358_P16_LCP46,iCCA,T/NK,11
+broad6,iCCA,S365_P22_LCP66,iCCA,B,24
+broad6,iCCA,S365_P22_LCP66,iCCA,Endothelial,141
+broad6,iCCA,S365_P22_LCP66,iCCA,Fibroblast,178
+broad6,iCCA,S365_P22_LCP66,iCCA,Hepatocyte,885
+broad6,iCCA,S365_P22_LCP66,iCCA,Myeloid,30
+broad6,iCCA,S365_P22_LCP66,iCCA,T/NK,87
+broad7,all,S02_P01_LCP21,HCC,B cell,6
+broad7,all,S02_P01_LCP21,HCC,CAF,284
+broad7,all,S02_P01_LCP21,HCC,HPC-like,3
+broad7,all,S02_P01_LCP21,HCC,T cell,171
+broad7,all,S02_P01_LCP21,HCC,TAM,9
+broad7,all,S02_P01_LCP21,HCC,TEC,219
+broad7,all,S07_P02_LCP28,HCC,CAF,5
+broad7,all,S07_P02_LCP28,HCC,T cell,100
+broad7,all,S07_P02_LCP28,HCC,TEC,4
+broad7,all,S08_P03_LCP26,iCCA,CAF,12
+broad7,all,S08_P03_LCP26,iCCA,HPC-like,10
+broad7,all,S08_P03_LCP26,iCCA,Malignant cell,174
+broad7,all,S08_P03_LCP26,iCCA,T cell,8
+broad7,all,S08_P03_LCP26,iCCA,TAM,89
+broad7,all,S08_P03_LCP26,iCCA,TEC,4
+broad7,all,S09_P04_LCP25,iCCA,B cell,2
+broad7,all,S09_P04_LCP25,iCCA,CAF,24
+broad7,all,S09_P04_LCP25,iCCA,HPC-like,52
+broad7,all,S09_P04_LCP25,iCCA,Malignant cell,111
+broad7,all,S09_P04_LCP25,iCCA,T cell,10
+broad7,all,S09_P04_LCP25,iCCA,TAM,4
+broad7,all,S09_P04_LCP25,iCCA,TEC,4
+broad7,all,S10_P05_LCP23,HCC,CAF,7
+broad7,all,S10_P05_LCP23,HCC,HPC-like,12
+broad7,all,S10_P05_LCP23,HCC,Malignant cell,46
+broad7,all,S10_P05_LCP23,HCC,TEC,61
+broad7,all,S11_P06_LCP29,iCCA,CAF,146
+broad7,all,S11_P06_LCP29,iCCA,HPC-like,55
+broad7,all,S11_P06_LCP29,iCCA,Malignant cell,34
+broad7,all,S11_P06_LCP29,iCCA,T cell,532
+broad7,all,S11_P06_LCP29,iCCA,TAM,16
+broad7,all,S11_P06_LCP29,iCCA,TEC,152
+broad7,all,S12_P07_LCP30,HCC,B cell,558
+broad7,all,S12_P07_LCP30,HCC,CAF,14
+broad7,all,S12_P07_LCP30,HCC,HPC-like,10
+broad7,all,S12_P07_LCP30,HCC,Malignant cell,25
+broad7,all,S12_P07_LCP30,HCC,T cell,116
+broad7,all,S12_P07_LCP30,HCC,TAM,58
+broad7,all,S12_P07_LCP30,HCC,TEC,11
+broad7,all,S15_P09_LCP38,HCC,B cell,3
+broad7,all,S15_P09_LCP38,HCC,CAF,180
+broad7,all,S15_P09_LCP38,HCC,HPC-like,43
+broad7,all,S15_P09_LCP38,HCC,Malignant cell,228
+broad7,all,S15_P09_LCP38,HCC,T cell,21
+broad7,all,S15_P09_LCP38,HCC,TAM,155
+broad7,all,S15_P09_LCP38,HCC,TEC,412
+broad7,all,S16_P10_LCP18,HCC,B cell,19
+broad7,all,S16_P10_LCP18,HCC,HPC-like,1
+broad7,all,S16_P10_LCP18,HCC,T cell,90
+broad7,all,S16_P10_LCP18,HCC,TAM,6
+broad7,all,S19_P11_LCP39,iCCA,B cell,7
+broad7,all,S19_P11_LCP39,iCCA,CAF,13
+broad7,all,S19_P11_LCP39,iCCA,HPC-like,40
+broad7,all,S19_P11_LCP39,iCCA,Malignant cell,24
+broad7,all,S19_P11_LCP39,iCCA,T cell,273
+broad7,all,S19_P11_LCP39,iCCA,TAM,82
+broad7,all,S19_P11_LCP39,iCCA,TEC,5
+broad7,all,S20_P12_LCP35,iCCA,B cell,3
+broad7,all,S20_P12_LCP35,iCCA,CAF,37
+broad7,all,S20_P12_LCP35,iCCA,HPC-like,7
+broad7,all,S20_P12_LCP35,iCCA,T cell,70
+broad7,all,S20_P12_LCP35,iCCA,TAM,13
+broad7,all,S20_P12_LCP35,iCCA,TEC,3
+broad7,all,S21_P13_LCP37,HCC,CAF,2
+broad7,all,S21_P13_LCP37,HCC,HPC-like,21
+broad7,all,S21_P13_LCP37,HCC,Malignant cell,60
+broad7,all,S21_P13_LCP37,HCC,T cell,38
+broad7,all,S21_P13_LCP37,HCC,TAM,5
+broad7,all,S21_P13_LCP37,HCC,TEC,4
+broad7,all,S300_P02_LCP60,iCCA,B cell,150
+broad7,all,S300_P02_LCP60,iCCA,CAF,2
+broad7,all,S300_P02_LCP60,iCCA,HPC-like,5
+broad7,all,S300_P02_LCP60,iCCA,Malignant cell,47
+broad7,all,S300_P02_LCP60,iCCA,T cell,1068
+broad7,all,S300_P02_LCP60,iCCA,TAM,86
+broad7,all,S300_P02_LCP60,iCCA,TEC,2
+broad7,all,S305_P06_LCP56,iCCA,CAF,1
+broad7,all,S305_P06_LCP56,iCCA,HPC-like,10
+broad7,all,S305_P06_LCP56,iCCA,Malignant cell,82
+broad7,all,S305_P06_LCP56,iCCA,T cell,39
+broad7,all,S305_P06_LCP56,iCCA,TAM,3
+broad7,all,S305_P06_LCP56,iCCA,TEC,1
+broad7,all,S351_P10_LCP34,HCC,B cell,5
+broad7,all,S351_P10_LCP34,HCC,CAF,44
+broad7,all,S351_P10_LCP34,HCC,HPC-like,14
+broad7,all,S351_P10_LCP34,HCC,Malignant cell,43
+broad7,all,S351_P10_LCP34,HCC,T cell,57
+broad7,all,S351_P10_LCP34,HCC,TAM,23
+broad7,all,S351_P10_LCP34,HCC,TEC,48
+broad7,all,S355_P13_LCP42,iCCA,B cell,200
+broad7,all,S355_P13_LCP42,iCCA,CAF,15
+broad7,all,S355_P13_LCP42,iCCA,HPC-like,6
+broad7,all,S355_P13_LCP42,iCCA,Malignant cell,34
+broad7,all,S355_P13_LCP42,iCCA,T cell,136
+broad7,all,S355_P13_LCP42,iCCA,TAM,86
+broad7,all,S355_P13_LCP42,iCCA,TEC,14
+broad7,all,S358_P16_LCP46,iCCA,B cell,2
+broad7,all,S358_P16_LCP46,iCCA,CAF,15
+broad7,all,S358_P16_LCP46,iCCA,HPC-like,42
+broad7,all,S358_P16_LCP46,iCCA,Malignant cell,464
+broad7,all,S358_P16_LCP46,iCCA,T cell,11
+broad7,all,S358_P16_LCP46,iCCA,TAM,43
+broad7,all,S358_P16_LCP46,iCCA,TEC,6
+broad7,all,S364_P21_LCP65,HCC,B cell,14
+broad7,all,S364_P21_LCP65,HCC,CAF,2
+broad7,all,S364_P21_LCP65,HCC,HPC-like,94
+broad7,all,S364_P21_LCP65,HCC,Malignant cell,412
+broad7,all,S364_P21_LCP65,HCC,T cell,8
+broad7,all,S364_P21_LCP65,HCC,TAM,44
+broad7,all,S364_P21_LCP65,HCC,TEC,6
+broad7,all,S365_P22_LCP66,iCCA,B cell,24
+broad7,all,S365_P22_LCP66,iCCA,CAF,178
+broad7,all,S365_P22_LCP66,iCCA,HPC-like,677
+broad7,all,S365_P22_LCP66,iCCA,Malignant cell,208
+broad7,all,S365_P22_LCP66,iCCA,T cell,87
+broad7,all,S365_P22_LCP66,iCCA,TAM,30
+broad7,all,S365_P22_LCP66,iCCA,TEC,141
+broad7,HCC,S02_P01_LCP21,HCC,B cell,6
+broad7,HCC,S02_P01_LCP21,HCC,CAF,284
+broad7,HCC,S02_P01_LCP21,HCC,HPC-like,3
+broad7,HCC,S02_P01_LCP21,HCC,T cell,171
+broad7,HCC,S02_P01_LCP21,HCC,TAM,9
+broad7,HCC,S02_P01_LCP21,HCC,TEC,219
+broad7,HCC,S07_P02_LCP28,HCC,CAF,5
+broad7,HCC,S07_P02_LCP28,HCC,T cell,100
+broad7,HCC,S07_P02_LCP28,HCC,TEC,4
+broad7,HCC,S10_P05_LCP23,HCC,CAF,7
+broad7,HCC,S10_P05_LCP23,HCC,HPC-like,12
+broad7,HCC,S10_P05_LCP23,HCC,Malignant cell,46
+broad7,HCC,S10_P05_LCP23,HCC,TEC,61
+broad7,HCC,S12_P07_LCP30,HCC,B cell,558
+broad7,HCC,S12_P07_LCP30,HCC,CAF,14
+broad7,HCC,S12_P07_LCP30,HCC,HPC-like,10
+broad7,HCC,S12_P07_LCP30,HCC,Malignant cell,25
+broad7,HCC,S12_P07_LCP30,HCC,T cell,116
+broad7,HCC,S12_P07_LCP30,HCC,TAM,58
+broad7,HCC,S12_P07_LCP30,HCC,TEC,11
+broad7,HCC,S15_P09_LCP38,HCC,B cell,3
+broad7,HCC,S15_P09_LCP38,HCC,CAF,180
+broad7,HCC,S15_P09_LCP38,HCC,HPC-like,43
+broad7,HCC,S15_P09_LCP38,HCC,Malignant cell,228
+broad7,HCC,S15_P09_LCP38,HCC,T cell,21
+broad7,HCC,S15_P09_LCP38,HCC,TAM,155
+broad7,HCC,S15_P09_LCP38,HCC,TEC,412
+broad7,HCC,S16_P10_LCP18,HCC,B cell,19
+broad7,HCC,S16_P10_LCP18,HCC,HPC-like,1
+broad7,HCC,S16_P10_LCP18,HCC,T cell,90
+broad7,HCC,S16_P10_LCP18,HCC,TAM,6
+broad7,HCC,S21_P13_LCP37,HCC,CAF,2
+broad7,HCC,S21_P13_LCP37,HCC,HPC-like,21
+broad7,HCC,S21_P13_LCP37,HCC,Malignant cell,60
+broad7,HCC,S21_P13_LCP37,HCC,T cell,38
+broad7,HCC,S21_P13_LCP37,HCC,TAM,5
+broad7,HCC,S21_P13_LCP37,HCC,TEC,4
+broad7,HCC,S351_P10_LCP34,HCC,B cell,5
+broad7,HCC,S351_P10_LCP34,HCC,CAF,44
+broad7,HCC,S351_P10_LCP34,HCC,HPC-like,14
+broad7,HCC,S351_P10_LCP34,HCC,Malignant cell,43
+broad7,HCC,S351_P10_LCP34,HCC,T cell,57
+broad7,HCC,S351_P10_LCP34,HCC,TAM,23
+broad7,HCC,S351_P10_LCP34,HCC,TEC,48
+broad7,HCC,S364_P21_LCP65,HCC,B cell,14
+broad7,HCC,S364_P21_LCP65,HCC,CAF,2
+broad7,HCC,S364_P21_LCP65,HCC,HPC-like,94
+broad7,HCC,S364_P21_LCP65,HCC,Malignant cell,412
+broad7,HCC,S364_P21_LCP65,HCC,T cell,8
+broad7,HCC,S364_P21_LCP65,HCC,TAM,44
+broad7,HCC,S364_P21_LCP65,HCC,TEC,6
+broad7,iCCA,S08_P03_LCP26,iCCA,CAF,12
+broad7,iCCA,S08_P03_LCP26,iCCA,HPC-like,10
+broad7,iCCA,S08_P03_LCP26,iCCA,Malignant cell,174
+broad7,iCCA,S08_P03_LCP26,iCCA,T cell,8
+broad7,iCCA,S08_P03_LCP26,iCCA,TAM,89
+broad7,iCCA,S08_P03_LCP26,iCCA,TEC,4
+broad7,iCCA,S09_P04_LCP25,iCCA,B cell,2
+broad7,iCCA,S09_P04_LCP25,iCCA,CAF,24
+broad7,iCCA,S09_P04_LCP25,iCCA,HPC-like,52
+broad7,iCCA,S09_P04_LCP25,iCCA,Malignant cell,111
+broad7,iCCA,S09_P04_LCP25,iCCA,T cell,10
+broad7,iCCA,S09_P04_LCP25,iCCA,TAM,4
+broad7,iCCA,S09_P04_LCP25,iCCA,TEC,4
+broad7,iCCA,S11_P06_LCP29,iCCA,CAF,146
+broad7,iCCA,S11_P06_LCP29,iCCA,HPC-like,55
+broad7,iCCA,S11_P06_LCP29,iCCA,Malignant cell,34
+broad7,iCCA,S11_P06_LCP29,iCCA,T cell,532
+broad7,iCCA,S11_P06_LCP29,iCCA,TAM,16
+broad7,iCCA,S11_P06_LCP29,iCCA,TEC,152
+broad7,iCCA,S19_P11_LCP39,iCCA,B cell,7
+broad7,iCCA,S19_P11_LCP39,iCCA,CAF,13
+broad7,iCCA,S19_P11_LCP39,iCCA,HPC-like,40
+broad7,iCCA,S19_P11_LCP39,iCCA,Malignant cell,24
+broad7,iCCA,S19_P11_LCP39,iCCA,T cell,273
+broad7,iCCA,S19_P11_LCP39,iCCA,TAM,82
+broad7,iCCA,S19_P11_LCP39,iCCA,TEC,5
+broad7,iCCA,S20_P12_LCP35,iCCA,B cell,3
+broad7,iCCA,S20_P12_LCP35,iCCA,CAF,37
+broad7,iCCA,S20_P12_LCP35,iCCA,HPC-like,7
+broad7,iCCA,S20_P12_LCP35,iCCA,T cell,70
+broad7,iCCA,S20_P12_LCP35,iCCA,TAM,13
+broad7,iCCA,S20_P12_LCP35,iCCA,TEC,3
+broad7,iCCA,S300_P02_LCP60,iCCA,B cell,150
+broad7,iCCA,S300_P02_LCP60,iCCA,CAF,2
+broad7,iCCA,S300_P02_LCP60,iCCA,HPC-like,5
+broad7,iCCA,S300_P02_LCP60,iCCA,Malignant cell,47
+broad7,iCCA,S300_P02_LCP60,iCCA,T cell,1068
+broad7,iCCA,S300_P02_LCP60,iCCA,TAM,86
+broad7,iCCA,S300_P02_LCP60,iCCA,TEC,2
+broad7,iCCA,S305_P06_LCP56,iCCA,CAF,1
+broad7,iCCA,S305_P06_LCP56,iCCA,HPC-like,10
+broad7,iCCA,S305_P06_LCP56,iCCA,Malignant cell,82
+broad7,iCCA,S305_P06_LCP56,iCCA,T cell,39
+broad7,iCCA,S305_P06_LCP56,iCCA,TAM,3
+broad7,iCCA,S305_P06_LCP56,iCCA,TEC,1
+broad7,iCCA,S355_P13_LCP42,iCCA,B cell,200
+broad7,iCCA,S355_P13_LCP42,iCCA,CAF,15
+broad7,iCCA,S355_P13_LCP42,iCCA,HPC-like,6
+broad7,iCCA,S355_P13_LCP42,iCCA,Malignant cell,34
+broad7,iCCA,S355_P13_LCP42,iCCA,T cell,136
+broad7,iCCA,S355_P13_LCP42,iCCA,TAM,86
+broad7,iCCA,S355_P13_LCP42,iCCA,TEC,14
+broad7,iCCA,S358_P16_LCP46,iCCA,B cell,2
+broad7,iCCA,S358_P16_LCP46,iCCA,CAF,15
+broad7,iCCA,S358_P16_LCP46,iCCA,HPC-like,42
+broad7,iCCA,S358_P16_LCP46,iCCA,Malignant cell,464
+broad7,iCCA,S358_P16_LCP46,iCCA,T cell,11
+broad7,iCCA,S358_P16_LCP46,iCCA,TAM,43
+broad7,iCCA,S358_P16_LCP46,iCCA,TEC,6
+broad7,iCCA,S365_P22_LCP66,iCCA,B cell,24
+broad7,iCCA,S365_P22_LCP66,iCCA,CAF,178
+broad7,iCCA,S365_P22_LCP66,iCCA,HPC-like,677
+broad7,iCCA,S365_P22_LCP66,iCCA,Malignant cell,208
+broad7,iCCA,S365_P22_LCP66,iCCA,T cell,87
+broad7,iCCA,S365_P22_LCP66,iCCA,TAM,30
+broad7,iCCA,S365_P22_LCP66,iCCA,TEC,141

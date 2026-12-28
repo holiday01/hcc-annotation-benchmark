@@ -3,6 +3,8 @@
 # (the script that produced the original GSE125449/GSE149614 SignacX runs).
 # Sourced by 34_rerun_SignacX_rev2.R.
 
+# machine-specific roots; override with environment variables
+HCCBENCH_DATA <- Sys.getenv("HCCBENCH_DATA_ROOT", "/mnt/10t/assi_result")
 Sys.setenv(PATH = paste("/home/holiday01/.local/bin", Sys.getenv("PATH"), sep=":"))
 
 library(Matrix)   # load system Matrix 1.7.x first
@@ -62,7 +64,7 @@ SignacFast_fixed <- function(
     graph.used="nn"
 ) {
   if (identical(Models, "default")) {
-    cached <- "/mnt/10t/assi_result/HCC/benchmark_datasets/hpca_models.rds"
+    cached <- paste0(HCCBENCH_DATA, "/HCC/benchmark_datasets/hpca_models.rds")
     Models <- if (file.exists(cached)) readRDS(cached) else GetModels_HPCA()
   }
   flag <- class(E) == "Seurat"

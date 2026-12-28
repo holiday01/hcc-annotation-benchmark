@@ -8,6 +8,8 @@
 #
 # Usage: Rscript 19_run_SignacX_GSE156625.R
 
+# machine-specific roots; override with environment variables
+HCCBENCH_DATA <- Sys.getenv("HCCBENCH_DATA_ROOT", "/mnt/10t/assi_result")
 library(Seurat)
 library(SignacX)
 library(Matrix)
@@ -19,8 +21,8 @@ options(Seurat.object.assay.version = "v3")
 # Point reticulate to the system Python that has anndata/scanpy
 use_python("/home/holiday01/miniconda/bin/python3", required = TRUE)
 
-H5AD_PATH <- "/mnt/10t/assi_result/HCC/benchmark_datasets/GSE156625_benchmark.h5ad"
-OUT_DIR   <- "/mnt/10t/assi_result/HCC/benchmark_datasets/annotation_results"
+H5AD_PATH <- paste0(HCCBENCH_DATA, "/HCC/benchmark_datasets/GSE156625_benchmark.h5ad")
+OUT_DIR   <- paste0(HCCBENCH_DATA, "/HCC/benchmark_datasets/annotation_results")
 dir.create(OUT_DIR, showWarnings = FALSE, recursive = TRUE)
 
 cat("Loading h5ad via reticulate (bypassing SeuratDisk)...\n")

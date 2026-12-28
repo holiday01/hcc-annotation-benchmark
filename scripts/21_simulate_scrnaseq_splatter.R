@@ -12,6 +12,9 @@
 #
 # Usage: Rscript 21_simulate_scrnaseq_splatter.R
 
+# machine-specific roots; override with environment variables
+HCCBENCH_DATA <- Sys.getenv("HCCBENCH_DATA_ROOT", "/mnt/10t/assi_result")
+HCCBENCH_WORK <- Sys.getenv("HCCBENCH_WORK_ROOT", "/mnt/10t/holiday")
 suppressPackageStartupMessages({
   library(splatter)
   library(SingleCellExperiment)
@@ -20,8 +23,8 @@ suppressPackageStartupMessages({
 
 set.seed(42)
 
-BENCHMARK_DIR <- "/mnt/10t/assi_result/HCC/benchmark_datasets"
-REPO_DIR      <- "/mnt/10t/holiday/hcc-annotation-benchmark"
+BENCHMARK_DIR <- paste0(HCCBENCH_DATA, "/HCC/benchmark_datasets")
+REPO_DIR      <- paste0(HCCBENCH_WORK, "/hcc-annotation-benchmark")
 OUT_H5AD      <- file.path(BENCHMARK_DIR, "simulated_benchmark.h5ad")
 OUT_GT        <- file.path(REPO_DIR, "ground_truth", "simulated_ground_truth.tsv")
 
